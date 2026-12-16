@@ -15,7 +15,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install --upgrade pip
-      - run: pip install -r requirements.txt
+      # Root requirements cover the Next.js-era backend; api/requirements.txt
+      # adds the recovery API's auth + image-hashing dependencies.
+      - run: pip install -r requirements.txt -r api/requirements.txt
       - name: Import check
         working-directory: api
         run: python -c "import app"

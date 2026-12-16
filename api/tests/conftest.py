@@ -25,6 +25,11 @@ def pytest_configure(config):  # noqa: ANN001
     settings_mod.CACHE_DB_PATH = cache_path
     cache_mod.CACHE_DB_PATH = cache_path
 
+    # The app creates its tables in the lifespan handler. A bare TestClient
+    # never runs that handler, so initialise the schema explicitly here;
+    # otherwise endpoints that read app_setting return 500 in tests.
+    init_db()
+
 
 @pytest.fixture
 def registry() -> ToolRegistry:

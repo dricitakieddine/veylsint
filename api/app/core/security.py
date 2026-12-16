@@ -63,7 +63,9 @@ SUSPICIOUS_PATTERNS = [
 SUSPICIOUS_REGEX = [re.compile(p) for p in SUSPICIOUS_PATTERNS]
 
 MAX_QUERY_LENGTH = 2000
-MAX_JSON_DEPTH = 10
+# Accept at most 8 levels of nesting. Deeper payloads are rejected as a
+# cheap guard against recursion/DoS-style JSON bodies.
+MAX_JSON_DEPTH = 8
 MAX_JSON_KEYS = 100
 
 
