@@ -29,12 +29,15 @@ jobs:
       - name: Bandit (Python SAST)
         working-directory: api
         run: bandit -r app -f json -o bandit-report.json || true
+      # Bandit's JSON output is not SARIF, so publish it as an artifact rather
+      # than feeding it to the SARIF uploader (which fails the whole job).
       - name: Upload Bandit results
-        uses: github/codeql-action/upload-sarif@v3
+        uses: actions/upload-artifact@v4
         if: always()
         with:
-          sarif_file: api/bandit-report.json
-          category: bandit
+          name: bandit-report
+          path: api/bandit-report.json
+          if-no-files-found: ignore
       - name: Safety (dependency vulnerabilities)
         working-directory: api
         run: |
@@ -47,11 +50,12 @@ jobs:
         working-directory: api
         run: semgrep --config=auto --json=semgrep-report.json app/ || true
       - name: Upload Semgrep results
-        uses: github/codeql-action/upload-sarif@v3
+        uses: actions/upload-artifact@v4
         if: always()
         with:
-          sarif_file: api/semgrep-report.json
-          category: semgrep
+          name: semgrep-report
+          path: api/semgrep-report.json
+          if-no-files-found: ignore
 
   frontend-security:
     name: Frontend Security Scan
@@ -69,12 +73,14 @@ jobs:
       - name: npm audit
         working-directory: web
         run: npm audit --json > npm-audit-report.json || true
+      # `npm audit --json` is not SARIF; publish the raw report as an artifact.
       - name: Upload npm audit results
-        uses: github/codeql-action/upload-sarif@v3
+        uses: actions/upload-artifact@v4
         if: always()
         with:
-          sarif_file: web/npm-audit-report.json
-          category: npm-audit
+          name: npm-audit-report
+          path: web/npm-audit-report.json
+          if-no-files-found: ignore
       - name: ESLint security plugin
         working-directory: web
         run: npx eslint --ext .ts,.tsx --format=json --output-file=eslint-report.json app/ || true
