@@ -31,10 +31,12 @@ The public site is a **Next.js static export** hosted on GitHub Pages. It runs a
 | Graph, timeline, source report | ✅ Built from collected findings | ✅ |
 | JSON / CSV / printable HTML export | ✅ Generated locally | ✅ Server endpoints |
 | Image hash + EXIF/GPS | ✅ Local browser analysis | ✅ Backend `/api/image` |
+| Public camera registry (North Africa) | ⚠️ Discovery leads only; no verified live feeds | ✅ Backend `/api/cameras`, `/api/map/cameras` |
 | Breach account enumeration | ⚠️ Manual HIBP link-out; paid API key required for automation | ⚠️ Same limitation |
 | Password exposure check | ✅ HIBP Pwned Passwords k-anonymity | ✅ |
 | Rate limiting, response cache, kill switch | ❌ Browser engine has per-source timeouts | ✅ Token bucket + SQLite cache |
-| Shared-secret gate (`APP_TOKEN`) | ❌ Static site has no server | ✅ |
+| Auth | `APP_TOKEN` | ❌ Static site has no server | ✅ |
+| Camera registry | `GET /api/cameras/registry` | ❌ Static site has no server | ✅ |
 
 The static site never pretends to have server-only features. The backend is documented and fully preserved for operators who need them.
 
@@ -55,6 +57,7 @@ The static site never pretends to have server-only features. The backend is docu
 | Breach | `/breach` | Authoritative HIBP links + private password range check |
 | Public Data | `/public-data` | Wikipedia, Hacker News, OpenAlex, Internet Archive, GitHub repos |
 | Image | `/image` | Local SHA-256, dimensions, EXIF/GPS, reverse-image links |
+| Public Cameras | `/camera` | Curated public webcam registry for Algeria, Tunisia, Morocco + international reference; verification metadata |
 | Workspace | `/search` | Run, stream and inspect an investigation |
 | History | `/history` | Local investigation history |
 | Graph | `/graph` | Source-attributed evidence graph |
@@ -267,6 +270,7 @@ CI runs the same checks on every push and pull request. Environment limitations 
 - Absence of a finding is not proof of absence.
 - Public sources can be stale, incomplete, rate-limited or wrong. Verify independently.
 - The static build cannot perform server-side rate limiting, caching or secret-gated calls. Use the backend for those.
+- **Camera registry:** No camera is ever labelled live unless its feed was successfully verified. Algeria, Tunisia, and Morocco entries are currently discovery leads only (`available=false`, no stream URL). Absence of a verified feed is not proof that no public camera exists.
 
 See [docs/SOURCES.md](docs/SOURCES.md) and [LIMITS.md](LIMITS.md).
 

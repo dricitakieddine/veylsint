@@ -2,8 +2,6 @@
 
 Honest data contract:
   * Only publicly accessible, non-private camera feeds are included.
-  * Priority given to Algeria cities plus a small set of well-known
-    international public webcams for context.
   * No private CCTV, no traffic cameras requiring authorization, no feeds
     behind paywalls or login.
   * Camera entries include verification metadata: last checked, last
@@ -12,6 +10,9 @@ Honest data contract:
     may not be available for every camera.
   * A directory listing is only a discovery lead — the actual camera page and
     feed are tested before being marked verified.
+  * No camera is ever labelled "live" or "verified" unless its feed was
+    successfully reached and confirmed. Offline/discontinued feeds are
+    reported as unavailable with stream_url=None.
 
 The registry is intentionally small and curated. Operators can extend it by
 submitting entries through the camera-submission workflow, which are then
@@ -54,11 +55,23 @@ class CameraEntry:
     submitted_at: str | None = None
 
 
-# Curated registry of verified public webcams.
-# Each entry is publicly accessible and non-private.
-# Entries with stream_url=None have no verified live feed yet — they are
-# registry leads only, not confirmed working cameras.
+# Curated registry of public camera entries.
+#
+# Honesty rules applied to every entry:
+#   * stream_url=None means no verified live feed was found — the entry is a
+#     registry lead only, not a confirmed working camera.
+#   * available=False means the feed was not confirmed reachable at last check.
+#   * verification_confidence="unverified" means the feed has not been
+#     successfully verified.
+#
+# No camera here is claimed to be live. Entries for cities where no public
+# source was found (Algeria, Tunisia) are discovery leads only — no
+# coordinates are fabricated, no markers are invented for feeds that do not
+# exist.
 CAMERA_REGISTRY: list[CameraEntry] = [
+    # ---- Algeria — no verified public camera sources found ----
+    # These are city-level discovery leads only. No stream URL, no claim of
+    # liveness. Coordinates are city centres, not camera positions.
     CameraEntry(
         id="dz-algiers-port",
         name="Port of Algiers",
@@ -71,7 +84,10 @@ CAMERA_REGISTRY: list[CameraEntry] = [
         source="Curated public registry",
         operator=None,
         category="port",
-        description="Public view of the Port of Algiers. Registry entry only — no verified live stream URL yet.",
+        description=(
+            "Port of Algiers, Algeria. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
         verification_confidence="unverified",
         embed_restrictions="None known",
     ),
@@ -87,7 +103,10 @@ CAMERA_REGISTRY: list[CameraEntry] = [
         source="Curated public registry",
         operator=None,
         category="historic",
-        description="Historic Kasbah district, Algiers. Registry entry only — no verified live stream URL yet.",
+        description=(
+            "Kasbah of Algiers, Algeria. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
         verification_confidence="unverified",
         embed_restrictions="None known",
     ),
@@ -103,7 +122,10 @@ CAMERA_REGISTRY: list[CameraEntry] = [
         source="Curated public registry",
         operator=None,
         category="city",
-        description="Oran city centre. Registry entry only — no verified live stream URL yet.",
+        description=(
+            "Oran city centre, Algeria. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
         verification_confidence="unverified",
         embed_restrictions="None known",
     ),
@@ -119,7 +141,10 @@ CAMERA_REGISTRY: list[CameraEntry] = [
         source="Curated public registry",
         operator=None,
         category="city",
-        description="Constantine city and bridges. Registry entry only — no verified live stream URL yet.",
+        description=(
+            "Constantine bridges, Algeria. Registry lead only — no public "
+            "camera source was verified for this location. No live stream URL."
+        ),
         verification_confidence="unverified",
         embed_restrictions="None known",
     ),
@@ -135,7 +160,10 @@ CAMERA_REGISTRY: list[CameraEntry] = [
         source="Curated public registry",
         operator=None,
         category="waterfront",
-        description="Annaba seafront. Registry entry only — no verified live stream URL yet.",
+        description=(
+            "Annaba waterfront, Algeria. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
         verification_confidence="unverified",
         embed_restrictions="None known",
     ),
@@ -151,7 +179,10 @@ CAMERA_REGISTRY: list[CameraEntry] = [
         source="Curated public registry",
         operator=None,
         category="city",
-        description="Tlemcen city centre. Registry entry only — no verified live stream URL yet.",
+        description=(
+            "Tlemcen city centre, Algeria. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
         verification_confidence="unverified",
         embed_restrictions="None known",
     ),
@@ -167,9 +198,157 @@ CAMERA_REGISTRY: list[CameraEntry] = [
         source="Curated public registry",
         operator=None,
         category="city",
-        description="Ghardaia, M'zab Valley. Registry entry only — no verified live stream URL yet.",
+        description=(
+            "Ghardaia, M'zab Valley, Algeria. Registry lead only — no public "
+            "camera source was verified for this location. No live stream URL."
+        ),
         verification_confidence="unverified",
         embed_restrictions="None known",
+    ),
+    # ---- Tunisia — no verified public camera sources found ----
+    # These are city-level discovery leads only. No stream URL, no claim of
+    # liveness.
+    CameraEntry(
+        id="tn-tunis",
+        name="Tunis City Centre",
+        city="Tunis",
+        country="Tunisia",
+        latitude=36.8065,
+        longitude=10.1815,
+        stream_url=None,
+        snapshot_url=None,
+        source="Curated public registry",
+        operator=None,
+        category="city",
+        description=(
+            "Tunis city centre, Tunisia. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
+        verification_confidence="unverified",
+        embed_restrictions="None known",
+    ),
+    CameraEntry(
+        id="tn-sfax",
+        name="Sfax City Centre",
+        city="Sfax",
+        country="Tunisia",
+        latitude=34.7406,
+        longitude=10.7603,
+        stream_url=None,
+        snapshot_url=None,
+        source="Curated public registry",
+        operator=None,
+        category="city",
+        description=(
+            "Sfax city centre, Tunisia. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
+        verification_confidence="unverified",
+        embed_restrictions="None known",
+    ),
+    CameraEntry(
+        id="tn-sousse",
+        name="Sousse City Centre",
+        city="Sousse",
+        country="Tunisia",
+        latitude=35.8256,
+        longitude=10.6366,
+        stream_url=None,
+        snapshot_url=None,
+        source="Curated public registry",
+        operator=None,
+        category="city",
+        description=(
+            "Sousse city centre, Tunisia. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
+        verification_confidence="unverified",
+        embed_restrictions="None known",
+    ),
+    CameraEntry(
+        id="tn-bizerte",
+        name="Bizerte Old Port",
+        city="Bizerte",
+        country="Tunisia",
+        latitude=37.2744,
+        longitude=9.8739,
+        stream_url=None,
+        snapshot_url=None,
+        source="Curated public registry",
+        operator=None,
+        category="waterfront",
+        description=(
+            "Bizerte old port, Tunisia. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
+        verification_confidence="unverified",
+        embed_restrictions="None known",
+    ),
+    CameraEntry(
+        id="tn-gabes",
+        name="Gabès City Centre",
+        city="Gabès",
+        country="Tunisia",
+        latitude=33.8811,
+        longitude=10.0975,
+        stream_url=None,
+        snapshot_url=None,
+        source="Curated public registry",
+        operator=None,
+        category="city",
+        description=(
+            "Gabès city centre, Tunisia. Registry lead only — no public camera "
+            "source was verified for this location. No live stream URL."
+        ),
+        verification_confidence="unverified",
+        embed_restrictions="None known",
+    ),
+    # ---- Morocco — public sources found but feeds are offline ----
+    # SkylineWebcams lists two public Morocco webcams (Imsouane beach, Tangier
+    # Bay). Both were observed offline/unavailable during research. They are
+    # recorded as unavailable entries — no stream URL, available=False — pending
+    # re-verification when the feeds return.
+    CameraEntry(
+        id="ma-imsouane",
+        name="Imsouane Beach",
+        city="Imsouane",
+        country="Morocco",
+        latitude=30.8970,
+        longitude=-9.7530,
+        stream_url=None,
+        snapshot_url=None,
+        source="SkylineWebcams (ma-webcams)",
+        operator="SkylineWebcams",
+        category="beach",
+        description=(
+            "Imsouane beach webcam, Morocco. Public source listed on "
+            "SkylineWebcams but the feed was observed OFFLINE/unavailable "
+            "during research. No live stream URL. Not verified as live."
+        ),
+        verification_confidence="unverified",
+        available=False,
+        embed_restrictions="SkylineWebcams terms of use apply",
+    ),
+    CameraEntry(
+        id="ma-tangier-bay",
+        name="Tangier Bay",
+        city="Tangier",
+        country="Morocco",
+        latitude=35.7894,
+        longitude=-5.8114,
+        stream_url=None,
+        snapshot_url=None,
+        source="SkylineWebcams (ma-webcams)",
+        operator="SkylineWebcams",
+        category="waterfront",
+        description=(
+            "Tangier Bay webcam, Morocco. Public source listed on "
+            "SkylineWebcams but the feed was observed OFFLINE/unavailable "
+            "during research. No live stream URL. Not verified as live."
+        ),
+        verification_confidence="unverified",
+        available=False,
+        embed_restrictions="SkylineWebcams terms of use apply",
     ),
     # International public webcam for context (NASA ISS Earth View —
     # publicly published stream, availability varies with downlink).
@@ -208,7 +387,13 @@ class CamerasProvider(ProviderBase):
         super().__init__(config)
 
     async def fetch_data(self) -> list[GeoJSONFeature]:
-        """Return curated public camera entries as GeoJSON features."""
+        """Return curated public camera entries as GeoJSON features.
+
+        All entries are returned regardless of availability so the frontend
+        can render honest states (verified / unverified / unavailable). The
+        `available` and `verification_confidence` properties on each feature
+        drive the marker colour and label.
+        """
         features: list[GeoJSONFeature] = []
 
         for cam in CAMERA_REGISTRY:
@@ -269,11 +454,16 @@ class CamerasProvider(ProviderBase):
         """Return provider status including verified camera count."""
         base = super().get_status()
         verified = sum(1 for c in CAMERA_REGISTRY if c.verification_confidence == "verified" and c.available)
+        unavailable = sum(1 for c in CAMERA_REGISTRY if not c.available and c.stream_url is None)
         base["verified_cameras"] = verified
         base["total_registry"] = len(CAMERA_REGISTRY)
+        base["unavailable_cameras"] = unavailable
         base["limitation"] = (
-            "No verified public live camera feeds currently available for Algerian cities. "
-            "Registry entries are discovery leads only — stream URLs pending verification."
+            "No verified public live camera feeds currently available for "
+            "Algerian, Tunisian, or Moroccan cities. Morocco has two public "
+            "sources (Imsouane Beach, Tangier Bay) on SkylineWebcams but both "
+            "were observed offline/unavailable. Registry entries are discovery "
+            "leads only — stream URLs pending verification."
         )
         return base
 
@@ -323,12 +513,27 @@ class CamerasProvider(ProviderBase):
         """Return registry entries for a given city (case-insensitive)."""
         return [c for c in CAMERA_REGISTRY if c.city.lower() == city.lower()]
 
+    def find_by_country(self, country: str) -> list[CameraEntry]:
+        """Return registry entries for a given country (case-insensitive)."""
+        return [c for c in CAMERA_REGISTRY if c.country.lower() == country.lower()]
+
     def find_by_id(self, cam_id: str) -> CameraEntry | None:
         """Return a registry entry by ID, or None."""
         for c in CAMERA_REGISTRY:
             if c.id == cam_id:
                 return c
         return None
+
+    def find_duplicates(self) -> list[dict[str, Any]]:
+        """Return groups of entries that share the same (city, country) pair.
+
+        Used for duplicate detection in tests and admin review.
+        """
+        groups: dict[str, list[CameraEntry]] = {}
+        for c in CAMERA_REGISTRY:
+            key = f"{c.city.lower()}|{c.country.lower()}"
+            groups.setdefault(key, []).append(c)
+        return [{"key": k, "entries": [e.id for e in v]} for k, v in groups.items() if len(v) > 1]
 
 
 # Singleton instance

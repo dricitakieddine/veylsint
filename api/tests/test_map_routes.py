@@ -70,8 +70,8 @@ def test_map_cameras_endpoint():
     assert r.status_code == 200, r.text
     body = r.json()
     assert _feature_collection(body)
-    # Cameras registry returns 8 entries
-    assert len(body["features"]) == 8
+    # Cameras registry returns 15 entries (7 Algeria + 5 Tunisia + 2 Morocco + 1 International)
+    assert len(body["features"]) == 15
     for f in body["features"]:
         assert f["properties"]["type"] == "camera"
 

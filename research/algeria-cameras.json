@@ -1,10 +1,59 @@
 {
   "collected_at": null,
-  "method": "Planned live public research by city. Web access was unavailable during this recovery pass, so no camera coordinates, publishers, or verification times could be confirmed. No private IP addresses or leaked feeds are included.",
-  "sources": [],
+  "method": "SkylineWebcams country pages checked for Algeria, Tunisia, Morocco. Web research via general search was unavailable (HTTP 402 on search tool). No private IP addresses or leaked feeds are included.",
+  "sources": [
+    {
+      "name": "SkylineWebcams — Algeria",
+      "url": "https://www.skylinewebcams.com/en/webcam.html?country=algeria",
+      "result": "404 — Algeria not listed; no public webcams found on SkylineWebcams"
+    },
+    {
+      "name": "SkylineWebcams — Tunisia",
+      "url": "https://www.skylinewebcams.com/en/webcam.html?country=tunisia",
+      "result": "404 — Tunisia not listed; no public webcams found on SkylineWebcams"
+    },
+    {
+      "name": "SkylineWebcams — Morocco",
+      "url": "https://www.skylinewebcams.com/en/webcam.html?country=morocco",
+      "result": "2 public webcams listed: Imsouane Beach and Tangier Bay — both observed OFFLINE/unavailable during research"
+    }
+  ],
   "cities": [],
-  "note": "RESEARCH BLOCKED: Could not reach public sources to verify Algerian public cameras. Do not treat the empty cities list as evidence that no cameras exist — it means verification could not be performed. Populate this file by querying official municipal/transport/press sources per city and recording: source URL, publisher, public status, coordinates (publicly disclosed only), and verification timestamp.",
-  "cameras": [],
+  "cameras": [
+    {
+      "id": "ma-imsouane",
+      "name": "Imsouane Beach",
+      "city": "Imsouane",
+      "country": "Morocco",
+      "latitude": 30.8970,
+      "longitude": -9.7530,
+      "stream_url": null,
+      "snapshot_url": null,
+      "source": "SkylineWebcams (ma-webcams)",
+      "operator": "SkylineWebcams",
+      "category": "beach",
+      "available": false,
+      "verification_confidence": "unverified",
+      "note": "Public source listed on SkylineWebcams but feed observed OFFLINE/unavailable. No live stream URL."
+    },
+    {
+      "id": "ma-tangier-bay",
+      "name": "Tangier Bay",
+      "city": "Tangier",
+      "country": "Morocco",
+      "latitude": 35.7894,
+      "longitude": -5.8114,
+      "stream_url": null,
+      "snapshot_url": null,
+      "source": "SkylineWebcams (ma-webcams)",
+      "operator": "SkylineWebcams",
+      "category": "waterfront",
+      "available": false,
+      "verification_confidence": "unverified",
+      "note": "Public source listed on SkylineWebcams but feed observed OFFLINE/unavailable. No live stream URL."
+    }
+  ],
   "verification_status": "unverified",
-  "private_ips_or_leaked_feeds_included": false
+  "private_ips_or_leaked_feeds_included": false,
+  "note": "RESEARCH RESULT: No verified live public camera feeds for Algeria, Tunisia, or Morocco. Morocco has two public sources (both offline). Algeria and Tunisia have no public sources on SkylineWebcams. Do not fabricate camera markers. Populate from verified public sources only when feeds return online."
 }

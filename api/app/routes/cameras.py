@@ -6,11 +6,11 @@ map until verified. No API keys, passwords, or secrets are ever exposed.
 """
 from __future__ import annotations
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Query
 from pydantic import BaseModel, Field, HttpUrl
 from typing import Optional
 
-from app.providers.cameras.provider import get_provider
+from app.providers.cameras.provider import get_provider, CAMERA_REGISTRY
 
 router = APIRouter(prefix="/api/cameras", tags=["cameras"])
 
@@ -101,12 +101,28 @@ async def verify_camera_url(payload: CameraVerify) -> CameraVerifyResponse:
 
 
 @router.get("/registry")
-async def list_registry() -> dict:
-    """List all camera registry entries with verification metadata."""
-    from app.providers.cameras.provider import CAMERA_REGISTRY
-    cams = []
-    for cam in CAMERA_REGISTRY:
-        cams.append({
+async def list_registry(
+    country: Optional[str] = Query(default=None, description="Filter by country name (case-insensitive)"),
+    city: Optional[str] = Query(default=None, description="Filter by city name (case-insensitive)"),
+    available: Optional[bool] = Query(default=None, description="Filter by availability"),
+) -> dict:
+    """List all camera registry entries with verification metadata.
+
+    Supports optional filtering by country, city, and availability.
+    """
+    provider = get_provider()
+    cams = list(CAMERA_REGISTRY)
+
+    if country:
+        cams = provider.find_by_country(country)
+    if city:
+        cams = [c for c in cams if c.city.lower() == city.lower()]
+    if available is not None:
+        cams = [c for c in cams if c.available == available]
+
+    out = []
+    for cam in cams:
+        out.append({
             "id": cam.id,
             "name": cam.name,
             "city": cam.city,
@@ -128,7 +144,7 @@ async def list_registry() -> dict:
             "submitted_by": cam.submitted_by,
             "submitted_at": cam.submitted_at,
         })
-    return {"cameras": cams, "total": len(cams)}
+    return {"cameras": out, "total": len(out), "filters": {"country": country, "city": city, "available": available}}
 
 
 @router.get("/cities")
@@ -150,3 +166,32 @@ async def list_cities() -> dict:
         if cam.verification_confidence == "verified" and cam.available:
             cities[key]["verified_available"] += 1
     return {"cities": list(cities.values())}
+
+
+@router.get("/countries")
+async def list_countries() -> dict:
+    """List distinct countries with camera registry entries and counts."""
+    provider = get_provider()
+    countries = {}
+    for cam in CAMERA_REGISTRY:
+        key = cam.country
+        if key not in countries:
+            countries[key] = {
+                "country": cam.country,
+                "count": 0,
+                "verified_available": 0,
+            }
+        countries[key]["count"] += 1
+        if cam.verification_confidence == "verified" and cam.available:
+            countries[key]["verified_available"] += 1
+    return {"countries": list(countries.values())}
+
+
+@router.get("/duplicates")
+async def list_duplicates() -> dict:
+    """List registry entries that share the same (city, country) pair.
+
+    Used for admin review of potential duplicate registrations.
+    """
+    provider = get_provider()
+    return {"duplicates": provider.find_duplicates()}

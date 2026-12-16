@@ -1,7 +1,11 @@
 {
   "source": "research/algeria-cameras.json",
   "verification_status": "unverified",
-  "note": "No Algerian public camera coordinates were verified during this recovery pass. Web research was unavailable. Do not fabricate camera markers. Populate from verified public sources only.",
+  "note": "No Algerian, Tunisian, or Moroccan public camera feeds were verified live during this phase. Morocco has two public sources on SkylineWebcams (Imsouane Beach, Tangier Bay) but both were observed OFFLINE/unavailable. All registry entries are discovery leads only — stream URLs pending verification. No private IP addresses or leaked feeds are included.",
   "private_ips_or_leaked_feeds_included": false,
-  "cameras": []
+  "cameras": [],
+  "countries_researched": ["Algeria", "Tunisia", "Morocco"],
+  "verified_live_count": 0,
+  "unavailable_count": 2,
+  "unverified_leads_count": 16
 }
