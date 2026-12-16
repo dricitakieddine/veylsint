@@ -1,0 +1,45 @@
+{
+  "name": "awesome-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A living, searchable map of the best tools on the internet.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "data:research": "node scripts/research-sources.mjs",
+    "data:build": "node scripts/build-entries.mjs",
+    "data:enrich": "node scripts/enrich-atlas.mjs",
+    "data:refresh": "node scripts/refresh-atlas.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "@fontsource-variable/jetbrains-mono": "^5.2.8",
+    "@fontsource-variable/newsreader": "^5.2.8",
+    "@types/leaflet": "^1.9.23",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.1.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.3",
+    "@types/react-dom": "^19.0.2",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^31.0.1",
+    "tailwindcss": "^4.0.0",
+    "terser": "^5.51.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  }
+}

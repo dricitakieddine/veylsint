@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0d0c" />
+    <meta
+      name="description"
+      content="Awesome Atlas is a living, searchable field guide to the best tools, apps, APIs, and open-source projects on the internet."
+    />
+    <meta property="og:title" content="Awesome Atlas — the best tools on the internet, mapped" />
+    <meta
+      property="og:description"
+      content="320 hand-reviewed tools across 16 categories. Understand what a tool does, how it works, and whether it is for you in under 30 seconds."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("atlas-theme");
+          document.documentElement.dataset.theme = stored === "light" ? "light" : "dark";
+        } catch (_) {
+          document.documentElement.dataset.theme = "dark";
+        }
+      })();
+    </script>
+    <title>Awesome Atlas — a field guide to the best tools on the internet</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,136 @@
+﻿[
+  {
+    "id": "best-free-ai-tools",
+    "title": "Best Free & Open AI Tools",
+    "subtitle": "Zero-subscription models, local runners, and agent builders",
+    "description": "Run frontier-class open-weight models on your own GPU, build visual RAG flows, and automate browser or codebase tasks without paying per-seat SaaS markups.",
+    "curator_note": "Start with Ollama + Open WebUI locally, then add Firecrawl and Browser Use when your agents need live web context.",
+    "accent": "emerald",
+    "entry_ids": [
+      "ollama",
+      "open-webui",
+      "dify",
+      "firecrawl",
+      "browser-use",
+      "aider",
+      "cline",
+      "markitdown",
+      "qdrant",
+      "groq-api",
+      "google-ai-studio",
+      "huggingface-spaces"
+    ]
+  },
+  {
+    "id": "tools-every-creator-needs",
+    "title": "Tools Every Creator Needs",
+    "subtitle": "Record, edit, design, and publish without subscription fatigue",
+    "description": "An open-source creative studio spanning crisp screen demos, lossless video trimming, podcast audio mastering, code visuals, and newsletter publishing.",
+    "curator_note": "Cap + LosslessCut + HandBrake is an unbeatable zero-cost video publishing workflow.",
+    "accent": "amber",
+    "entry_ids": [
+      "cap-video",
+      "obs-studio",
+      "screenity",
+      "kdenlive",
+      "losslesscut",
+      "audacity",
+      "handbrake",
+      "squoosh",
+      "carbon",
+      "ray-so",
+      "slidev",
+      "ghost"
+    ]
+  },
+  {
+    "id": "self-hosted-starter-pack",
+    "title": "Self-Hosted Starter Pack",
+    "subtitle": "Reclaim your photos, passwords, notes, and media on one home server",
+    "description": "Battle-tested Docker apps loved by r/selfhosted that replace Google Photos, 1Password, Pocket, Spotify, and cloud PDF converters cleanly.",
+    "curator_note": "Put Caddy or Pangolin in front, Vaultwarden and Immich in Docker, and Uptime Kuma watching everything.",
+    "accent": "sky",
+    "entry_ids": [
+      "immich",
+      "vaultwarden",
+      "paperless-ngx",
+      "stirling-pdf",
+      "audiobookshelf",
+      "jellyfin",
+      "navidrome",
+      "karakeep",
+      "homepage",
+      "uptime-kuma",
+      "adguard-home",
+      "caddy"
+    ]
+  },
+  {
+    "id": "zero-budget-startup-kit",
+    "title": "Zero-Budget Startup Kit",
+    "subtitle": "Ship a real SaaS from idea to paying users for $0/month",
+    "description": "Every building block needed to launch a modern web productâ€”from UI primitives and database auth to product analytics, surveys, scheduling, and automated newsletters.",
+    "curator_note": "Pair Astro or Next.js with shadcn/ui, Supabase or PocketBase, Better Auth, PostHog, and Umami.",
+    "accent": "rose",
+    "entry_ids": [
+      "nextjs",
+      "shadcn-ui",
+      "tailwindcss",
+      "supabase",
+      "pocketbase",
+      "better-auth",
+      "drizzle-orm",
+      "posthog",
+      "umami",
+      "cal-com",
+      "formbricks",
+      "listmonk"
+    ]
+  },
+  {
+    "id": "terminal-cli-powerhouse",
+    "title": "Terminal & CLI Powerhouse",
+    "subtitle": "Rust & Go upgrades for classic Unix shells",
+    "description": "Replace sluggish legacy shell tools with GPU-accelerated terminals, fuzzy pickers, Git TUIs, and SQLite-backed command history.",
+    "curator_note": "Install ripgrep, fd, fzf, zoxide, bat, and lazygit firstâ€”your daily terminal speed doubles in ten minutes.",
+    "accent": "amber",
+    "entry_ids": [
+      "ghostty",
+      "wezterm",
+      "ripgrep",
+      "fzf",
+      "fd",
+      "zoxide",
+      "bat",
+      "eza",
+      "delta",
+      "lazygit",
+      "atuin",
+      "starship",
+      "zellij",
+      "btop"
+    ]
+  },
+  {
+    "id": "essential-awesome-lists",
+    "title": "Essential Awesome Lists",
+    "subtitle": "The highest-signal human-curated maps on GitHub",
+    "description": "Start here when entering a new engineering fieldâ€”peer-vetted directories of free tiers, public APIs, systems blogs, and welcoming open-source repos.",
+    "curator_note": "Bookmark free-for.dev, public-apis, and awesome-selfhosted as permanent engineering references.",
+    "accent": "emerald",
+    "entry_ids": [
+      "sindresorhus-awesome",
+      "awesome-selfhosted",
+      "public-apis",
+      "free-for-dev",
+      "the-book-of-secret-knowledge",
+      "awesome-python",
+      "awesome-go",
+      "awesome-rust",
+      "awesome-mcp-servers",
+      "awesome-privacy",
+      "awesome-for-beginners",
+      "hellogithub"
+    ]
+  }
+]

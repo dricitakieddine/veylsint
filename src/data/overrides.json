@@ -1,0 +1,97 @@
+{
+  "cmdk": {
+    "url": "https://github.com/dip/cmdk",
+    "github_repo": "dip/cmdk",
+    "source": {
+      "name": "GitHub",
+      "url": "https://github.com/dip/cmdk"
+    }
+  },
+  "google-ai-studio": {
+    "url": "https://aistudio.google.com"
+  },
+  "turborepo": {
+    "url": "https://turborepo.dev"
+  },
+  "directus": {
+    "url": "https://directus.com"
+  },
+  "better-auth": {
+    "url": "https://better-auth.com"
+  },
+  "electric-sql": {
+    "url": "https://electric.ax"
+  },
+  "neon": {
+    "url": "https://neon.com"
+  },
+  "questdb": {
+    "url": "https://questdb.com"
+  },
+  "ente": {
+    "url": "https://ente.com"
+  },
+  "karakeep": {
+    "url": "https://karakeep.com"
+  },
+  "appflowy": {
+    "url": "https://appflowy.com"
+  },
+  "pangolin": {
+    "url": "https://pangolin.net"
+  },
+  "losslesscut": {
+    "url": "https://losslesscut.app"
+  },
+  "observable-plot": {
+    "url": "https://observablehq.github.io/plot/"
+  },
+  "awesome-nodejs": {
+    "url": "https://github.com/sindresorhus/awesome-nodejs"
+  },
+  "filebrowser": {
+    "url": "https://github.com/filebrowser/filebrowser",
+    "source": {
+      "name": "GitHub",
+      "url": "https://github.com/filebrowser/filebrowser"
+    }
+  },
+  "crt-sh": {
+    "github_repo": null,
+    "source": {
+      "name": "crt.sh / Sectigo",
+      "url": "https://crt.sh"
+    }
+  },
+  "patterns-dev": {
+    "github_repo": null,
+    "source": {
+      "name": "Patterns.dev",
+      "url": "https://www.patterns.dev"
+    }
+  },
+  "glitchtip": {
+    "github_repo": null,
+    "source": {
+      "name": "GlitchTip / GitLab",
+      "url": "https://gitlab.com/glitchtip/glitchtip-backend"
+    }
+  },
+  "forgejo": {
+    "url": "https://forgejo.org",
+    "github_repo": null,
+    "license": "GPL-3.0",
+    "source": {
+      "name": "Codeberg",
+      "url": "https://codeberg.org/forgejo/forgejo"
+    },
+    "github_stars": null,
+    "last_updated": null
+  },
+  "raycast": {
+    "github_repo": null,
+    "github_stars": null,
+    "last_updated": null,
+    "license": null
+  }
+}

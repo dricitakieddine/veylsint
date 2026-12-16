@@ -1,0 +1,10 @@
+{
+  "checked_at": "2026-12-03T19:58:27.226Z",
+  "total": 320,
+  "ok": 313,
+  "unverified": 7,
+  "dead": 0,
+  "github_refreshed": 302,
+  "licenses_detected": 250,
+  "measured_star_growth": false
+}

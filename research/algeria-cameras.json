@@ -1,0 +1,10 @@
+{
+  "collected_at": null,
+  "method": "Planned live public research by city. Web access was unavailable during this recovery pass, so no camera coordinates, publishers, or verification times could be confirmed. No private IP addresses or leaked feeds are included.",
+  "sources": [],
+  "cities": [],
+  "note": "RESEARCH BLOCKED: Could not reach public sources to verify Algerian public cameras. Do not treat the empty cities list as evidence that no cameras exist — it means verification could not be performed. Populate this file by querying official municipal/transport/press sources per city and recording: source URL, publisher, public status, coordinates (publicly disclosed only), and verification timestamp.",
+  "cameras": [],
+  "verification_status": "unverified",
+  "private_ips_or_leaked_feeds_included": false
+}

@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-12-03T19:58:27.224Z",
+  "total": 320,
+  "ok": 313,
+  "dead_count": 0,
+  "unverified_count": 7,
+  "github_refreshed": 302,
+  "licenses_detected": 250,
+  "measured_star_growth": false,
+  "redirected": [
+    {
+      "id": "firecrawl",
+      "url": "https://firecrawl.dev",
+      "final_url": "https://www.firecrawl.dev/"
+    },
+    {
+      "id": "openhands",
+      "url": "https://openhands.dev",
+      "final_url": "https://www.openhands.dev/"
+    },
+    {
+      "id": "tldraw",
+      "url": "https://tldraw.com",
+      "final_url": "https://www.tldraw.com/"
+    },
+    {
+      "id": "stirling-pdf",
+      "url": "https://www.stirlingpdf.com",
+      "final_url": "https://www.stirling.com/"
+    },
+    {
+      "id": "audiobookshelf",
+      "url": "https://www.audiobookshelf.org",
+      "final_url": "https://audiobookshelf.org/"
+    },
+    {
+      "id": "minio",
+      "url": "https://min.io",
+      "final_url": "https://www.min.io/"
+    }
+  ],
+  "dead_links": [],
+  "unverified_links": [
+    {
+      "id": "mise",
+      "name": "mise",
+      "url": "https://mise.jdx.dev",
+      "http_status": null,
+      "error": "timeout"
+    },
+    {
+      "id": "paperless-ngx",
+      "name": "Paperless-ngx",
+      "url": "https://docs.paperless-ngx.com",
+      "http_status": 403,
+      "error": null
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "url": "https://www.blender.org",
+      "http_status": 403,
+      "error": null
+    },
+    {
+      "id": "crt-sh",
+      "name": "crt.sh",
+      "url": "https://crt.sh",
+      "http_status": null,
+      "error": "timeout"
+    },
+    {
+      "id": "open-library-api",
+      "name": "Open Library API",
+      "url": "https://openlibrary.org/developers/api",
+      "http_status": null,
+      "error": "fetch failed"
+    },
+    {
+      "id": "coingecko-api",
+      "name": "CoinGecko API",
+      "url": "https://www.coingecko.com/en/api",
+      "http_status": 403,
+      "error": null
+    },
+    {
+      "id": "patterns-dev",
+      "name": "Patterns.dev",
+      "url": "https://www.patterns.dev",
+      "http_status": null,
+      "error": "fetch failed"
+    }
+  ]
+}

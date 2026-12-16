@@ -1,0 +1,2435 @@
+{
+  "fetched_at": "2026-12-03T19:58:27.221Z",
+  "repos": {
+    "ollama/ollama": {
+      "ok": true,
+      "stars": 189006,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/ollama/ollama"
+    },
+    "open-webui/open-webui": {
+      "ok": true,
+      "stars": 160151,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/open-webui/open-webui"
+    },
+    "langgenius/dify": {
+      "ok": true,
+      "stars": 162374,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/langgenius/dify"
+    },
+    "firecrawl/firecrawl": {
+      "ok": true,
+      "stars": 216134,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "api",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    "browser-use/browser-use": {
+      "ok": true,
+      "stars": 122690,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/browser-use/browser-use"
+    },
+    "OpenHands/OpenHands": {
+      "ok": true,
+      "stars": 94823,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/OpenHands/OpenHands"
+    },
+    "cline/cline": {
+      "ok": true,
+      "stars": 72047,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/cline/cline"
+    },
+    "Aider-AI/aider": {
+      "ok": true,
+      "stars": 50348,
+      "pushed_at": "2026-05-22",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/Aider-AI/aider"
+    },
+    "vllm-project/vllm": {
+      "ok": true,
+      "stars": 98133,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/vllm-project/vllm"
+    },
+    "langchain-ai/langchain": {
+      "ok": true,
+      "stars": 150353,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    "langflow-ai/langflow": {
+      "ok": true,
+      "stars": 157085,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/langflow-ai/langflow"
+    },
+    "block/goose": {
+      "ok": true,
+      "stars": 57282,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/block/goose"
+    },
+    "huggingface/transformers": {
+      "ok": true,
+      "stars": 169583,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/huggingface/transformers"
+    },
+    "microsoft/markitdown": {
+      "ok": true,
+      "stars": 199660,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/microsoft/markitdown"
+    },
+    "infiniflow/ragflow": {
+      "ok": true,
+      "stars": 95113,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    "BerriAI/litellm": {
+      "ok": true,
+      "stars": 64429,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/BerriAI/litellm"
+    },
+    "qdrant/qdrant": {
+      "ok": true,
+      "stars": 35873,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/qdrant/qdrant"
+    },
+    "danielmiessler/fabric": {
+      "ok": true,
+      "stars": 44842,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/danielmiessler/fabric"
+    },
+    "langfuse/langfuse": {
+      "ok": true,
+      "stars": 38181,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/langfuse/langfuse"
+    },
+    "n8n-io/n8n": {
+      "ok": true,
+      "stars": 213025,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    "activepieces/activepieces": {
+      "ok": true,
+      "stars": 25856,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/activepieces/activepieces"
+    },
+    "windmill-labs/windmill": {
+      "ok": true,
+      "stars": 18973,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/windmill-labs/windmill"
+    },
+    "nocodb/nocodb": {
+      "ok": true,
+      "stars": 65681,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/nocodb/nocodb"
+    },
+    "bram2w/baserow": {
+      "ok": true,
+      "stars": 6426,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/bram2w/baserow"
+    },
+    "appsmithorg/appsmith": {
+      "ok": true,
+      "stars": 41342,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/appsmithorg/appsmith"
+    },
+    "Budibase/budibase": {
+      "ok": true,
+      "stars": 28466,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/Budibase/budibase"
+    },
+    "calcom/cal.com": {
+      "ok": true,
+      "stars": 50571,
+      "pushed_at": "2026-11-13",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/calcom/cal.com"
+    },
+    "formbricks/formbricks": {
+      "ok": true,
+      "stars": 13334,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/formbricks/formbricks"
+    },
+    "huginn/huginn": {
+      "ok": true,
+      "stars": 50687,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/huginn/huginn"
+    },
+    "node-red/node-red": {
+      "ok": true,
+      "stars": 23922,
+      "pushed_at": "2026-11-24",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/node-red/node-red"
+    },
+    "dgtlmoon/changedetection.io": {
+      "ok": true,
+      "stars": 36211,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/dgtlmoon/changedetection.io"
+    },
+    "triggerdotdev/trigger.dev": {
+      "ok": true,
+      "stars": 16870,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/triggerdotdev/trigger.dev"
+    },
+    "temporalio/temporal": {
+      "ok": true,
+      "stars": 24862,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/temporalio/temporal"
+    },
+    "microsoft/playwright": {
+      "ok": true,
+      "stars": 101696,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/microsoft/playwright"
+    },
+    "knadh/listmonk": {
+      "ok": true,
+      "stars": 24554,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "api",
+      "url": "https://github.com/knadh/listmonk"
+    },
+    "nocobase/nocobase": {
+      "ok": true,
+      "stars": 25115,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/nocobase/nocobase"
+    },
+    "directus/directus": {
+      "ok": true,
+      "stars": 38831,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/directus/directus"
+    },
+    "caronc/apprise": {
+      "ok": true,
+      "stars": 17935,
+      "pushed_at": "2026-12-03",
+      "license": "BSD-2-Clause",
+      "source": "api",
+      "url": "https://github.com/caronc/apprise"
+    },
+    "heyform/heyform": {
+      "ok": true,
+      "stars": 9096,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "api",
+      "url": "https://github.com/heyform/heyform"
+    },
+    "vercel/next.js": {
+      "ok": true,
+      "stars": 143945,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/vercel/next.js"
+    },
+    "withastro/astro": {
+      "ok": true,
+      "stars": 64461,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/withastro/astro"
+    },
+    "vitejs/vite": {
+      "ok": true,
+      "stars": 84348,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/vitejs/vite"
+    },
+    "tailwindlabs/tailwindcss": {
+      "ok": true,
+      "stars": 99118,
+      "pushed_at": "2026-11-27",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/tailwindlabs/tailwindcss"
+    },
+    "sveltejs/kit": {
+      "ok": true,
+      "stars": 20936,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/sveltejs/kit"
+    },
+    "honojs/hono": {
+      "ok": true,
+      "stars": 33274,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/honojs/hono"
+    },
+    "trpc/trpc": {
+      "ok": true,
+      "stars": 40997,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/trpc/trpc"
+    },
+    "TanStack/query": {
+      "ok": true,
+      "stars": 50804,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/TanStack/query"
+    },
+    "better-auth/better-auth": {
+      "ok": true,
+      "stars": 30982,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/better-auth/better-auth"
+    },
+    "colinhacks/zod": {
+      "ok": true,
+      "stars": 44600,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/colinhacks/zod"
+    },
+    "drizzle-team/drizzle-orm": {
+      "ok": true,
+      "stars": 36538,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "api",
+      "url": "https://github.com/drizzle-team/drizzle-orm"
+    },
+    "oven-sh/bun": {
+      "ok": true,
+      "stars": 97204,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/oven-sh/bun"
+    },
+    "payloadcms/payload": {
+      "ok": true,
+      "stars": 46124,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/payloadcms/payload"
+    },
+    "bigskysoftware/htmx": {
+      "ok": true,
+      "stars": 49671,
+      "pushed_at": "2026-11-20",
+      "license": null,
+      "source": "api",
+      "url": "https://github.com/bigskysoftware/htmx"
+    },
+    "remix-run/react-router": {
+      "ok": true,
+      "stars": 56660,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/remix-run/react-router"
+    },
+    "nuxt/nuxt": {
+      "ok": true,
+      "stars": 61188,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/nuxt/nuxt"
+    },
+    "mrdoob/three.js": {
+      "ok": true,
+      "stars": 120187,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/mrdoob/three.js"
+    },
+    "elysiajs/elysia": {
+      "ok": true,
+      "stars": 19480,
+      "pushed_at": "2026-11-25",
+      "license": "MIT",
+      "source": "api",
+      "url": "https://github.com/elysiajs/elysia"
+    },
+    "QwikDev/partytown": {
+      "ok": true,
+      "stars": 13841,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/QwikDev/partytown"
+    },
+    "vercel/turborepo": {
+      "ok": true,
+      "stars": 31414,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/vercel/turborepo"
+    },
+    "shadcn-ui/ui": {
+      "ok": true,
+      "stars": 129792,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/shadcn-ui/ui"
+    },
+    "penpot/penpot": {
+      "ok": true,
+      "stars": 63118,
+      "pushed_at": "2026-12-03",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/penpot/penpot"
+    },
+    "lucide-icons/lucide": {
+      "ok": true,
+      "stars": 26247,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/lucide-icons/lucide"
+    },
+    "radix-ui/primitives": {
+      "ok": true,
+      "stars": 19779,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/radix-ui/primitives"
+    },
+    "motiondivision/motion": {
+      "ok": true,
+      "stars": 36024,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/motiondivision/motion"
+    },
+    "excalidraw/excalidraw": {
+      "ok": true,
+      "stars": 136776,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    "tldraw/tldraw": {
+      "ok": true,
+      "stars": 51714,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/tldraw/tldraw"
+    },
+    "phosphor-icons/core": {
+      "ok": true,
+      "stars": 415,
+      "pushed_at": "2026-01-06",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/phosphor-icons/core"
+    },
+    "storybookjs/storybook": {
+      "ok": true,
+      "stars": 91866,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/storybookjs/storybook"
+    },
+    "saadeghi/daisyui": {
+      "ok": true,
+      "stars": 43080,
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/saadeghi/daisyui"
+    },
+    "fontsource/fontsource": {
+      "ok": true,
+      "stars": 6314,
+      "pushed_at": "2026-11-28",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/fontsource/fontsource"
+    },
+    "serafimcloud/21st": {
+      "ok": true,
+      "stars": 5608,
+      "pushed_at": "2025-05-28",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/serafimcloud/21st"
+    },
+    "tabler/tabler-icons": {
+      "ok": true,
+      "stars": 22920,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/tabler/tabler-icons"
+    },
+    "emilkowalski/vaul": {
+      "ok": true,
+      "stars": 8816,
+      "pushed_at": "2025-10-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/emilkowalski/vaul"
+    },
+    "emilkowalski/sonner": {
+      "ok": true,
+      "stars": 13410,
+      "pushed_at": "2026-08-10",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/emilkowalski/sonner"
+    },
+    "pacocoursey/cmdk": {
+      "ok": true,
+      "stars": 13291,
+      "pushed_at": "2025-10-29",
+      "license": "MIT",
+      "url": "https://github.com/pacocoursey/cmdk"
+    },
+    "rive-app/rive-wasm": {
+      "ok": true,
+      "stars": 1050,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/rive-app/rive-wasm"
+    },
+    "mantinedev/mantine": {
+      "ok": true,
+      "stars": 32057,
+      "pushed_at": "2026-11-28",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/mantinedev/mantine"
+    },
+    "magicuidesign/magicui": {
+      "ok": true,
+      "stars": 23822,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/magicuidesign/magicui"
+    },
+    "zed-industries/zed": {
+      "ok": true,
+      "stars": 96269,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/zed-industries/zed"
+    },
+    "neovim/neovim": {
+      "ok": true,
+      "stars": 104163,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/neovim/neovim"
+    },
+    "usebruno/bruno": {
+      "ok": true,
+      "stars": 48709,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/usebruno/bruno"
+    },
+    "hoppscotch/hoppscotch": {
+      "ok": true,
+      "stars": 81034,
+      "pushed_at": "2026-11-30",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/hoppscotch/hoppscotch"
+    },
+    "vitest-dev/vitest": {
+      "ok": true,
+      "stars": 17625,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/vitest-dev/vitest"
+    },
+    "biomejs/biome": {
+      "ok": true,
+      "stars": 26325,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/biomejs/biome"
+    },
+    "withastro/starlight": {
+      "ok": true,
+      "stars": 9697,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/withastro/starlight"
+    },
+    "scalar/scalar": {
+      "ok": true,
+      "stars": 16488,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/scalar/scalar"
+    },
+    "nektos/act": {
+      "ok": true,
+      "stars": 72857,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/nektos/act"
+    },
+    "gitleaks/gitleaks": {
+      "ok": true,
+      "stars": 31510,
+      "pushed_at": "2026-11-25",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/gitleaks/gitleaks"
+    },
+    "freeCodeCamp/devdocs": {
+      "ok": true,
+      "stars": 39687,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/freeCodeCamp/devdocs"
+    },
+    "CorentinTh/it-tools": {
+      "ok": true,
+      "stars": 41414,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/CorentinTh/it-tools"
+    },
+    "helix-editor/helix": {
+      "ok": true,
+      "stars": 47204,
+      "pushed_at": "2026-11-30",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/helix-editor/helix"
+    },
+    "dagger/dagger": {
+      "ok": true,
+      "stars": 16669,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/dagger/dagger"
+    },
+    "loft-sh/devpod": {
+      "ok": true,
+      "stars": 15351,
+      "pushed_at": "2025-11-14",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/loft-sh/devpod"
+    },
+    "mountain-loop/yaak": {
+      "ok": true,
+      "stars": 19584,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/mountain-loop/yaak"
+    },
+    "astral-sh/uv": {
+      "ok": true,
+      "stars": 92912,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/astral-sh/uv"
+    },
+    "astral-sh/ruff": {
+      "ok": true,
+      "stars": 51708,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/astral-sh/ruff"
+    },
+    "localstack/localstack": {
+      "ok": true,
+      "stars": 65098,
+      "pushed_at": "2026-03-23",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/localstack/localstack"
+    },
+    "ghostty-org/ghostty": {
+      "ok": true,
+      "stars": 64775,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/ghostty-org/ghostty"
+    },
+    "wezterm/wezterm": {
+      "ok": true,
+      "stars": 29778,
+      "pushed_at": "2026-11-30",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/wezterm/wezterm"
+    },
+    "BurntSushi/ripgrep": {
+      "ok": true,
+      "stars": 70710,
+      "pushed_at": "2026-11-24",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/BurntSushi/ripgrep"
+    },
+    "junegunn/fzf": {
+      "ok": true,
+      "stars": 84733,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/junegunn/fzf"
+    },
+    "starship/starship": {
+      "ok": true,
+      "stars": 61103,
+      "pushed_at": "2026-11-30",
+      "license": "ISC",
+      "source": "ungh",
+      "url": "https://github.com/starship/starship"
+    },
+    "jesseduffield/lazygit": {
+      "ok": true,
+      "stars": 84271,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/jesseduffield/lazygit"
+    },
+    "ajeetdsouza/zoxide": {
+      "ok": true,
+      "stars": 40975,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/ajeetdsouza/zoxide"
+    },
+    "sharkdp/bat": {
+      "ok": true,
+      "stars": 61693,
+      "pushed_at": "2026-12-01",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/sharkdp/bat"
+    },
+    "eza-community/eza": {
+      "ok": true,
+      "stars": 24232,
+      "pushed_at": "2026-08-06",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/eza-community/eza"
+    },
+    "sharkdp/fd": {
+      "ok": true,
+      "stars": 45383,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/sharkdp/fd"
+    },
+    "dandavison/delta": {
+      "ok": true,
+      "stars": 33010,
+      "pushed_at": "2026-11-30",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/dandavison/delta"
+    },
+    "zellij-org/zellij": {
+      "ok": true,
+      "stars": 36463,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/zellij-org/zellij"
+    },
+    "sxyazi/yazi": {
+      "ok": true,
+      "stars": 43844,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/sxyazi/yazi"
+    },
+    "atuinsh/atuin": {
+      "ok": true,
+      "stars": 32802,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/atuinsh/atuin"
+    },
+    "casey/just": {
+      "ok": true,
+      "stars": 36998,
+      "pushed_at": "2026-11-15",
+      "license": "CC0-1.0",
+      "source": "ungh",
+      "url": "https://github.com/casey/just"
+    },
+    "jdx/mise": {
+      "ok": true,
+      "stars": 36757,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/jdx/mise"
+    },
+    "jqlang/jq": {
+      "ok": true,
+      "stars": 36543,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/jqlang/jq"
+    },
+    "aristocratos/btop": {
+      "ok": true,
+      "stars": 35622,
+      "pushed_at": "2026-11-28",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/aristocratos/btop"
+    },
+    "jesseduffield/lazydocker": {
+      "ok": true,
+      "stars": 53523,
+      "pushed_at": "2026-11-15",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/jesseduffield/lazydocker"
+    },
+    "charmbracelet/gum": {
+      "ok": true,
+      "stars": 24768,
+      "pushed_at": "2026-11-30",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/charmbracelet/gum"
+    },
+    "immich-app/immich": {
+      "ok": true,
+      "stars": 120741,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/immich-app/immich"
+    },
+    "paperless-ngx/paperless-ngx": {
+      "ok": true,
+      "stars": 48906,
+      "pushed_at": "2026-12-03",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/paperless-ngx/paperless-ngx"
+    },
+    "Stirling-Tools/Stirling-PDF": {
+      "ok": true,
+      "stars": 97960,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF"
+    },
+    "advplyr/audiobookshelf": {
+      "ok": true,
+      "stars": 15190,
+      "pushed_at": "2026-12-01",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/advplyr/audiobookshelf"
+    },
+    "jellyfin/jellyfin": {
+      "ok": true,
+      "stars": 60001,
+      "pushed_at": "2026-12-02",
+      "license": "LGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/jellyfin/jellyfin"
+    },
+    "home-assistant/core": {
+      "ok": true,
+      "stars": 92698,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/home-assistant/core"
+    },
+    "gethomepage/homepage": {
+      "ok": true,
+      "stars": 33921,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/gethomepage/homepage"
+    },
+    "glanceapp/glance": {
+      "ok": true,
+      "stars": 38474,
+      "pushed_at": "2026-11-29",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/glanceapp/glance"
+    },
+    "FreshRSS/FreshRSS": {
+      "ok": true,
+      "stars": 16725,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/FreshRSS/FreshRSS"
+    },
+    "karakeep-app/karakeep": {
+      "ok": true,
+      "stars": 31005,
+      "pushed_at": "2026-11-29",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/karakeep-app/karakeep"
+    },
+    "actualbudget/actual": {
+      "ok": true,
+      "stars": 30604,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/actualbudget/actual"
+    },
+    "syncthing/syncthing": {
+      "ok": true,
+      "stars": 91196,
+      "pushed_at": "2026-12-01",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/syncthing/syncthing"
+    },
+    "nextcloud/server": {
+      "ok": true,
+      "stars": 37710,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/nextcloud/server"
+    },
+    "binwiederhier/ntfy": {
+      "ok": true,
+      "stars": 35861,
+      "pushed_at": "2026-12-01",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/binwiederhier/ntfy"
+    },
+    "go-gitea/gitea": {
+      "ok": true,
+      "stars": 59425,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/go-gitea/gitea"
+    },
+    "navidrome/navidrome": {
+      "ok": true,
+      "stars": 25106,
+      "pushed_at": "2026-12-01",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/navidrome/navidrome"
+    },
+    "filebrowser/filebrowser": {
+      "ok": true,
+      "stars": 35818,
+      "pushed_at": "2026-07-31",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/filebrowser/filebrowser"
+    },
+    "mealie-recipes/mealie": {
+      "ok": true,
+      "stars": 14074,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/mealie-recipes/mealie"
+    },
+    "TandoorRecipes/recipes": {
+      "ok": true,
+      "stars": 8756,
+      "pushed_at": "2026-12-01",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/TandoorRecipes/recipes"
+    },
+    "logseq/logseq": {
+      "ok": true,
+      "stars": 45779,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/logseq/logseq"
+    },
+    "toeverything/AFFiNE": {
+      "ok": true,
+      "stars": 81643,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/toeverything/AFFiNE"
+    },
+    "AppFlowy-IO/AppFlowy": {
+      "ok": true,
+      "stars": 79884,
+      "pushed_at": "2026-11-15",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy"
+    },
+    "raycast/extensions": {
+      "ok": true,
+      "stars": 7868,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "url": "https://github.com/raycast/extensions"
+    },
+    "makeplane/plane": {
+      "ok": true,
+      "stars": 63698,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/makeplane/plane"
+    },
+    "outline/outline": {
+      "ok": true,
+      "stars": 41452,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/outline/outline"
+    },
+    "siyuan-note/siyuan": {
+      "ok": true,
+      "stars": 47509,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/siyuan-note/siyuan"
+    },
+    "johannesjo/super-productivity": {
+      "ok": true,
+      "stars": 24283,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/johannesjo/super-productivity"
+    },
+    "go-vikunja/vikunja": {
+      "ok": true,
+      "stars": 6254,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/go-vikunja/vikunja"
+    },
+    "laurent22/joplin": {
+      "ok": true,
+      "stars": 57453,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/laurent22/joplin"
+    },
+    "streetwriters/notesnook": {
+      "ok": true,
+      "stars": 14997,
+      "pushed_at": "2026-12-03",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/streetwriters/notesnook"
+    },
+    "silverbulletmd/silverbullet": {
+      "ok": true,
+      "stars": 6708,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/silverbulletmd/silverbullet"
+    },
+    "usememos/memos": {
+      "ok": true,
+      "stars": 64851,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/usememos/memos"
+    },
+    "blinkospace/blinko": {
+      "ok": true,
+      "stars": 11276,
+      "pushed_at": "2026-11-26",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/blinkospace/blinko"
+    },
+    "docmost/docmost": {
+      "ok": true,
+      "stars": 22497,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/docmost/docmost"
+    },
+    "plankanban/planka": {
+      "ok": true,
+      "stars": 12735,
+      "pushed_at": "2026-11-24",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/plankanban/planka"
+    },
+    "ActivityWatch/activitywatch": {
+      "ok": true,
+      "stars": 19938,
+      "pushed_at": "2026-12-01",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/ActivityWatch/activitywatch"
+    },
+    "kimai/kimai": {
+      "ok": true,
+      "stars": 5200,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/kimai/kimai"
+    },
+    "espanso/espanso": {
+      "ok": true,
+      "stars": 14871,
+      "pushed_at": "2026-11-30",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/espanso/espanso"
+    },
+    "duckdb/duckdb": {
+      "ok": true,
+      "stars": 43638,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/duckdb/duckdb"
+    },
+    "PostHog/posthog": {
+      "ok": true,
+      "stars": 41331,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/PostHog/posthog"
+    },
+    "umami-software/umami": {
+      "ok": true,
+      "stars": 40539,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/umami-software/umami"
+    },
+    "plausible/analytics": {
+      "ok": true,
+      "stars": 29996,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/plausible/analytics"
+    },
+    "metabase/metabase": {
+      "ok": true,
+      "stars": 50780,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/metabase/metabase"
+    },
+    "apache/superset": {
+      "ok": true,
+      "stars": 75777,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/apache/superset"
+    },
+    "pola-rs/polars": {
+      "ok": true,
+      "stars": 40672,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/pola-rs/polars"
+    },
+    "marimo-team/marimo": {
+      "ok": true,
+      "stars": 23855,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/marimo-team/marimo"
+    },
+    "evidence-dev/evidence": {
+      "ok": true,
+      "stars": 7166,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/evidence-dev/evidence"
+    },
+    "dbt-labs/dbt-core": {
+      "ok": true,
+      "stars": 14241,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/dbt-labs/dbt-core"
+    },
+    "ClickHouse/ClickHouse": {
+      "ok": true,
+      "stars": 51305,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/ClickHouse/ClickHouse"
+    },
+    "lightdash/lightdash": {
+      "ok": true,
+      "stars": 6271,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/lightdash/lightdash"
+    },
+    "airbytehq/airbyte": {
+      "ok": true,
+      "stars": 22475,
+      "pushed_at": "2026-12-03",
+      "license": "Elastic-2.0",
+      "source": "ungh",
+      "url": "https://github.com/airbytehq/airbyte"
+    },
+    "dlt-hub/dlt": {
+      "ok": true,
+      "stars": 6172,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/dlt-hub/dlt"
+    },
+    "streamlit/streamlit": {
+      "ok": true,
+      "stars": 46609,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/streamlit/streamlit"
+    },
+    "apache/echarts": {
+      "ok": true,
+      "stars": 67865,
+      "pushed_at": "2026-11-25",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/apache/echarts"
+    },
+    "dagster-io/dagster": {
+      "ok": true,
+      "stars": 16506,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/dagster-io/dagster"
+    },
+    "grafana/grafana": {
+      "ok": true,
+      "stars": 78444,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/grafana/grafana"
+    },
+    "observablehq/plot": {
+      "ok": true,
+      "stars": 5444,
+      "pushed_at": "2026-11-05",
+      "license": "ISC",
+      "source": "ungh",
+      "url": "https://github.com/observablehq/plot"
+    },
+    "openobserve/openobserve": {
+      "ok": true,
+      "stars": 23265,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/openobserve/openobserve"
+    },
+    "supabase/supabase": {
+      "ok": true,
+      "stars": 115786,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/supabase/supabase"
+    },
+    "pocketbase/pocketbase": {
+      "ok": true,
+      "stars": 61632,
+      "pushed_at": "2026-10-26",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/pocketbase/pocketbase"
+    },
+    "appwrite/appwrite": {
+      "ok": true,
+      "stars": 58780,
+      "pushed_at": "2026-12-03",
+      "license": "BSD-3-Clause",
+      "source": "ungh",
+      "url": "https://github.com/appwrite/appwrite"
+    },
+    "tursodatabase/libsql": {
+      "ok": true,
+      "stars": 17448,
+      "pushed_at": "2026-11-20",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/tursodatabase/libsql"
+    },
+    "neondatabase/neon": {
+      "ok": true,
+      "stars": 23458,
+      "pushed_at": "2026-08-31",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/neondatabase/neon"
+    },
+    "meilisearch/meilisearch": {
+      "ok": true,
+      "stars": 60099,
+      "pushed_at": "2026-12-03",
+      "license": "BUSL-1.1",
+      "source": "ungh",
+      "url": "https://github.com/meilisearch/meilisearch"
+    },
+    "typesense/typesense": {
+      "ok": true,
+      "stars": 27199,
+      "pushed_at": "2026-11-27",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/typesense/typesense"
+    },
+    "valkey-io/valkey": {
+      "ok": true,
+      "stars": 27971,
+      "pushed_at": "2026-12-03",
+      "license": "BSD-3-Clause",
+      "source": "ungh",
+      "url": "https://github.com/valkey-io/valkey"
+    },
+    "dragonflydb/dragonfly": {
+      "ok": true,
+      "stars": 32001,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/dragonflydb/dragonfly"
+    },
+    "nats-io/nats-server": {
+      "ok": true,
+      "stars": 21306,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/nats-io/nats-server"
+    },
+    "minio/minio": {
+      "ok": true,
+      "stars": 61303,
+      "pushed_at": "2026-04-24",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/minio/minio"
+    },
+    "pgvector/pgvector": {
+      "ok": true,
+      "stars": 23911,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/pgvector/pgvector"
+    },
+    "surrealdb/surrealdb": {
+      "ok": true,
+      "stars": 33389,
+      "pushed_at": "2026-11-17",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/surrealdb/surrealdb"
+    },
+    "benbjohnson/litestream": {
+      "ok": true,
+      "stars": 14773,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/benbjohnson/litestream"
+    },
+    "electric-sql/electric": {
+      "ok": true,
+      "stars": 10445,
+      "pushed_at": "2026-12-01",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/electric-sql/electric"
+    },
+    "electric-sql/pglite": {
+      "ok": true,
+      "stars": 16408,
+      "pushed_at": "2026-11-30",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/electric-sql/pglite"
+    },
+    "hasura/graphql-engine": {
+      "ok": true,
+      "stars": 32126,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/hasura/graphql-engine"
+    },
+    "get-convex/convex-backend": {
+      "ok": true,
+      "stars": 12827,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/get-convex/convex-backend"
+    },
+    "questdb/questdb": {
+      "ok": true,
+      "stars": 17572,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/questdb/questdb"
+    },
+    "keycloak/keycloak": {
+      "ok": true,
+      "stars": 38190,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/keycloak/keycloak"
+    },
+    "dani-garcia/vaultwarden": {
+      "ok": true,
+      "stars": 72006,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/dani-garcia/vaultwarden"
+    },
+    "aquasecurity/trivy": {
+      "ok": true,
+      "stars": 39991,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/aquasecurity/trivy"
+    },
+    "semgrep/semgrep": {
+      "ok": true,
+      "stars": 18166,
+      "pushed_at": "2026-12-03",
+      "license": "LGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/semgrep/semgrep"
+    },
+    "trufflesecurity/trufflehog": {
+      "ok": true,
+      "stars": 29853,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/trufflesecurity/trufflehog"
+    },
+    "AdguardTeam/AdGuardHome": {
+      "ok": true,
+      "stars": 39024,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/AdguardTeam/AdGuardHome"
+    },
+    "crowdsecurity/crowdsec": {
+      "ok": true,
+      "stars": 15896,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/crowdsecurity/crowdsec"
+    },
+    "authelia/authelia": {
+      "ok": true,
+      "stars": 29818,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/authelia/authelia"
+    },
+    "goauthentik/authentik": {
+      "ok": true,
+      "stars": 26561,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/goauthentik/authentik"
+    },
+    "juanfont/headscale": {
+      "ok": true,
+      "stars": 46338,
+      "pushed_at": "2026-12-02",
+      "license": "BSD-3-Clause",
+      "source": "ungh",
+      "url": "https://github.com/juanfont/headscale"
+    },
+    "netbirdio/netbird": {
+      "ok": true,
+      "stars": 31462,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/netbirdio/netbird"
+    },
+    "Lissy93/web-check": {
+      "ok": true,
+      "stars": 35720,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/Lissy93/web-check"
+    },
+    "projectdiscovery/nuclei": {
+      "ok": true,
+      "stars": 33537,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/projectdiscovery/nuclei"
+    },
+    "keepassxreboot/keepassxc": {
+      "ok": true,
+      "stars": 30348,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/keepassxreboot/keepassxc"
+    },
+    "Infisical/infisical": {
+      "ok": true,
+      "stars": 31047,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/Infisical/infisical"
+    },
+    "gchq/CyberChef": {
+      "ok": true,
+      "stars": 36654,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/gchq/CyberChef"
+    },
+    "safing/portmaster": {
+      "ok": true,
+      "stars": 14210,
+      "pushed_at": "2026-11-30",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/safing/portmaster"
+    },
+    "ente-io/ente": {
+      "ok": true,
+      "stars": 30743,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/ente-io/ente"
+    },
+    "cryptpad/cryptpad": {
+      "ok": true,
+      "stars": 8119,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/cryptpad/cryptpad"
+    },
+    "zaproxy/zaproxy": {
+      "ok": true,
+      "stars": 16363,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/zaproxy/zaproxy"
+    },
+    "undergroundwires/privacy.sexy": {
+      "ok": true,
+      "stars": 6190,
+      "pushed_at": "2026-02-13",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/undergroundwires/privacy.sexy"
+    },
+    "obsproject/obs-studio": {
+      "ok": true,
+      "stars": 80438,
+      "pushed_at": "2026-12-02",
+      "license": "LGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/obsproject/obs-studio"
+    },
+    "CapSoftware/Cap": {
+      "ok": true,
+      "stars": 25871,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/CapSoftware/Cap"
+    },
+    "alyssaxuu/screenity": {
+      "ok": true,
+      "stars": 19028,
+      "pushed_at": "2026-11-25",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/alyssaxuu/screenity"
+    },
+    "remotion-dev/remotion": {
+      "ok": true,
+      "stars": 77281,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/remotion-dev/remotion"
+    },
+    "KDE/kdenlive": {
+      "ok": true,
+      "stars": 6251,
+      "pushed_at": "2026-12-03",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/KDE/kdenlive"
+    },
+    "audacity/audacity": {
+      "ok": true,
+      "stars": 19236,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/audacity/audacity"
+    },
+    "slidevjs/slidev": {
+      "ok": true,
+      "stars": 49722,
+      "pushed_at": "2026-11-29",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/slidevjs/slidev"
+    },
+    "TryGhost/Ghost": {
+      "ok": true,
+      "stars": 55973,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/TryGhost/Ghost"
+    },
+    "carbon-app/carbon": {
+      "ok": true,
+      "stars": 36153,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/carbon-app/carbon"
+    },
+    "HandBrake/HandBrake": {
+      "ok": true,
+      "stars": 25226,
+      "pushed_at": "2026-12-03",
+      "license": "LGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/HandBrake/HandBrake"
+    },
+    "mifi/lossless-cut": {
+      "ok": true,
+      "stars": 46632,
+      "pushed_at": "2026-11-25",
+      "license": "LGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/mifi/lossless-cut"
+    },
+    "ShareX/ShareX": {
+      "ok": true,
+      "stars": 41609,
+      "pushed_at": "2026-12-01",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/ShareX/ShareX"
+    },
+    "flameshot-org/flameshot": {
+      "ok": true,
+      "stars": 31797,
+      "pushed_at": "2026-12-01",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/flameshot-org/flameshot"
+    },
+    "blender/blender": {
+      "ok": true,
+      "stars": 22985,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/blender/blender"
+    },
+    "upscayl/upscayl": {
+      "ok": true,
+      "stars": 53586,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/upscayl/upscayl"
+    },
+    "inkscape/inkscape": {
+      "ok": true,
+      "stars": 4175,
+      "pushed_at": "2022-03-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/inkscape/inkscape"
+    },
+    "GoogleChromeLabs/squoosh": {
+      "ok": true,
+      "stars": 26258,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/GoogleChromeLabs/squoosh"
+    },
+    "FFmpeg/FFmpeg": {
+      "ok": true,
+      "stars": 68804,
+      "pushed_at": "2026-12-03",
+      "license": "LGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/FFmpeg/FFmpeg"
+    },
+    "raycast/ray-so": {
+      "ok": true,
+      "stars": 2382,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/raycast/ray-so"
+    },
+    "mltframework/shotcut": {
+      "ok": true,
+      "stars": 15855,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/mltframework/shotcut"
+    },
+    "open-meteo/open-meteo": {
+      "ok": true,
+      "stars": 6762,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/open-meteo/open-meteo"
+    },
+    "lineofflight/frankfurter": {
+      "ok": true,
+      "stars": 2163,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/lineofflight/frankfurter"
+    },
+    "apilayer/restcountries": {
+      "ok": true,
+      "stars": 2266,
+      "pushed_at": "2023-11-27",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/apilayer/restcountries"
+    },
+    "osm-search/Nominatim": {
+      "ok": true,
+      "stars": 4584,
+      "pushed_at": "2026-12-01",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/osm-search/Nominatim"
+    },
+    "google/osv.dev": {
+      "ok": true,
+      "stars": 3106,
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/google/osv.dev"
+    },
+    "internetarchive/openlibrary": {
+      "ok": true,
+      "stars": 6995,
+      "pushed_at": "2026-12-03",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/internetarchive/openlibrary"
+    },
+    "wikimedia/restbase": {
+      "ok": true,
+      "stars": 111,
+      "pushed_at": "2025-08-18",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/wikimedia/restbase"
+    },
+    "algolia/hn-search": {
+      "ok": true,
+      "stars": 608,
+      "pushed_at": "2023-11-04",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/algolia/hn-search"
+    },
+    "PokeAPI/pokeapi": {
+      "ok": true,
+      "stars": 5501,
+      "pushed_at": "2026-12-03",
+      "license": "BSD-2-Clause",
+      "source": "ungh",
+      "url": "https://github.com/PokeAPI/pokeapi"
+    },
+    "typicode/jsonplaceholder": {
+      "ok": true,
+      "stars": 5264,
+      "pushed_at": "2024-07-10",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/typicode/jsonplaceholder"
+    },
+    "dicebear/dicebear": {
+      "ok": true,
+      "stars": 10194,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/dicebear/dicebear"
+    },
+    "ideal-postcodes/postcodes.io": {
+      "ok": true,
+      "stars": 1421,
+      "pushed_at": "2026-11-24",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/ideal-postcodes/postcodes.io"
+    },
+    "codecrafters-io/build-your-own-x": {
+      "ok": true,
+      "stars": 567042,
+      "pushed_at": "2026-11-19",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/codecrafters-io/build-your-own-x"
+    },
+    "kamranahmedse/developer-roadmap": {
+      "ok": true,
+      "stars": 373224,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/kamranahmedse/developer-roadmap"
+    },
+    "freeCodeCamp/freeCodeCamp": {
+      "ok": true,
+      "stars": 459895,
+      "pushed_at": "2026-12-03",
+      "license": "BSD-2-Clause",
+      "source": "ungh",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+    },
+    "donnemartin/system-design-primer": {
+      "ok": true,
+      "stars": 380082,
+      "pushed_at": "2026-09-15",
+      "license": "CC-BY-4.0",
+      "source": "ungh",
+      "url": "https://github.com/donnemartin/system-design-primer"
+    },
+    "ByteByteGoHq/system-design-101": {
+      "ok": true,
+      "stars": 91508,
+      "pushed_at": "2025-04-04",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/ByteByteGoHq/system-design-101"
+    },
+    "TheOdinProject/curriculum": {
+      "ok": true,
+      "stars": 13309,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/TheOdinProject/curriculum"
+    },
+    "exercism/exercism": {
+      "ok": true,
+      "stars": 7613,
+      "pushed_at": "2026-09-22",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/exercism/exercism"
+    },
+    "ossu/computer-science": {
+      "ok": true,
+      "stars": 211846,
+      "pushed_at": "2026-11-09",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/ossu/computer-science"
+    },
+    "jwasham/coding-interview-university": {
+      "ok": true,
+      "stars": 365358,
+      "pushed_at": "2026-11-07",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/jwasham/coding-interview-university"
+    },
+    "missing-semester/missing-semester": {
+      "ok": true,
+      "stars": 6247,
+      "pushed_at": "2026-10-08",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/missing-semester/missing-semester"
+    },
+    "rasbt/LLMs-from-scratch": {
+      "ok": true,
+      "stars": 109476,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/rasbt/LLMs-from-scratch"
+    },
+    "fullstack-hy2020/fullstack-hy2020.github.io": {
+      "ok": true,
+      "stars": 2256,
+      "pushed_at": "2026-10-17",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/fullstack-hy2020/fullstack-hy2020.github.io"
+    },
+    "pcottle/learnGitBranching": {
+      "ok": true,
+      "stars": 34271,
+      "pushed_at": "2026-11-30",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/pcottle/learnGitBranching"
+    },
+    "yangshun/tech-interview-handbook": {
+      "ok": true,
+      "stars": 143847,
+      "pushed_at": "2026-08-07",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/yangshun/tech-interview-handbook"
+    },
+    "mdn/content": {
+      "ok": true,
+      "stars": 11185,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/mdn/content"
+    },
+    "papers-we-love/papers-we-love": {
+      "ok": true,
+      "stars": 112078,
+      "pushed_at": "2026-10-28",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/papers-we-love/papers-we-love"
+    },
+    "EbookFoundation/free-programming-books": {
+      "ok": true,
+      "stars": 403109,
+      "pushed_at": "2026-12-02",
+      "license": "CC-BY-4.0",
+      "source": "ungh",
+      "url": "https://github.com/EbookFoundation/free-programming-books"
+    },
+    "coollabsio/coolify": {
+      "ok": true,
+      "stars": 67523,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/coollabsio/coolify"
+    },
+    "dokploy/dokploy": {
+      "ok": true,
+      "stars": 38870,
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/dokploy/dokploy"
+    },
+    "caddyserver/caddy": {
+      "ok": true,
+      "stars": 79887,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/caddyserver/caddy"
+    },
+    "traefik/traefik": {
+      "ok": true,
+      "stars": 65922,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/traefik/traefik"
+    },
+    "louislam/uptime-kuma": {
+      "ok": true,
+      "stars": 95126,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/louislam/uptime-kuma"
+    },
+    "henrygd/beszel": {
+      "ok": true,
+      "stars": 27807,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/henrygd/beszel"
+    },
+    "amir20/dozzle": {
+      "ok": true,
+      "stars": 15074,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/amir20/dozzle"
+    },
+    "opentofu/opentofu": {
+      "ok": true,
+      "stars": 31068,
+      "pushed_at": "2026-12-03",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/opentofu/opentofu"
+    },
+    "netdata/netdata": {
+      "ok": true,
+      "stars": 81749,
+      "pushed_at": "2026-12-02",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/netdata/netdata"
+    },
+    "basecamp/kamal": {
+      "ok": true,
+      "stars": 14783,
+      "pushed_at": "2026-11-18",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/basecamp/kamal"
+    },
+    "k3s-io/k3s": {
+      "ok": true,
+      "stars": 34607,
+      "pushed_at": "2026-12-01",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/k3s-io/k3s"
+    },
+    "woodpecker-ci/woodpecker": {
+      "ok": true,
+      "stars": 8317,
+      "pushed_at": "2026-12-02",
+      "license": "Apache-2.0",
+      "source": "ungh",
+      "url": "https://github.com/woodpecker-ci/woodpecker"
+    },
+    "dokku/dokku": {
+      "ok": true,
+      "stars": 32251,
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/dokku/dokku"
+    },
+    "moghtech/komodo": {
+      "ok": true,
+      "stars": 13086,
+      "pushed_at": "2026-10-23",
+      "license": "GPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/moghtech/komodo"
+    },
+    "fosrl/pangolin": {
+      "ok": true,
+      "stars": 24106,
+      "pushed_at": "2026-12-02",
+      "license": "AGPL-3.0",
+      "source": "ungh",
+      "url": "https://github.com/fosrl/pangolin"
+    },
+    "railwayapp/nixpacks": {
+      "ok": true,
+      "stars": 3561,
+      "pushed_at": "2026-10-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/railwayapp/nixpacks"
+    },
+    "SigNoz/signoz": {
+      "ok": true,
+      "stars": 32779,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/SigNoz/signoz"
+    },
+    "NginxProxyManager/nginx-proxy-manager": {
+      "ok": true,
+      "stars": 34942,
+      "pushed_at": "2026-11-30",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/NginxProxyManager/nginx-proxy-manager"
+    },
+    "restic/restic": {
+      "ok": true,
+      "stars": 37655,
+      "pushed_at": "2026-12-02",
+      "license": "BSD-2-Clause",
+      "source": "ungh",
+      "url": "https://github.com/restic/restic"
+    },
+    "sindresorhus/awesome": {
+      "ok": true,
+      "stars": 546666,
+      "pushed_at": "2026-09-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/sindresorhus/awesome"
+    },
+    "awesome-selfhosted/awesome-selfhosted": {
+      "ok": true,
+      "stars": 342551,
+      "pushed_at": "2026-11-28",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+    },
+    "public-apis/public-apis": {
+      "ok": true,
+      "stars": 502621,
+      "pushed_at": "2026-11-30",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/public-apis/public-apis"
+    },
+    "vinta/awesome-python": {
+      "ok": true,
+      "stars": 338693,
+      "pushed_at": "2026-11-28",
+      "license": "CC-BY-4.0",
+      "source": "ungh",
+      "url": "https://github.com/vinta/awesome-python"
+    },
+    "avelino/awesome-go": {
+      "ok": true,
+      "stars": 197242,
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/avelino/awesome-go"
+    },
+    "rust-unofficial/awesome-rust": {
+      "ok": true,
+      "stars": 61043,
+      "pushed_at": "2026-12-03",
+      "license": "CC0-1.0",
+      "source": "ungh",
+      "url": "https://github.com/rust-unofficial/awesome-rust"
+    },
+    "enaqx/awesome-react": {
+      "ok": true,
+      "stars": 75461,
+      "pushed_at": "2026-09-04",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/enaqx/awesome-react"
+    },
+    "sindresorhus/awesome-nodejs": {
+      "ok": true,
+      "stars": 67699,
+      "pushed_at": "2026-09-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/sindresorhus/awesome-nodejs"
+    },
+    "trimstray/the-book-of-secret-knowledge": {
+      "ok": true,
+      "stars": 263122,
+      "pushed_at": "2024-11-19",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/trimstray/the-book-of-secret-knowledge"
+    },
+    "ripienaar/free-for-dev": {
+      "ok": true,
+      "stars": 144655,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/ripienaar/free-for-dev"
+    },
+    "MunGell/awesome-for-beginners": {
+      "ok": true,
+      "stars": 92075,
+      "pushed_at": "2026-11-24",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/MunGell/awesome-for-beginners"
+    },
+    "binhnguyennus/awesome-scalability": {
+      "ok": true,
+      "stars": 76181,
+      "pushed_at": "2026-01-04",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/binhnguyennus/awesome-scalability"
+    },
+    "Hack-with-Github/Awesome-Hacking": {
+      "ok": true,
+      "stars": 127190,
+      "pushed_at": "2026-10-27",
+      "license": "CC0-1.0",
+      "source": "ungh",
+      "url": "https://github.com/Hack-with-Github/Awesome-Hacking"
+    },
+    "jaywcjlove/awesome-mac": {
+      "ok": true,
+      "stars": 120086,
+      "pushed_at": "2026-12-02",
+      "license": "CC0-1.0",
+      "source": "ungh",
+      "url": "https://github.com/jaywcjlove/awesome-mac"
+    },
+    "DovAmir/awesome-design-patterns": {
+      "ok": true,
+      "stars": 49983,
+      "pushed_at": "2024-10-25",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/DovAmir/awesome-design-patterns"
+    },
+    "hesreallyhim/awesome-claude-code": {
+      "ok": true,
+      "stars": 59246,
+      "pushed_at": "2026-12-02",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/hesreallyhim/awesome-claude-code"
+    },
+    "punkpeye/awesome-mcp-servers": {
+      "ok": true,
+      "stars": 98746,
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers"
+    },
+    "521xueweihan/HelloGitHub": {
+      "ok": true,
+      "stars": 192597,
+      "pushed_at": "2026-11-27",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/521xueweihan/HelloGitHub"
+    },
+    "brillout/awesome-react-components": {
+      "ok": true,
+      "stars": 49007,
+      "pushed_at": "2026-01-26",
+      "license": null,
+      "source": "ungh",
+      "url": "https://github.com/brillout/awesome-react-components"
+    },
+    "Lissy93/awesome-privacy": {
+      "ok": true,
+      "stars": 10151,
+      "pushed_at": "2026-11-30",
+      "license": "CC0-1.0",
+      "source": "ungh",
+      "url": "https://github.com/Lissy93/awesome-privacy"
+    },
+    "dip/cmdk": {
+      "ok": true,
+      "stars": 13292,
+      "pushed_at": "2025-10-29",
+      "license": "MIT",
+      "source": "ungh",
+      "url": "https://github.com/dip/cmdk"
+    }
+  }
+}

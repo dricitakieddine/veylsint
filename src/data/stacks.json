@@ -1,0 +1,272 @@
+﻿[
+  {
+    "id": "launch-a-saas",
+    "title": "Launch a Modern SaaS",
+    "goal": "Ship a fast, multi-tenant web SaaS with auth, analytics, and predictable hosting costs.",
+    "summary": "A production-proven TypeScript stack balancing rapid UI velocity with zero vendor lock-in on your database, authentication, and deployment layer.",
+    "estimated_cost": "$0 â€“ $10 / mo",
+    "time_to_launch": "1 Weekend",
+    "layers": [
+      {
+        "layer_name": "Web Framework",
+        "role": "Routing, SSR, and full-stack server endpoints",
+        "primary_id": "nextjs",
+        "alternative_ids": ["sveltekit", "astro"],
+        "connection_note": "Serves pages and API routes; pairs natively with Tailwind & shadcn/ui."
+      },
+      {
+        "layer_name": "Design System & UI",
+        "role": "Accessible component primitives and crisp icons",
+        "primary_id": "shadcn-ui",
+        "alternative_ids": ["mantine", "daisyui"],
+        "connection_note": "Provides copy-and-own TSX primitives styled directly via Tailwind tokens."
+      },
+      {
+        "layer_name": "Database & ORM",
+        "role": "Relational Postgres schema, migrations, and vector support",
+        "primary_id": "supabase",
+        "alternative_ids": ["neon", "pocketbase"],
+        "connection_note": "Connects via Drizzle ORM for compile-time SQL type safety."
+      },
+      {
+        "layer_name": "Authentication",
+        "role": "OAuth, passkeys, 2FA, and org sessions inside your own DB",
+        "primary_id": "better-auth",
+        "alternative_ids": ["keycloak", "authentik"],
+        "connection_note": "Mounts inside Next.js routes and stores users directly in Postgres."
+      },
+      {
+        "layer_name": "Product Analytics",
+        "role": "Funnels, session replays, and feature flags",
+        "primary_id": "posthog",
+        "alternative_ids": ["umami", "plausible"],
+        "connection_note": "Tracks signup conversion and gates beta features safely."
+      },
+      {
+        "layer_name": "Hosting & Ops",
+        "role": "Git push deployments, SSL, and uptime alerting",
+        "primary_id": "coolify",
+        "alternative_ids": ["dokploy", "kamal"],
+        "connection_note": "Deploys containers to a cheap VPS with zero bandwidth surprises."
+      }
+    ]
+  },
+  {
+    "id": "automate-my-business",
+    "title": "Automate My Business",
+    "goal": "Connect leads, scheduling, forms, newsletters, and internal dashboards with zero Zapier taxes.",
+    "summary": "Replace half a dozen recurring SaaS bills with self-hostable automation, scheduling, forms, and spreadsheet-database tools that talk cleanly via webhooks.",
+    "estimated_cost": "$5 â€“ $15 / mo (single VPS)",
+    "time_to_launch": "2 Days",
+    "layers": [
+      {
+        "layer_name": "Workflow Orchestrator",
+        "role": "Connect webhooks, CRM updates, and AI enrichment steps",
+        "primary_id": "n8n",
+        "alternative_ids": ["activepieces", "windmill"],
+        "connection_note": "Listens to form and booking webhooks to orchestrate downstream jobs."
+      },
+      {
+        "layer_name": "Operational Database",
+        "role": "Airtable-style CRM, leads, and inventory tables",
+        "primary_id": "nocodb",
+        "alternative_ids": ["baserow", "directus"],
+        "connection_note": "Stores structured client records with instant REST APIs for n8n."
+      },
+      {
+        "layer_name": "Scheduling & Intake",
+        "role": "Automated discovery calls and lead qualification forms",
+        "primary_id": "cal-com",
+        "alternative_ids": ["formbricks", "heyform"],
+        "connection_note": "Fires booking and survey webhooks straight into n8n workflows."
+      },
+      {
+        "layer_name": "Internal Admin Portal",
+        "role": "Custom support consoles and approval dashboards",
+        "primary_id": "appsmith",
+        "alternative_ids": ["budibase", "nocobase"],
+        "connection_note": "Queries NocoDB/Postgres visually for operations teammates."
+      },
+      {
+        "layer_name": "Email & Newsletters",
+        "role": "High-volume customer broadcasts and drip sequences",
+        "primary_id": "listmonk",
+        "alternative_ids": ["ghost", "apprise"],
+        "connection_note": "Syncs new opt-ins via REST API and sends cleanly over SES/SMTP."
+      }
+    ]
+  },
+  {
+    "id": "build-an-ai-agent",
+    "title": "Build a Production AI Agent",
+    "goal": "Crawl live knowledge, ground answers in hybrid search, route LLMs reliably, and evaluate traces.",
+    "summary": "A modular, vendor-neutral AI engineering stack covering model serving, web/doc ingestion, vector retrieval, agent orchestration, and production tracing.",
+    "estimated_cost": "$0 local / Pay-as-you-go APIs",
+    "time_to_launch": "1 Day",
+    "layers": [
+      {
+        "layer_name": "Model Gateway / Runtime",
+        "role": "Run local open-weight models or route 100+ APIs with fallbacks",
+        "primary_id": "litellm",
+        "alternative_ids": ["ollama", "openrouter"],
+        "connection_note": "Provides one unified OpenAI-format endpoint with spend caps."
+      },
+      {
+        "layer_name": "Web & Document Ingestion",
+        "role": "Convert messy websites, PDFs, and Office docs into clean Markdown",
+        "primary_id": "firecrawl",
+        "alternative_ids": ["markitdown", "ragflow"],
+        "connection_note": "Feeds structured Markdown chunks downstream for embedding."
+      },
+      {
+        "layer_name": "Vector Retrieval",
+        "role": "Metadata-filtered semantic & hybrid search",
+        "primary_id": "qdrant",
+        "alternative_ids": ["pgvector", "meilisearch"],
+        "connection_note": "Stores chunk embeddings alongside tenant and source metadata."
+      },
+      {
+        "layer_name": "Agent Orchestration",
+        "role": "Visual or programmatic tool-calling and browser execution",
+        "primary_id": "dify",
+        "alternative_ids": ["browser-use", "goose"],
+        "connection_note": "Wires retrieval, tool calls, and conditional reasoning loops."
+      },
+      {
+        "layer_name": "Tracing & Evals",
+        "role": "Debug latency, token cost, and LLM-as-a-judge quality",
+        "primary_id": "langfuse",
+        "alternative_ids": ["posthog", "openobserve"],
+        "connection_note": "Captures every agent step trace and prompt version regression."
+      }
+    ]
+  },
+  {
+    "id": "self-host-digital-life",
+    "title": "Self-Host Your Digital Life",
+    "goal": "Replace big-tech subscriptions with private photos, passwords, notes, media, and home security.",
+    "summary": "Everything runs cleanly via Docker Compose on an old mini-PC or home NAS, secured behind encrypted reverse proxying and automated backups.",
+    "estimated_cost": "$0 software (existing hardware)",
+    "time_to_launch": "1 Weekend",
+    "layers": [
+      {
+        "layer_name": "Ingress & Private Mesh",
+        "role": "Automatic HTTPS certs and private WireGuard access",
+        "primary_id": "caddy",
+        "alternative_ids": ["pangolin", "headscale"],
+        "connection_note": "Terminates TLS cleanly and keeps internal dashboards off public ports."
+      },
+      {
+        "layer_name": "Photos & Passwords",
+        "role": "Automated mobile camera backup and zero-knowledge password vault",
+        "primary_id": "immich",
+        "alternative_ids": ["vaultwarden", "ente"],
+        "connection_note": "Replaces Google Photos and cloud password managers on day one."
+      },
+      {
+        "layer_name": "Documents & Knowledge",
+        "role": "OCR paper archives, read-later bookmarks, and private notes",
+        "primary_id": "paperless-ngx",
+        "alternative_ids": ["karakeep", "memos"],
+        "connection_note": "Indexes every tax receipt, PDF, and saved web article locally."
+      },
+      {
+        "layer_name": "Media & Audio",
+        "role": "Stream movies, audiobooks, and lossless music across devices",
+        "primary_id": "jellyfin",
+        "alternative_ids": ["audiobookshelf", "navidrome"],
+        "connection_note": "Serves native TV and mobile apps without transcoding paywalls."
+      },
+      {
+        "layer_name": "Monitoring & Backups",
+        "role": "Uptime alerts and encrypted offsite S3/B2 backups",
+        "primary_id": "uptime-kuma",
+        "alternative_ids": ["beszel", "restic"],
+        "connection_note": "Pings your phone via ntfy if any container or backup fails."
+      }
+    ]
+  },
+  {
+    "id": "ship-a-creator-brand",
+    "title": "Launch a Creator & DevRel Engine",
+    "goal": "Record sharp demos, craft code visuals, publish newsletters, and track privacy-safe traffic.",
+    "summary": "A calm, subscription-free creator workflow built for indie makers, technical educators, and developer advocates.",
+    "estimated_cost": "$0 â€“ $5 / mo",
+    "time_to_launch": "1 Afternoon",
+    "layers": [
+      {
+        "layer_name": "Screen & Video Capture",
+        "role": "High-DPI product walkthroughs and live streams",
+        "primary_id": "cap-video",
+        "alternative_ids": ["obs-studio", "screenity"],
+        "connection_note": "Captures crisp demos ready for quick trimming and web sharing."
+      },
+      {
+        "layer_name": "Post-Production & Audio",
+        "role": "Instant lossless cuts, voice cleanup, and small MP4 exports",
+        "primary_id": "losslesscut",
+        "alternative_ids": ["audacity", "handbrake"],
+        "connection_note": "Trims dead air without re-encoding and compresses for social feeds."
+      },
+      {
+        "layer_name": "Code Graphics & Talks",
+        "role": "Shareable syntax cards and interactive Markdown slide decks",
+        "primary_id": "ray-so",
+        "alternative_ids": ["carbon", "slidev"],
+        "connection_note": "Turns code snippets and workshop notes into crisp visual assets."
+      },
+      {
+        "layer_name": "Publishing & Newsletter",
+        "role": "Own your blog, SEO articles, and subscriber list directly",
+        "primary_id": "ghost",
+        "alternative_ids": ["listmonk", "astro"],
+        "connection_note": "Publishes simultaneously to the open web and subscriber inboxes."
+      },
+      {
+        "layer_name": "Privacy Analytics",
+        "role": "Track reader traffic and referral spikes without cookie banners",
+        "primary_id": "umami",
+        "alternative_ids": ["plausible", "posthog"],
+        "connection_note": "Measures post performance cleanly with zero visitor tracking."
+      }
+    ]
+  },
+  {
+    "id": "modern-data-stack",
+    "title": "Lean Modern Data & BI Stack",
+    "goal": "Ingest SaaS/API data, transform via SQL models, and serve fast BI without warehouse bloat.",
+    "summary": "An ultra-efficient analytics stack built around DuckDB, Python ELT, dbt transformations, and code-first or self-serve BI.",
+    "estimated_cost": "$0 â€“ $20 / mo",
+    "time_to_launch": "1 Weekend",
+    "layers": [
+      {
+        "layer_name": "Ingestion (ELT)",
+        "role": "Pull normalized JSON from APIs and databases into tables",
+        "primary_id": "dlt",
+        "alternative_ids": ["airbyte", "dagster"],
+        "connection_note": "Loads typed schemas straight into DuckDB or Postgres in minutes."
+      },
+      {
+        "layer_name": "Analytical Engine",
+        "role": "Fast columnar SQL over Parquet and local/object data",
+        "primary_id": "duckdb",
+        "alternative_ids": ["clickhouse", "polars"],
+        "connection_note": "Crunches gigabytes of Parquet files without running Spark clusters."
+      },
+      {
+        "layer_name": "SQL Modeling",
+        "role": "Version-controlled transformations, tests, and lineage",
+        "primary_id": "dbt-core",
+        "alternative_ids": ["dagster", "polars"],
+        "connection_note": "Tests and materializes clean business tables over DuckDB/Postgres."
+      },
+      {
+        "layer_name": "BI & Notebooks",
+        "role": "Self-serve team dashboards and reactive Python notebooks",
+        "primary_id": "metabase",
+        "alternative_ids": ["evidence", "marimo"],
+        "connection_note": "Lets stakeholders slice charts or explore reactive marimo reports."
+      }
+    ]
+  }
+]

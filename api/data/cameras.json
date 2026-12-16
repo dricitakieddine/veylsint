@@ -1,0 +1,7 @@
+{
+  "source": "research/algeria-cameras.json",
+  "verification_status": "unverified",
+  "note": "No Algerian public camera coordinates were verified during this recovery pass. Web research was unavailable. Do not fabricate camera markers. Populate from verified public sources only.",
+  "private_ips_or_leaked_feeds_included": false,
+  "cameras": []
+}
