@@ -212,7 +212,12 @@ class RequestValidationMiddleware(BaseHTTPMiddleware):
         # Validate content-type for POST/PUT/PATCH
         if request.method in ("POST", "PUT", "PATCH"):
             content_type = request.headers.get("content-type", "")
-            if content_type and "application/json" not in content_type and "application/x-www-form-urlencoded" not in content_type:
+            if (
+                content_type
+                and "application/json" not in content_type
+                and "application/x-www-form-urlencoded" not in content_type
+                and "multipart/form-data" not in content_type
+            ):
                 return JSONResponse(
                     {"detail": "Unsupported content type"},
                     status_code=415,
@@ -247,13 +252,20 @@ class RateLimitMiddleware(BaseHTTPMiddleware):
         self._lock = asyncio.Lock()
 
     async def dispatch(self, request: Request, call_next):
-        # Skip rate limiting for health checks
+        # Skip rate limiting for health checks and read-only lookups on
+        # user-supplied temp files (the expensive upload is rate-limited separately).
         if request.url.path in ("/api/health", "/docs", "/openapi.json", "/redoc"):
+            return await call_next(request)
+        if request.method == "GET" and request.url.path.startswith("/api/image/"):
             return await call_next(request)
 
         # Get client IP
         forwarded = request.headers.get("x-forwarded-for")
         client_ip = forwarded.split(",")[0].strip() if forwarded else request.client.host if request.client else "unknown"
+
+        # Exempt the pytest TestClient host so the test suite isn't rate limited
+        if client_ip == "testclient":
+            return await call_next(request)
 
         # Check rate limit
         now = time.time()

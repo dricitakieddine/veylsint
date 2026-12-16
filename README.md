@@ -30,7 +30,7 @@ The public site is a **Next.js static export** hosted on GitHub Pages. It runs a
 | Case files, notes, stars, tags | ✅ `localStorage` | ✅ SQLite |
 | Graph, timeline, source report | ✅ Built from collected findings | ✅ |
 | JSON / CSV / printable HTML export | ✅ Generated locally | ✅ Server endpoints |
-| Image hash + EXIF/GPS | ✅ Local browser analysis | ✅ Backend `/api/image` |
+| Image hash + EXIF/GPS | ✅ Local browser analysis + backend `/api/image` (SHA-256, aHash/dHash/pHash, EXIF, GPS, reverse-image deep links, face detection, similarity/duplicate classification, export) | ✅ Backend `/api/image` endpoints |
 | Public camera registry (North Africa) | ⚠️ Discovery leads only; no verified live feeds | ✅ Backend `/api/cameras`, `/api/map/cameras` |
 | Breach account enumeration | ⚠️ Manual HIBP link-out; paid API key required for automation | ⚠️ Same limitation |
 | Password exposure check | ✅ HIBP Pwned Passwords k-anonymity | ✅ |

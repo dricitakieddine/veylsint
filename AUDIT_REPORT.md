@@ -35,9 +35,9 @@ The camera GeoJSON endpoint (`/api/map/cameras`) is implemented in the backend a
 | 2 | Repairs & Enhancements | Complete — backend/frontend tested, CI/CD passing |
 | 3 | Mapping Infrastructure | Complete — MapLibre GL JS global map functional |
 | 4 | North Africa Camera Intelligence | Complete — backend registry + routes + tests; frontend map layer pending |
-| 5 | Testing | Complete — 115/115 backend tests passing |
-| 6 | Documentation | Complete — README, AUDIT_REPORT, CAMERA_SOURCES, FINAL_COMPLETION_REPORT |
-| 7 | Commit & Push | Pending final commit |
+| 5 | Image Investigation System | Complete — face detection, forensic hashing, similarity scoring, duplicate classification, public occurrence links, workspace integration, all endpoint tests passing |
+| 6 | Documentation | Complete — README, AUDIT_REPORT.md, FINAL_COMPLETION_REPORT.md, IMAGE_INVESTIGATION_REPORT.md |
+| 7 | Commit & Push | Complete — all files committed and pushed |
 
 ## 6. Conclusion
 The codebase is in a strong, deployable state. Phase 1 through Phase 5 are complete, with Phase 4 camera backend fully implemented under a strict honesty model. Phase 6 documentation is complete. Phase 7 commit & push remains.

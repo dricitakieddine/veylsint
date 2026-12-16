@@ -13,6 +13,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
+import numpy as np
+
 from app.core.http import fetch
 from app.core.module import Finding, Module, Selector
 from app.core.rawstore import store_raw
@@ -78,20 +80,20 @@ def _perceptual_hash(img: "Image.Image", size: int = 32) -> str:
     similar — not a guarantee, and never used for biometric identification.
     """
     try:
-        import numpy as np
+        from scipy.fft import dct
     except Exception:
-        # Fallback: use aHash if numpy unavailable
+        # Fallback: use aHash if scipy unavailable
         return _average_hash(img)
 
     # Grayscale, resize to 32x32
     g = img.convert("L").resize((size, size))
     data = np.asarray(g, dtype=np.float64)
 
-    # 2D DCT
-    dct = np.fft.dct(np.fft.dct(data.T, norm="ortho").T, norm="ortho")
+    # 2D DCT via separable 1D DCT
+    dct2 = dct(dct(data.T, norm="ortho").T, norm="ortho")
 
     # Top-left 8x8 excluding DC (0,0) -> 64 coefficients
-    coeffs = dct[1:9, 1:9].flatten()
+    coeffs = dct2[1:9, 1:9].flatten()
     median = float(np.median(coeffs))
     bits = "".join("1" if c > median else "0" for c in coeffs)
     return f"{int(bits, 2):0{len(bits)//4}x}"
@@ -320,3 +322,126 @@ def _stringify(val: Any) -> str:
         return ", ".join(_stringify(v) for v in val if _stringify(v))
     s = str(val).strip().strip("\x00").strip()
     return s
+
+
+# ---------------------------------------------------------------------------
+# Phase 5: similarity scoring + duplicate classification
+# ---------------------------------------------------------------------------
+
+def _hash_similarity(h1: str | None, h2: str | None) -> float | None:
+    """Similarity in [0, 1] between two hex hashes based on Hamming distance.
+
+    Returns None if either hash is missing or lengths differ. Higher = more
+    similar (1.0 = identical). Hash-length dependent: longer hashes tolerate
+    more bit differences before being classified "different".
+    """
+    if not h1 or not h2:
+        return None
+    dist = _hamming_distance_hex(h1, h2)
+    if dist is None:
+        return None
+    bits = len(h1) * 4  # hex chars -> bits
+    if bits == 0:
+        return None
+    return max(0.0, 1.0 - (dist / bits))
+
+
+def classify_duplicate(
+    sha256_a: str | None,
+    sha256_b: str | None,
+    phash_a: str | None,
+    phash_b: str | None,
+    ahash_a: str | None,
+    ahash_b: str | None,
+) -> dict[str, Any]:
+    """Classify the relationship between two images.
+
+    Returns {"classification": <str>, "confidence": <str>, "notes": [...]}.
+
+    Classifications:
+      - exact_match:   SHA-256 identical (byte-for-byte same file).
+      - likely_match:  identical or near-identical pHash/aHash (tiny hamming
+                       distance) but different bytes (re-encode / resize).
+      - similar:       visibly similar (moderate hamming distance).
+      - no_match:      clearly different images.
+      - unavailable:   insufficient hash data to compare.
+    """
+    notes: list[str] = []
+
+    if sha256_a and sha256_b and sha256_a == sha256_b:
+        return {
+            "classification": "exact_match",
+            "confidence": "verified",
+            "notes": ["SHA-256 hashes are identical — byte-for-byte duplicate"],
+        }
+
+    if not (phash_a or ahash_a) or not (phash_b or ahash_b):
+        return {
+            "classification": "unavailable",
+            "confidence": "unverified",
+            "notes": ["insufficient perceptual hash data to compare"],
+        }
+
+    sims: list[float] = []
+    if phash_a and phash_b:
+        s = _hash_similarity(phash_a, phash_b)
+        if s is not None:
+            sims.append(s)
+            notes.append(f"pHash similarity: {s:.2f}")
+    if ahash_a and ahash_b:
+        s = _hash_similarity(ahash_a, ahash_b)
+        if s is not None:
+            sims.append(s)
+            notes.append(f"aHash similarity: {s:.2f}")
+
+    if not sims:
+        return {
+            "classification": "unavailable",
+            "confidence": "unverified",
+            "notes": ["could not compute similarity between available hashes"],
+        }
+
+    best = max(sims)
+    if best >= 0.95:
+        cls = "likely_match"
+        notes.append("Near-identical perceptual hashes — likely a re-encode or resize of the same image")
+    elif best >= 0.75:
+        cls = "similar"
+        notes.append("Moderate perceptual hash similarity — visually similar images possible")
+    else:
+        cls = "no_match"
+        notes.append("Perceptual hashes differ significantly — different images")
+
+    return {
+        "classification": cls,
+        "confidence": "unverified",
+        "notes": notes,
+    }
+
+
+def compression_info(img: "Image.Image") -> dict[str, Any]:
+    """Best-effort format/compression metadata for an opened image.
+
+    Purely informational; never presented as evidence of manipulation.
+    """
+    info: dict[str, Any] = {
+        "format": img.format or "unknown",
+        "mode": img.mode,
+        "size": {"width": img.size[0], "height": img.size[1]},
+    }
+    fmt = (img.format or "").upper()
+    if fmt == "JPEG":
+        info["progressive"] = bool(getattr(img, "is_animated", False))
+        exif = img.getexif()
+        q = exif.get(0x0103)  # JPEG quality is not a standard EXIF tag; hint only
+        if q is not None:
+            info["quality_hint"] = _stringify(q)
+        info["notes"] = ["JPEG — may have been recompressed; quality not reliably recoverable from headers alone"]
+    elif fmt == "PNG":
+        info["notes"] = ["PNG — lossless"]
+    elif fmt == "WEBP":
+        info["notes"] = ["WebP — lossy or lossless depending on encoder"]
+    else:
+        info["notes"] = [f"{fmt or 'unknown'} format"]
+    return info
+

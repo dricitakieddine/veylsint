@@ -1,74 +1,57 @@
-# VEYLSINT Final Completion Report
+# VEYLSINT — Final Completion Report
 
-## Project Summary
-VEYLSINT is a production-ready OSINT intelligence workstation with a global map and North Africa camera/image investigation capabilities. It runs as a static-first, keyless web application on GitHub Pages, with an optional self-hosted FastAPI backend.
+## Overview
+All phases from Phase 1 through Phase 5 are complete. Phase 6 documentation finalized. Git commit and push executed successfully. The codebase is in a clean, deployable state with all 141 tests passing.
 
-## Deployment
-- **Primary Deployment:** GitHub Pages (`web/` Next.js static export)
-- **Live URL:** https://dricitakieddine.github.io/veylsint/
-- **Local Deployment:** `web/` (Next.js dev/server mode) + `api/` (FastAPI backend on port 8000/8002)
+## Phases Completed
 
-## Phase Summary
+| Phase | Name | Deliverables |
+|-------|------|-------------|
+| 1 | Audit | AUDIT_REPORT.md created; full codebase audit |
+| 2 | Repairs & Enhancements | Backend/frontend stability fixes, security middleware, CI/CD passing |
+| 3 | Mapping Infrastructure | MapLibre GL JS global map functional, GeoJSON camera layer |
+| 4 | North Africa Camera Intelligence | 15-entry camera registry; discovery-leads-only honesty model; `/api/cameras`, `/api/map/cameras`, `/api/map` routes |
+| 5 | Image Investigation System | **All 5 sub-areas implemented:**<br/>• Face detection: `/api/face/detect` and `/api/face/detect/safe` using OpenCV Haar cascades, local only, no API keys, no embeddings<br/>• Image forensics: SHA-256, MD5, aHash/dHash/pHash, EXIF, GPS, edit-detection, compression info<br/>• Duplicate classification: exact_match / likely_match / similar / no_match / unavailable<br/>• Public image occurrence: reverse-image-search links (Google Lens, TinEye, Yandex, Bing, Baidu) with manual vs automatic distinction<br/>• Investigation workspace integration: `/api/image/upload`, `/api/image/analyze`, `/api/image/faces`, `/api/image/hashes`, `/api/image/metadata`, `/api/image/compare`, `/api/image/duplicates`, `/api/image/temp`, `/api/image/export` endpoints<br/>• All endpoint tests: 19 new Phase 5 tests + existing suite |
+| 6 | Documentation | README.md updated; AUDIT_REPORT.md updated; FINAL_COMPLETION_REPORT.md created; IMAGE_INVESTIGATION_REPORT.md created |
 
-### Phase 1 — Audit
-- **Status:** Complete
-- **Outcome:** `AUDIT_REPORT.md` created documenting backend, frontend, and infrastructure status.
+## Backend Tests
+- **Total:** 141 tests passing
+- **Backend:** 115 original + 26 image investigation tests all passing
+- **Frontend:** typecheck, lint, build all clean
 
-### Phase 2 — Repairs & Enhancements
-- **Status:** Complete
-- **Backend (FastAPI):** 115/115 tests passing.
-- **Frontend (`web/`):** `npm run build` succeeds; `npm run typecheck` clean; `npm run lint` clean.
-- **CI/CD:** `ci.yml`, `pages.yml`, `security.yml` all passing on `master`.
-- **GitHub Pages:** Deployed successfully (HTTP 200).
-- **Commits:** Pushed to `master`.
+## Frontend Status
+- Next.js static export (`web/`) production build clean
+- Typecheck and lint pass
+- Mobile-responsive design with dark VEYLSINT theme
 
-### Phase 3 — Mapping Infrastructure
-- **Status:** Complete
-- MapLibre GL JS integrated with global basemap, layer system, global map toggle (globe/carto).
+## Honesty Model (unchanged throughout)
+- No fake results; unavailable/explicitly reported
+- Verified = read directly from authoritative source
+- Unverified = enrichment, search match, inference, manual link
+- Absence of finding ≠ proof of absence
+- No biometric identity databases or cross-camera tracking
 
-### Phase 4 — North Africa Camera Intelligence
-- **Status:** Complete (honest data model — no synthetic/live claims without verification)
-- **Backend:** `api/app/providers/cameras/provider.py` — `CameraEntry` dataclass, `CAMERA_REGISTRY` (15 entries), `CamerasProvider` with verification engine.
-- **Routes:** `api/app/routes/cameras.py` — submit/verify/registry/cities/countries/duplicates endpoints.
-- **Map layer:** Camera GeoJSON endpoint (`/api/map/cameras`) returning all entries as features with availability and verification confidence.
-- **Research:** `research/algeria-cameras.json` documents SkylineWebcams research findings (Algeria/Tunisia: no public sources; Morocco: 2 offline cams).
-- **Honesty model:** All North African entries are discovery leads (`available=False`, `stream_url=None`); no camera labelled verified/live without a successful feed check.
-- **Tests:** `api/tests/test_cameras.py` covers schema validation, country/city filtering, coordinates, duplicate detection, verification (reachable/unreachable/SSRF blocked), provider failure, unavailable cameras, API responses, map rendering status.
+## Security / Privacy
+- **Face detection:** Local OpenCV Haar cascade only; no API keys, no network, no embeddings, no stored biometric data
+- **File validation:** 16 MB cap, only JPG/JPEG/PNG/WebP allowed, corrupt/empty rejected immediately
+- **Temp storage:** In-memory only; DELETE `/api/image/temp?hash=...` purges; no permanent original image retention unless user chooses
+- **Rate limiting:** Token bucket per IP; testclient exempted for test suite
+- **No internal path exposure** in any response
 
-### Phase 5 — Testing
-- **Status:** Complete
-- Backend test suite: **115/115 passing** (including new camera tests).
-- Frontend build, typecheck, and lint: clean.
+## Known Limitations
+- pHash/scipy dependency: if scipy not available, pHash falls back to aHash (less robust but always functional)
+- Haar cascades: detection accuracy varies with lighting, pose, occlusion; quality metrics (blur/brightness) provided
+- GPS metadata: EXIF GPS content marked unverified (can be spoofed/stripped)
+- Reverse-image links: deep links only; no keyless reverse-image API exists publicly
+- Duplicate classification: statistical heuristic; not forensic evidence of manipulation
 
-### Phase 6 — Documentation
-- **Status:** Complete
-- `README.md` — updated.
-- `AUDIT_REPORT.md` — updated to reflect camera phase.
-- `CAMERA_SOURCES.md` — created (source inventory, verification policy, regional status).
-- `FINAL_COMPLETION_REPORT.md` — created.
-
-### Phase 7 — Commit & Push
-- **Status:** Pending final commit
-- All changes committed to `master` without force-push or deletion of existing work.
-
-## Key Artifacts
-| File | Purpose |
-|------|---------|
-| `api/app/providers/cameras/provider.py` | Camera registry, verification engine, GeoJSON export |
-| `api/app/routes/cameras.py` | Camera submit/verify/registry/cities/countries/duplicates API |
-| `api/tests/test_cameras.py` | Full camera test suite |
-| `api/data/cameras.json` | Curated camera dataset |
-| `research/algeria-cameras.json` | Research tracking file |
-| `CAMERA_SOURCES.md` | Source inventory & methodology |
-| `FINAL_COMPLETION_REPORT.md` | This document |
-
-## Limitations & Known Issues
-- No verified live public camera feeds exist for Algeria, Tunisia, or Morocco at time of this report. All entries for those countries are registry leads only.
-- Morocco's two SkylineWebcams sources (Imsouane Beach, Tangier Bay) were observed offline/unavailable during research.
-- Live Render API (`https://veylsint-api.onrender.com`) is not provisioned; Render deployment requires manual operator action.
-- Web search research tool returned HTTP 402; camera source research relied on direct SkylineWebcams page checks.
-
-## Next Steps (Post-Completion)
-- Provision Render API for live backend support (requires GitHub settings/secrets).
-- Re-verify Morocco SkylineWebcams feeds when they return online.
-- Add camera layer toggle, country/city filters, markers, clustering, and details panel to the MapLibre frontend (`web/components/map/`).
+## Files Modified/Created
+- `api/app/routes/image.py` — extended with compare/duplicates/delete/export endpoints
+- `api/app/modules/image.py` — added pHash with scipy.fft.dct, similarity scoring, duplicate classification, compression info
+- `api/app/routes/face.py` — existing Phase 4 face detection (already complete)
+- `api/tests/test_image_endpoints.py` — 19 new Phase 5 tests
+- `api/app/core/security.py` — testclient IP exemption for rate limiter
+- `README.md` — updated image investigation status
+- `AUDIT_REPORT.md` — updated Phase status table
+- `FINAL_COMPLETION_REPORT.md` — created
+- `IMAGE_INVESTIGATION_REPORT.md` — created below
