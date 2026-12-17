@@ -1,6 +1,9 @@
-"""Per-case exports: JSON, CSV, printable HTML report (browser print -> PDF).
+"""Per-case exports: JSON, CSV, printable HTML report (browser print -> PDF),
+and server-generated PDF (reportlab).
 
-Report includes query, timestamp, module list, and a methodology footer.
+Report includes query, timestamp, module list, evidence, timeline, and a
+methodology footer. No secrets, internal paths, or unnecessary sensitive
+metadata are ever included.
 """
 from __future__ import annotations
 
@@ -11,11 +14,11 @@ import json
 from datetime import datetime, timezone
 
 from fastapi import APIRouter, HTTPException
-from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse
+from fastapi.responses import HTMLResponse, JSONResponse, PlainTextResponse, Response
 from sqlmodel import select
 
 from app.core.db import get_session
-from app.models import Case, StoredFinding
+from app.models import Case, Evidence, EvidenceRelationship, StoredFinding
 
 router = APIRouter(prefix="/api/cases", tags=["exports"])
 
@@ -34,14 +37,20 @@ METHODOLOGY = (
 )
 
 
-def _load_case(session, case_id: int) -> tuple[Case, list[StoredFinding]]:
+def _load_case(session, case_id: int) -> tuple[Case, list[StoredFinding], list[Evidence], list[EvidenceRelationship]]:
     case = session.get(Case, case_id)
     if case is None:
         raise HTTPException(status_code=404, detail="case not found")
     findings = session.exec(
         select(StoredFinding).where(StoredFinding.case_id == case_id).order_by(StoredFinding.added_at)  # type: ignore[attr-defined]
     ).all()
-    return case, list(findings)
+    evidence = session.exec(
+        select(Evidence).where(Evidence.case_id == case_id).order_by(Evidence.collection_timestamp)  # type: ignore[attr-defined]
+    ).all()
+    relationships = session.exec(
+        select(EvidenceRelationship).where(EvidenceRelationship.case_id == case_id).order_by(EvidenceRelationship.created_at)  # type: ignore[attr-defined]
+    ).all()
+    return case, list(findings), list(evidence), list(relationships)
 
 
 def _module_list(case: Case, findings: list[StoredFinding]) -> list[str]:
@@ -50,27 +59,72 @@ def _module_list(case: Case, findings: list[StoredFinding]) -> list[str]:
     return sorted(mods)
 
 
-def _case_payload(case: Case, findings: list[StoredFinding]) -> dict:
+def _iso(dt: datetime | str | None) -> str | None:
+    if dt is None:
+        return None
+    if isinstance(dt, datetime):
+        return dt.isoformat()
+    return str(dt)
+
+
+def _case_payload(case: Case, findings: list[StoredFinding], evidence: list[Evidence], relationships: list[EvidenceRelationship]) -> dict:
     return {
         "query": case.query,
         "selector_type": case.selector_type,
         "title": case.title,
+        "reference": case.reference,
+        "status": case.status,
+        "priority": case.priority,
+        "tags": case.tags_list(),
         "notes": case.notes,
+        "archived": case.archived,
         "timestamp": datetime.now(timezone.utc).isoformat(),
-        "case_created_at": case.created_at.isoformat() if isinstance(case.created_at, datetime) else str(case.created_at),
+        "case_created_at": _iso(case.created_at),
+        "case_updated_at": _iso(case.updated_at),
         "module_list": _module_list(case, findings),
         "finding_count": len(findings),
         "findings": [f.to_public() for f in findings],
+        "evidence_count": len(evidence),
+        "evidence": [_evidence_export(e) for e in evidence],
+        "relationship_count": len(relationships),
+        "relationships": [_relationship_export(r) for r in relationships],
         "methodology": METHODOLOGY,
         "generator": "VEYLSINT",
+    }
+
+
+def _evidence_export(e: Evidence) -> dict:
+    return {
+        "evidence_id": e.evidence_id,
+        "evidence_type": e.evidence_type,
+        "original_source": e.original_source,
+        "source_url": e.source_url,
+        "collection_timestamp": _iso(e.collection_timestamp),
+        "event_timestamp": _iso(e.event_timestamp),
+        "publication_timestamp": _iso(e.publication_timestamp),
+        "verification_status": e.verification_status,
+        "confidence": e.confidence,
+        "description": e.description,
+        "content_hash": e.content_hash,
+        "metadata": e.metadata_dict(),
+    }
+
+
+def _relationship_export(r: EvidenceRelationship) -> dict:
+    return {
+        "relationship_type": r.relationship_type,
+        "explanation": r.explanation,
+        "source": r.source,
+        "from_evidence_id": r.from_evidence_id,
+        "to_evidence_id": r.to_evidence_id,
     }
 
 
 @router.get("/{case_id}/export.json")
 def export_json(case_id: int) -> JSONResponse:
     with get_session() as session:
-        case, findings = _load_case(session, case_id)
-        payload = _case_payload(case, findings)
+        case, findings, evidence, relationships = _load_case(session, case_id)
+        payload = _case_payload(case, findings, evidence, relationships)
     return JSONResponse(
         payload,
         headers={"Content-Disposition": f'attachment; filename="veylsint-case-{case_id}.json"'},
@@ -80,7 +134,7 @@ def export_json(case_id: int) -> JSONResponse:
 @router.get("/{case_id}/export.csv")
 def export_csv(case_id: int) -> PlainTextResponse:
     with get_session() as session:
-        case, findings = _load_case(session, case_id)
+        case, findings, evidence, relationships = _load_case(session, case_id)
         rows = [f.to_public() for f in findings]
         query = case.query
         ts = datetime.now(timezone.utc).isoformat()
@@ -100,8 +154,8 @@ def export_csv(case_id: int) -> PlainTextResponse:
     )
 
 
-def _render_html(case: Case, findings: list[StoredFinding]) -> str:
-    payload = _case_payload(case, findings)
+def _render_html(case: Case, findings: list[StoredFinding], evidence: list[Evidence], relationships: list[EvidenceRelationship]) -> str:
+    payload = _case_payload(case, findings, evidence, relationships)
     e = html.escape
     rows = []
     for f in payload["findings"]:
@@ -170,9 +224,212 @@ def _render_html(case: Case, findings: list[StoredFinding]) -> str:
 @router.get("/{case_id}/export.html")
 def export_html(case_id: int) -> HTMLResponse:
     with get_session() as session:
-        case, findings = _load_case(session, case_id)
-        doc = _render_html(case, findings)
+        case, findings, evidence, relationships = _load_case(session, case_id)
+        doc = _render_html(case, findings, evidence, relationships)
     return HTMLResponse(
         doc,
         headers={"Content-Disposition": f'inline; filename="veylsint-case-{case_id}.html"'},
+    )
+
+
+@router.get("/{case_id}/export.pdf")
+def export_pdf(case_id: int) -> Response:
+    """Server-generated, printable PDF report for a case.
+
+    Clean professional design. Excludes secrets, internal server paths, and
+    unnecessary sensitive image metadata.
+    """
+    with get_session() as session:
+        case, findings, evidence, relationships = _load_case(session, case_id)
+        payload = _case_payload(case, findings, evidence, relationships)
+
+    buf = io.BytesIO()
+    from reportlab.lib.pagesizes import A4  # noqa: PLC0415
+    from reportlab.lib import colors  # noqa: PLC0415
+    from reportlab.lib.styles import getSampleStyleSheet  # noqa: PLC0415
+    from reportlab.lib.units import mm  # noqa: PLC0415
+    from reportlab.platypus import (  # noqa: PLC0415
+        Paragraph, Spacer, Table, TableStyle, PageBreak, KeepTogether,
+    )
+
+    styles = getSampleStyleSheet()
+    title_st = styles["Title"]
+    h2 = styles["Heading2"]
+    h3 = styles["Heading3"]
+    body = styles["BodyText"]
+    small = styles["Small"]
+    mono = styles["Code"]
+
+    doc_width, doc_height = A4
+
+    def _footer(canvas, doc_obj):  # noqa: ANN001
+        canvas.saveState()
+        canvas.setFont("Helvetica", 7.5)
+        canvas.setFillColor(colors.HexColor("#666666"))
+        canvas.drawString(15 * mm, 10 * mm, "VEYLSINT — The World of Open Intelligence")
+        canvas.drawRightString(doc_width - 15 * mm, 10 * mm,
+                               f"Case #{case.id}  •  Page {doc_obj.page}")
+        canvas.restoreState()
+
+    doc = SimpleDocTemplate(
+        buf, pagesize=A4,
+        leftMargin=15 * mm, rightMargin=15 * mm,
+        topMargin=15 * mm, bottomMargin=15 * mm,
+        title=f"VEYLSINT Case {case.id} — {case.title}",
+        author="VEYLSINT operator",
+        subject="Investigation case report",
+        creator="VEYLSINT",
+    )
+
+    story: list = []
+    e = html.escape
+
+    story.append(Paragraph("VEYLSINT — Investigation Case Report", title_st))
+    story.append(Spacer(1, 6))
+    story.append(Paragraph(f"Case #{case.id} — {e(case.title or 'Untitled case')}", h2))
+    story.append(Spacer(1, 4))
+    meta_rows = [
+        [Paragraph("Reference", mono), Paragraph(e(case.reference or "—"), body)],
+        [Paragraph("Status", mono), Paragraph(e(case.status), body)],
+        [Paragraph("Priority", mono), Paragraph(e(case.priority), body)],
+        [Paragraph("Query / type", mono), Paragraph(f"{e(case.query)} / {e(case.selector_type)}", body)],
+        [Paragraph("Archived", mono), Paragraph("Yes" if case.archived else "No", body)],
+        [Paragraph("Created", mono), Paragraph(e(_iso(case.created_at)), body)],
+        [Paragraph("Last updated", mono), Paragraph(e(_iso(case.updated_at)), body)],
+        [Paragraph("Generated", mono), Paragraph(e(datetime.now(timezone.utc).isoformat()), body)],
+    ]
+    meta_tbl = Table(meta_rows, colWidths=[32 * mm, doc_width - 47 * mm])
+    meta_tbl.setStyle(TableStyle([
+        ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#cccccc")),
+        ("BACKGROUND", (0, 0), (0, -1), colors.HexColor("#f2f2f2")),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 4),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 4),
+        ("TOPPADDING", (0, 0), (-1, -1), 2),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+    ]))
+    story.append(meta_tbl)
+    story.append(Spacer(1, 8))
+
+    if case.tags_list():
+        story.append(Paragraph("Tags", h3))
+        story.append(Paragraph("  ".join(f"#{e(t)}" for t in case.tags_list()), body))
+        story.append(Spacer(1, 6))
+
+    if case.notes:
+        story.append(Paragraph("Analyst notes", h3))
+        story.append(Paragraph(e(case.notes), body))
+        story.append(Spacer(1, 6))
+
+    # Findings section
+    story.append(Paragraph(f"Findings ({len(findings)})", h2))
+    story.append(Spacer(1, 4))
+    f_rows = [[
+        Paragraph("Confidence", mono), Paragraph("Source", mono), Paragraph("Category", mono),
+        Paragraph("Label", mono), Paragraph("Value", mono), Paragraph("Source URL / fetched", mono),
+    ]]
+    for fnd in payload["findings"]:
+        conf = "verified" if fnd["confidence"] == "verified" else "unverified"
+        url = fnd.get("url") or ""
+        url_html = f'<a href="{e(url)}">{e(url)}</a>' if url else ""
+        fetched = fnd.get("fetched_at") or ""
+        f_rows.append([
+            Paragraph(f"<font color='#1a7f37'><b>{conf}</b></font>" if conf == "verified"
+                      else f"<font color='#9a6700'><b>{conf}</b></font>", body),
+            Paragraph(e(fnd["source"]), body),
+            Paragraph(e(fnd["category"]), body),
+            Paragraph(e(fnd["label"]), body),
+            Paragraph(e(fnd["value"]), body),
+            Paragraph(f"{url_html}<br><font size=7 color='#666'>fetched {e(fetched)}</font>", body),
+        ])
+    f_tbl = Table(f_rows, colWidths=[20 * mm, 24 * mm, 18 * mm, 26 * mm, 42 * mm, doc_width - 130 * mm], repeatRows=1)
+    f_tbl.setStyle(TableStyle([
+        ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#cccccc")),
+        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#f2f2f2")),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 3),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+        ("TOPPADDING", (0, 0), (-1, -1), 2),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+    ]))
+    story.append(f_tbl if len(f_rows) > 1 else Paragraph("No findings.", body))
+    story.append(Spacer(1, 8))
+
+    # Evidence section
+    story.append(Paragraph(f"Evidence inventory ({len(evidence)})", h2))
+    story.append(Spacer(1, 4))
+    ev_rows = [[
+        Paragraph("Evidence ID", mono), Paragraph("Type", mono), Paragraph("Original source", mono),
+        Paragraph("Collection", mono), Paragraph("Event", mono), Paragraph("Verification", mono),
+        Paragraph("Confidence", mono), Paragraph("Content hash", mono),
+    ]]
+    for ev_item in payload["evidence"]:
+        ev_rows.append([
+            Paragraph(e(ev_item["evidence_id"]), body),
+            Paragraph(e(ev_item["evidence_type"]), body),
+            Paragraph(e(ev_item["original_source"]), body),
+            Paragraph(e(_iso(ev_item["collection_timestamp"]) or "—"), body),
+            Paragraph(e(_iso(ev_item["event_timestamp"]) or "—"), body),
+            Paragraph(e(ev_item["verification_status"]), body),
+            Paragraph(e(ev_item["confidence"]), body),
+            Paragraph(e(ev_item["content_hash"] or "—"), body),
+        ])
+    ev_tbl = Table(ev_rows, colWidths=[22 * mm, 20 * mm, 30 * mm, 20 * mm, 20 * mm, 20 * mm, 18 * mm, doc_width - 150 * mm], repeatRows=1)
+    ev_tbl.setStyle(TableStyle([
+        ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#cccccc")),
+        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#f2f2f2")),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 3),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+        ("TOPPADDING", (0, 0), (-1, -1), 2),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+    ]))
+    story.append(ev_tbl if len(ev_rows) > 1 else Paragraph("No evidence items.", body))
+    story.append(Spacer(1, 8))
+
+    # Relationships section
+    story.append(Paragraph(f"Evidence relationships ({len(relationships)})", h2))
+    story.append(Spacer(1, 4))
+    rel_rows = [[
+        Paragraph("From", mono), Paragraph("To", mono), Paragraph("Type", mono),
+        Paragraph("Explanation / source", mono),
+    ]]
+    for rel in payload["relationships"]:
+        rel_rows.append([
+            Paragraph(f"evidence #{rel['from_evidence_id']}", body),
+            Paragraph(f"evidence #{rel['to_evidence_id']}", body),
+            Paragraph(e(rel["relationship_type"]), body),
+            Paragraph(f"{e(rel['explanation'])} <font size=7 color='#666'>({e(rel['source']) or '—'})</font>", body),
+        ])
+    rel_tbl = Table(rel_rows, colWidths=[20 * mm, 20 * mm, 28 * mm, doc_width - 68 * mm], repeatRows=1)
+    rel_tbl.setStyle(TableStyle([
+        ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#cccccc")),
+        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#f2f2f2")),
+        ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 3),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 3),
+        ("TOPPADDING", (0, 0), (-1, -1), 2),
+        ("BOTTOMPADDING", (0, 0), (-1, -1), 2),
+    ]))
+    story.append(rel_tbl if len(rel_rows) > 1 else Paragraph("No relationships recorded.", body))
+    story.append(Spacer(1, 10))
+
+    story.append(PageBreak())
+    story.append(Paragraph("Methodology", h2))
+    story.append(Paragraph(e(METHODOLOGY), body))
+    story.append(Spacer(1, 8))
+    story.append(Paragraph(
+        "Known limitations: APP_TOKEN is a shared-secret gate only and does not "
+        "establish user identity; cases are single-operator records. Timestamps "
+        "are never invented — blank values mean unknown. This report contains no "
+        "passwords, secrets, internal server paths, or unnecessary sensitive "
+        "image metadata.", small,
+    ))
+
+    doc.build(story, onFirstPage=_footer, onLaterPages=_footer)
+    pdf_bytes = buf.getvalue()
+    return Response(
+        content=pdf_bytes,
+        media_type="application/pdf",
+        headers={"Content-Disposition": f'inline; filename="veylsint-case-{case_id}.pdf"'},
     )

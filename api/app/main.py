@@ -25,7 +25,7 @@ from app.core.security import (
     ALLOWED_HOSTS,
     validate_outbound_url,
 )
-from app.routes import cases, exports, face, image, modules, map as map_route, raw, search, settings as settings_route, cameras as cameras_route
+from app.routes import cases, exports, evidence, face, image, modules, map as map_route, raw, search, settings as settings_route, cameras as cameras_route
 
 API_VERSION = "1.0.0"
 
@@ -92,6 +92,7 @@ def create_app() -> FastAPI:
     app.include_router(search.router)
     app.include_router(cases.router)
     app.include_router(exports.router)
+    app.include_router(evidence.router)
     app.include_router(raw.router)
     app.include_router(settings_route.router)
     app.include_router(image.router)
