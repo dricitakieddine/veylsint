@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-03T19:58:27.224Z",
+  "checked_at": "2026-12-21T14:00:21.275Z",
   "total": 320,
-  "ok": 313,
+  "ok": 312,
   "dead_count": 0,
-  "unverified_count": 7,
+  "unverified_count": 8,
   "github_refreshed": 302,
-  "licenses_detected": 250,
-  "measured_star_growth": false,
+  "licenses_detected": 230,
+  "measured_star_growth": true,
   "redirected": [
     {
       "id": "firecrawl",
@@ -42,16 +42,23 @@
   "dead_links": [],
   "unverified_links": [
     {
-      "id": "mise",
-      "name": "mise",
-      "url": "https://mise.jdx.dev",
-      "http_status": null,
-      "error": "timeout"
-    },
-    {
       "id": "paperless-ngx",
       "name": "Paperless-ngx",
       "url": "https://docs.paperless-ngx.com",
+      "http_status": 403,
+      "error": null
+    },
+    {
+      "id": "memos",
+      "name": "Memos",
+      "url": "https://usememos.com",
+      "http_status": 403,
+      "error": null
+    },
+    {
+      "id": "activitywatch",
+      "name": "ActivityWatch",
+      "url": "https://activitywatch.net",
       "http_status": 403,
       "error": null
     },
@@ -70,13 +77,6 @@
       "error": "timeout"
     },
     {
-      "id": "open-library-api",
-      "name": "Open Library API",
-      "url": "https://openlibrary.org/developers/api",
-      "http_status": null,
-      "error": "fetch failed"
-    },
-    {
       "id": "coingecko-api",
       "name": "CoinGecko API",
       "url": "https://www.coingecko.com/en/api",
@@ -89,6 +89,13 @@
       "url": "https://www.patterns.dev",
       "http_status": null,
       "error": "fetch failed"
+    },
+    {
+      "id": "tech-interview-handbook",
+      "name": "Tech Interview Handbook",
+      "url": "https://www.techinterviewhandbook.org",
+      "http_status": 403,
+      "error": null
     }
   ]
 }

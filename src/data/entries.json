@@ -1,10 +1,10 @@
 [
   {
-    "stars_delta_7d": 0,
-    "github_stars": 189006,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1929,
+    "github_stars": 190935,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ollama",
     "name": "Ollama",
@@ -61,11 +61,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 160151,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1495,
+    "github_stars": 161646,
+    "last_updated": "2026-12-19",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "open-webui",
     "name": "Open WebUI",
@@ -122,11 +122,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 162374,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1079,
+    "github_stars": 163453,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dify",
     "name": "Dify",
@@ -183,11 +183,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 216134,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 6436,
+    "github_stars": 222570,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "firecrawl",
     "name": "Firecrawl",
@@ -244,11 +244,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 122690,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1344,
+    "github_stars": 124034,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "browser-use",
     "name": "Browser Use",
@@ -305,11 +305,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 94823,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1181,
+    "github_stars": 96004,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "openhands",
     "name": "OpenHands",
@@ -365,11 +365,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 72047,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 224,
+    "github_stars": 72271,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "cline",
     "name": "Cline",
@@ -425,11 +425,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 50348,
+    "stars_delta_7d": 213,
+    "github_stars": 50561,
     "last_updated": "2026-05-22",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "aider",
     "name": "Aider",
@@ -485,11 +485,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 98133,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1129,
+    "github_stars": 99262,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "vllm",
     "name": "vLLM",
@@ -545,11 +545,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 150353,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 674,
+    "github_stars": 151027,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "langchain",
     "name": "LangChain",
@@ -605,11 +605,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 157085,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 323,
+    "github_stars": 157408,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "langflow",
     "name": "Langflow",
@@ -665,11 +665,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 57282,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 695,
+    "github_stars": 57977,
+    "last_updated": "2026-12-19",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "goose",
     "name": "Goose",
@@ -725,11 +725,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 169583,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 507,
+    "github_stars": 170090,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "huggingface-transformers",
     "name": "Hugging Face Transformers",
@@ -785,11 +785,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 199660,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 3596,
+    "github_stars": 203256,
+    "last_updated": "2026-12-14",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "markitdown",
     "name": "MarkItDown",
@@ -844,11 +844,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 95113,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 644,
+    "github_stars": 95757,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ragflow",
     "name": "RAGFlow",
@@ -904,11 +904,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 64429,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1012,
+    "github_stars": 65441,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "litellm",
     "name": "LiteLLM",
@@ -964,11 +964,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 35873,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 250,
+    "github_stars": 36123,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "qdrant",
     "name": "Qdrant",
@@ -1024,11 +1024,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 44842,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 155,
+    "github_stars": 44997,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "fabric-ai",
     "name": "Fabric",
@@ -1083,11 +1083,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 38181,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 701,
+    "github_stars": 38882,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "langfuse",
     "name": "Langfuse",
@@ -1147,7 +1147,7 @@
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "huggingface-spaces",
     "name": "Hugging Face Spaces",
@@ -1201,11 +1201,11 @@
     }
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 213025,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1823,
+    "github_stars": 214848,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "n8n",
     "name": "n8n",
@@ -1262,11 +1262,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 25856,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 371,
+    "github_stars": 26227,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "activepieces",
     "name": "Activepieces",
@@ -1323,11 +1323,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 18973,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 212,
+    "github_stars": 19185,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "windmill",
     "name": "Windmill",
@@ -1383,11 +1383,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 65681,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 91,
+    "github_stars": 65772,
+    "last_updated": "2026-12-19",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nocodb",
     "name": "NocoDB",
@@ -1443,11 +1443,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6426,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 159,
+    "github_stars": 6585,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "baserow",
     "name": "Baserow",
@@ -1504,11 +1504,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 41342,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 46,
+    "github_stars": 41388,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "appsmith",
     "name": "Appsmith",
@@ -1565,11 +1565,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 28466,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 17,
+    "github_stars": 28483,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "budibase",
     "name": "Budibase",
@@ -1625,11 +1625,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 50571,
+    "stars_delta_7d": 419,
+    "github_stars": 50990,
     "last_updated": "2026-11-13",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "cal-com",
     "name": "Cal.com",
@@ -1686,11 +1686,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 13334,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 91,
+    "github_stars": 13425,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "formbricks",
     "name": "Formbricks",
@@ -1746,11 +1746,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 50687,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 161,
+    "github_stars": 50848,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "huginn",
     "name": "Huginn",
@@ -1806,11 +1806,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 23922,
-    "last_updated": "2026-11-24",
+    "stars_delta_7d": 79,
+    "github_stars": 24001,
+    "last_updated": "2026-12-18",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "node-red",
     "name": "Node-RED",
@@ -1865,11 +1865,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36211,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 358,
+    "github_stars": 36569,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "changedetection-io",
     "name": "changedetection.io",
@@ -1925,11 +1925,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 16870,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 126,
+    "github_stars": 16996,
+    "last_updated": "2026-12-18",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "trigger-dev",
     "name": "Trigger.dev",
@@ -1985,11 +1985,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 24862,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 338,
+    "github_stars": 25200,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "temporal",
     "name": "Temporal",
@@ -2045,11 +2045,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 101696,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1345,
+    "github_stars": 103041,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "playwright",
     "name": "Playwright",
@@ -2105,11 +2105,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 24554,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 232,
+    "github_stars": 24786,
+    "last_updated": "2026-12-19",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "listmonk",
     "name": "listmonk",
@@ -2165,11 +2165,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 25115,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 208,
+    "github_stars": 25323,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nocobase",
     "name": "NocoBase",
@@ -2225,11 +2225,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 38831,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 183,
+    "github_stars": 39014,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "directus",
     "name": "Directus",
@@ -2285,11 +2285,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 17935,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 289,
+    "github_stars": 18224,
+    "last_updated": "2026-12-21",
     "license": "BSD-2-Clause",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "apprise",
     "name": "Apprise",
@@ -2344,11 +2344,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 9096,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 19,
+    "github_stars": 9115,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "heyform",
     "name": "HeyForm",
@@ -2404,11 +2404,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 143945,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 151,
+    "github_stars": 144096,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nextjs",
     "name": "Next.js",
@@ -2464,11 +2464,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 64461,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 315,
+    "github_stars": 64776,
+    "last_updated": "2026-12-20",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "astro",
     "name": "Astro",
@@ -2524,11 +2524,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 84348,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 257,
+    "github_stars": 84605,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "vite",
     "name": "Vite",
@@ -2584,11 +2584,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 99118,
-    "last_updated": "2026-11-27",
+    "stars_delta_7d": 123,
+    "github_stars": 99241,
+    "last_updated": "2026-12-09",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "tailwindcss",
     "name": "Tailwind CSS",
@@ -2644,11 +2644,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 20936,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 23,
+    "github_stars": 20959,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "sveltekit",
     "name": "SvelteKit",
@@ -2703,11 +2703,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 33274,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 229,
+    "github_stars": 33503,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "hono",
     "name": "Hono",
@@ -2763,11 +2763,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 40997,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 19,
+    "github_stars": 41016,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "trpc",
     "name": "tRPC",
@@ -2823,10 +2823,10 @@
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 50804,
-    "last_updated": "2026-12-03",
+    "github_stars": 50782,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "tanstack-query",
     "name": "TanStack Query",
@@ -2882,11 +2882,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 30982,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 184,
+    "github_stars": 31166,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "better-auth",
     "name": "Better Auth",
@@ -2943,11 +2943,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 44600,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 32,
+    "github_stars": 44632,
+    "last_updated": "2026-12-19",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "zod",
     "name": "Zod",
@@ -3000,11 +3000,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36538,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 94,
+    "github_stars": 36632,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "drizzle-orm",
     "name": "Drizzle ORM",
@@ -3060,11 +3060,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 97204,
-    "last_updated": "2026-12-03",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 307,
+    "github_stars": 97511,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "bun",
     "name": "Bun",
@@ -3119,11 +3119,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 46124,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 236,
+    "github_stars": 46360,
+    "last_updated": "2026-12-19",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "payload-cms",
     "name": "Payload",
@@ -3180,11 +3180,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 49671,
-    "last_updated": "2026-11-20",
-    "license": "ISC",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 33,
+    "github_stars": 49704,
+    "last_updated": "2026-12-05",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "htmx",
     "name": "htmx",
@@ -3239,11 +3239,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 56660,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 12,
+    "github_stars": 56672,
+    "last_updated": "2026-12-18",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "react-router",
     "name": "React Router",
@@ -3299,10 +3299,10 @@
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 61188,
-    "last_updated": "2026-12-03",
+    "github_stars": 61141,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nuxt",
     "name": "Nuxt",
@@ -3358,11 +3358,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 120187,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1704,
+    "github_stars": 121891,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "threejs",
     "name": "Three.js",
@@ -3418,11 +3418,11 @@
     "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 19480,
-    "last_updated": "2026-11-25",
+    "stars_delta_7d": 28,
+    "github_stars": 19508,
+    "last_updated": "2026-12-19",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "elysia",
     "name": "ElysiaJS",
@@ -3479,10 +3479,10 @@
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 13841,
-    "last_updated": "2026-12-01",
+    "github_stars": 13836,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "partytown",
     "name": "Partytown",
@@ -3533,14 +3533,14 @@
       "name": "GitHub",
       "url": "https://github.com/QwikDev/partytown"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 31414,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 80,
+    "github_stars": 31494,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "turborepo",
     "name": "Turborepo",
@@ -3592,14 +3592,14 @@
       "name": "GitHub",
       "url": "https://github.com/vercel/turborepo"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 129792,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 1401,
+    "github_stars": 131193,
+    "last_updated": "2026-12-19",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "shadcn-ui",
     "name": "shadcn/ui",
@@ -3653,14 +3653,14 @@
       "name": "GitHub",
       "url": "https://github.com/shadcn-ui/ui"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 63118,
-    "last_updated": "2026-12-03",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 548,
+    "github_stars": 63666,
+    "last_updated": "2026-12-21",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "penpot",
     "name": "Penpot",
@@ -3714,14 +3714,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/penpot/penpot"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 26247,
-    "last_updated": "2026-12-03",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 413,
+    "github_stars": 26660,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "lucide",
     "name": "Lucide",
@@ -3773,14 +3773,14 @@
       "name": "GitHub",
       "url": "https://github.com/lucide-icons/lucide"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 19779,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 72,
+    "github_stars": 19851,
+    "last_updated": "2026-12-17",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "radix-primitives",
     "name": "Radix Primitives",
@@ -3832,14 +3832,14 @@
       "name": "GitHub",
       "url": "https://github.com/radix-ui/primitives"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36024,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 1057,
+    "github_stars": 37081,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "motion",
     "name": "Motion",
@@ -3891,14 +3891,14 @@
       "name": "GitHub",
       "url": "https://github.com/motiondivision/motion"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 136776,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 995,
+    "github_stars": 137771,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "excalidraw",
     "name": "Excalidraw",
@@ -3951,14 +3951,14 @@
       "name": "GitHub",
       "url": "https://github.com/excalidraw/excalidraw"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 51714,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 211,
+    "github_stars": 51925,
+    "last_updated": "2026-12-18",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "tldraw",
     "name": "tldraw",
@@ -4011,14 +4011,14 @@
       "name": "Show HN",
       "url": "https://github.com/tldraw/tldraw"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 415,
+    "stars_delta_7d": 15,
+    "github_stars": 430,
     "last_updated": "2026-01-06",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "phosphor-icons",
     "name": "Phosphor Icons",
@@ -4071,14 +4071,14 @@
       "name": "Product Hunt",
       "url": "https://github.com/phosphor-icons/core"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 91866,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 149,
+    "github_stars": 92015,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "storybook",
     "name": "Storybook",
@@ -4131,14 +4131,14 @@
       "name": "GitHub",
       "url": "https://github.com/storybookjs/storybook"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 43080,
-    "last_updated": "2026-11-26",
+    "stars_delta_7d": 149,
+    "github_stars": 43229,
+    "last_updated": "2026-12-10",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "daisyui",
     "name": "daisyUI",
@@ -4190,14 +4190,14 @@
       "name": "GitHub",
       "url": "https://github.com/saadeghi/daisyui"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6314,
-    "last_updated": "2026-11-28",
+    "stars_delta_7d": 35,
+    "github_stars": 6349,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "fontsource",
     "name": "Fontsource",
@@ -4250,14 +4250,14 @@
       "name": "GitHub",
       "url": "https://github.com/fontsource/fontsource"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "realtime-colors",
     "name": "Realtime Colors",
@@ -4310,11 +4310,11 @@
     }
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 5608,
+    "stars_delta_7d": 86,
+    "github_stars": 5694,
     "last_updated": "2025-05-28",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "21st-dev",
     "name": "21st.dev",
@@ -4367,14 +4367,14 @@
       "name": "Product Hunt",
       "url": "https://21st.dev"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 22920,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 168,
+    "github_stars": 23088,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "tabler-icons",
     "name": "Tabler Icons",
@@ -4426,14 +4426,14 @@
       "name": "GitHub",
       "url": "https://github.com/tabler/tabler-icons"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 8816,
-    "last_updated": "2025-10-03",
+    "stars_delta_7d": 70,
+    "github_stars": 8886,
+    "last_updated": "2026-12-11",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "vaul",
     "name": "Vaul",
@@ -4485,14 +4485,14 @@
       "name": "GitHub",
       "url": "https://github.com/emilkowalski/vaul"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 13410,
-    "last_updated": "2026-08-10",
+    "stars_delta_7d": 153,
+    "github_stars": 13563,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "sonner",
     "name": "Sonner",
@@ -4544,14 +4544,14 @@
       "name": "GitHub",
       "url": "https://github.com/emilkowalski/sonner"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 13292,
+    "stars_delta_7d": 81,
+    "github_stars": 13373,
     "last_updated": "2025-10-29",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "cmdk",
     "name": "cmdk",
@@ -4603,14 +4603,14 @@
       "name": "GitHub",
       "url": "https://github.com/dip/cmdk"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 1050,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 29,
+    "github_stars": 1079,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "rive",
     "name": "Rive",
@@ -4663,14 +4663,14 @@
       "name": "Product Hunt",
       "url": "https://rive.app"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 32057,
-    "last_updated": "2026-11-28",
+    "stars_delta_7d": 77,
+    "github_stars": 32134,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "mantine",
     "name": "Mantine",
@@ -4722,14 +4722,14 @@
       "name": "GitHub",
       "url": "https://github.com/mantinedev/mantine"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 23822,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 574,
+    "github_stars": 24396,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "magic-ui",
     "name": "Magic UI",
@@ -4782,14 +4782,14 @@
       "name": "GitHub",
       "url": "https://github.com/magicuidesign/magicui"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 96269,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1084,
+    "github_stars": 97353,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "zed",
     "name": "Zed",
@@ -4843,14 +4843,14 @@
       "name": "Hacker News",
       "url": "https://github.com/zed-industries/zed"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 104163,
-    "last_updated": "2026-12-03",
-    "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 347,
+    "github_stars": 104510,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "neovim",
     "name": "Neovim",
@@ -4903,14 +4903,14 @@
       "name": "GitHub",
       "url": "https://github.com/neovim/neovim"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 48709,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 236,
+    "github_stars": 48945,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "bruno",
     "name": "Bruno",
@@ -4964,14 +4964,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/usebruno/bruno"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 81034,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 151,
+    "github_stars": 81185,
+    "last_updated": "2026-12-14",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "hoppscotch",
     "name": "Hoppscotch",
@@ -5024,14 +5024,14 @@
       "name": "GitHub",
       "url": "https://github.com/hoppscotch/hoppscotch"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 17625,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 15,
+    "github_stars": 17640,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "vitest",
     "name": "Vitest",
@@ -5084,14 +5084,14 @@
       "name": "GitHub",
       "url": "https://github.com/vitest-dev/vitest"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 26325,
-    "last_updated": "2026-12-03",
-    "license": null,
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 118,
+    "github_stars": 26443,
+    "last_updated": "2026-12-21",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "biome",
     "name": "Biome",
@@ -5143,14 +5143,14 @@
       "name": "GitHub",
       "url": "https://github.com/biomejs/biome"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 9697,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 75,
+    "github_stars": 9772,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "starlight",
     "name": "Starlight",
@@ -5203,14 +5203,14 @@
       "name": "GitHub",
       "url": "https://github.com/withastro/starlight"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 16488,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 94,
+    "github_stars": 16582,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "scalar",
     "name": "Scalar",
@@ -5262,14 +5262,14 @@
       "name": "Product Hunt",
       "url": "https://github.com/scalar/scalar"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 72857,
+    "stars_delta_7d": 125,
+    "github_stars": 72982,
     "last_updated": "2026-12-01",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "act",
     "name": "nektos/act",
@@ -5321,14 +5321,14 @@
       "name": "GitHub",
       "url": "https://github.com/nektos/act"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 31510,
-    "last_updated": "2026-11-25",
+    "stars_delta_7d": 472,
+    "github_stars": 31982,
+    "last_updated": "2026-12-09",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "gitleaks",
     "name": "Gitleaks",
@@ -5380,14 +5380,14 @@
       "name": "GitHub",
       "url": "https://github.com/gitleaks/gitleaks"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 39687,
-    "last_updated": "2026-12-02",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 57,
+    "github_stars": 39744,
+    "last_updated": "2026-12-16",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "devdocs",
     "name": "DevDocs",
@@ -5440,14 +5440,14 @@
       "name": "GitHub",
       "url": "https://github.com/freeCodeCamp/devdocs"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 41414,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 124,
+    "github_stars": 41538,
+    "last_updated": "2026-12-19",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "it-tools",
     "name": "IT-Tools",
@@ -5500,14 +5500,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/CorentinTh/it-tools"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "orbstack",
     "name": "OrbStack",
@@ -5561,11 +5561,11 @@
     }
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 47204,
+    "stars_delta_7d": 154,
+    "github_stars": 47358,
     "last_updated": "2026-11-30",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "helix",
     "name": "Helix",
@@ -5617,14 +5617,14 @@
       "name": "GitHub",
       "url": "https://github.com/helix-editor/helix"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 16669,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 66,
+    "github_stars": 16735,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dagger",
     "name": "Dagger",
@@ -5677,14 +5677,14 @@
       "name": "GitHub",
       "url": "https://github.com/dagger/dagger"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 15351,
+    "stars_delta_7d": 29,
+    "github_stars": 15380,
     "last_updated": "2025-11-14",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "devpod",
     "name": "DevPod",
@@ -5737,14 +5737,14 @@
       "name": "GitHub",
       "url": "https://github.com/loft-sh/devpod"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 19584,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 80,
+    "github_stars": 19664,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "yaak",
     "name": "Yaak",
@@ -5798,14 +5798,14 @@
       "name": "Show HN",
       "url": "https://github.com/mountain-loop/yaak"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 92912,
-    "last_updated": "2026-12-02",
-    "license": null,
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 660,
+    "github_stars": 93572,
+    "last_updated": "2026-12-21",
+    "license": "Apache-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "uv",
     "name": "uv",
@@ -5858,14 +5858,14 @@
       "name": "GitHub",
       "url": "https://github.com/astral-sh/uv"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 51708,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 396,
+    "github_stars": 52104,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ruff",
     "name": "Ruff",
@@ -5917,14 +5917,14 @@
       "name": "GitHub",
       "url": "https://github.com/astral-sh/ruff"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 65098,
+    "github_stars": 65077,
     "last_updated": "2026-03-23",
-    "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "localstack",
     "name": "LocalStack",
@@ -5977,14 +5977,14 @@
       "name": "GitHub",
       "url": "https://github.com/localstack/localstack"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 64775,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 583,
+    "github_stars": 65358,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ghostty",
     "name": "Ghostty",
@@ -6039,14 +6039,14 @@
       "name": "Hacker News",
       "url": "https://github.com/ghostty-org/ghostty"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 29778,
-    "last_updated": "2026-11-30",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 197,
+    "github_stars": 29975,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "wezterm",
     "name": "WezTerm",
@@ -6099,14 +6099,14 @@
       "name": "GitHub",
       "url": "https://github.com/wezterm/wezterm"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 70710,
+    "stars_delta_7d": 500,
+    "github_stars": 71210,
     "last_updated": "2026-11-24",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "license": "Unlicense",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ripgrep",
     "name": "ripgrep",
@@ -6158,14 +6158,14 @@
       "name": "GitHub",
       "url": "https://github.com/BurntSushi/ripgrep"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 84733,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 277,
+    "github_stars": 85010,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "fzf",
     "name": "fzf",
@@ -6217,14 +6217,14 @@
       "name": "GitHub",
       "url": "https://github.com/junegunn/fzf"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 61103,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 191,
+    "github_stars": 61294,
+    "last_updated": "2026-12-21",
     "license": "ISC",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "starship",
     "name": "Starship",
@@ -6276,14 +6276,14 @@
       "name": "GitHub",
       "url": "https://github.com/starship/starship"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 84271,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 318,
+    "github_stars": 84589,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "lazygit",
     "name": "lazygit",
@@ -6335,14 +6335,14 @@
       "name": "GitHub",
       "url": "https://github.com/jesseduffield/lazygit"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 40975,
+    "stars_delta_7d": 194,
+    "github_stars": 41169,
     "last_updated": "2026-12-03",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "zoxide",
     "name": "zoxide",
@@ -6393,14 +6393,14 @@
       "name": "GitHub",
       "url": "https://github.com/ajeetdsouza/zoxide"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 61693,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 220,
+    "github_stars": 61913,
+    "last_updated": "2026-12-19",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "bat",
     "name": "bat",
@@ -6452,14 +6452,14 @@
       "name": "GitHub",
       "url": "https://github.com/sharkdp/bat"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 24232,
+    "stars_delta_7d": 124,
+    "github_stars": 24356,
     "last_updated": "2026-08-06",
-    "license": null,
-    "verified_at": "2026-12-03",
+    "license": "EUPL-1.2",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "eza",
     "name": "eza",
@@ -6511,14 +6511,14 @@
       "name": "GitHub",
       "url": "https://github.com/eza-community/eza"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 45383,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 101,
+    "github_stars": 45484,
+    "last_updated": "2026-12-13",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "fd",
     "name": "fd",
@@ -6570,14 +6570,14 @@
       "name": "GitHub",
       "url": "https://github.com/sharkdp/fd"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 33010,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 94,
+    "github_stars": 33104,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "delta",
     "name": "delta",
@@ -6629,14 +6629,14 @@
       "name": "GitHub",
       "url": "https://github.com/dandavison/delta"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36463,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 294,
+    "github_stars": 36757,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "zellij",
     "name": "Zellij",
@@ -6689,14 +6689,14 @@
       "name": "GitHub",
       "url": "https://github.com/zellij-org/zellij"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 43844,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 387,
+    "github_stars": 44231,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "yazi",
     "name": "Yazi",
@@ -6749,14 +6749,14 @@
       "name": "GitHub",
       "url": "https://github.com/sxyazi/yazi"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 32802,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 263,
+    "github_stars": 33065,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "atuin",
     "name": "Atuin",
@@ -6809,14 +6809,14 @@
       "name": "Show HN",
       "url": "https://github.com/atuinsh/atuin"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36998,
-    "last_updated": "2026-11-15",
+    "stars_delta_7d": 169,
+    "github_stars": 37167,
+    "last_updated": "2026-12-20",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "just",
     "name": "just",
@@ -6868,15 +6868,15 @@
       "name": "GitHub",
       "url": "https://github.com/casey/just"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36757,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 501,
+    "github_stars": 37258,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
-    "link_status": "unverified",
+    "verified_at": "2026-12-21",
+    "link_status": "ok",
     "id": "mise",
     "name": "mise",
     "url": "https://mise.jdx.dev",
@@ -6927,14 +6927,14 @@
       "name": "Hacker News",
       "url": "https://github.com/jdx/mise"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36543,
-    "last_updated": "2026-12-01",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 85,
+    "github_stars": 36628,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "jq",
     "name": "jq",
@@ -6986,14 +6986,14 @@
       "name": "GitHub",
       "url": "https://github.com/jqlang/jq"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 35622,
-    "last_updated": "2026-11-28",
+    "stars_delta_7d": 181,
+    "github_stars": 35803,
+    "last_updated": "2026-12-16",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "btop",
     "name": "btop",
@@ -7045,14 +7045,14 @@
       "name": "GitHub",
       "url": "https://github.com/aristocratos/btop"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 53523,
+    "stars_delta_7d": 111,
+    "github_stars": 53634,
     "last_updated": "2026-11-15",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "lazydocker",
     "name": "lazydocker",
@@ -7104,14 +7104,14 @@
       "name": "GitHub",
       "url": "https://github.com/jesseduffield/lazydocker"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 24768,
+    "stars_delta_7d": 40,
+    "github_stars": 24808,
     "last_updated": "2026-11-30",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "charm-gum",
     "name": "gum",
@@ -7163,14 +7163,14 @@
       "name": "GitHub",
       "url": "https://github.com/charmbracelet/gum"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 120741,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 2619,
+    "github_stars": 123360,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "immich",
     "name": "Immich",
@@ -7225,14 +7225,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/immich-app/immich"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 48906,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 603,
+    "github_stars": 49509,
+    "last_updated": "2026-12-21",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "unverified",
     "id": "paperless-ngx",
     "name": "Paperless-ngx",
@@ -7286,14 +7286,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/paperless-ngx/paperless-ngx"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 97960,
-    "last_updated": "2026-12-03",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 1418,
+    "github_stars": 99378,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "stirling-pdf",
     "name": "Stirling PDF",
@@ -7346,14 +7346,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/Stirling-Tools/Stirling-PDF"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 15190,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 208,
+    "github_stars": 15398,
+    "last_updated": "2026-12-20",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "audiobookshelf",
     "name": "Audiobookshelf",
@@ -7407,14 +7407,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/advplyr/audiobookshelf"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 60001,
-    "last_updated": "2026-12-02",
-    "license": "LGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 758,
+    "github_stars": 60759,
+    "last_updated": "2026-12-20",
+    "license": "GPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "jellyfin",
     "name": "Jellyfin",
@@ -7468,14 +7468,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/jellyfin/jellyfin"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 92698,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 366,
+    "github_stars": 93064,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "home-assistant",
     "name": "Home Assistant",
@@ -7528,14 +7528,14 @@
       "name": "GitHub",
       "url": "https://github.com/home-assistant/core"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 33921,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 233,
+    "github_stars": 34154,
+    "last_updated": "2026-12-21",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "homepage",
     "name": "Homepage",
@@ -7588,14 +7588,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/gethomepage/homepage"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 38474,
-    "last_updated": "2026-11-29",
+    "stars_delta_7d": 265,
+    "github_stars": 38739,
+    "last_updated": "2026-12-20",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "glance",
     "name": "Glance",
@@ -7648,14 +7648,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/glanceapp/glance"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 16725,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 105,
+    "github_stars": 16830,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "freshrss",
     "name": "FreshRSS",
@@ -7708,14 +7708,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/FreshRSS/FreshRSS"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 31005,
-    "last_updated": "2026-11-29",
+    "stars_delta_7d": 335,
+    "github_stars": 31340,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "karakeep",
     "name": "Karakeep",
@@ -7768,14 +7768,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/karakeep-app/karakeep"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 30604,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 361,
+    "github_stars": 30965,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "actual-budget",
     "name": "Actual Budget",
@@ -7828,14 +7828,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/actualbudget/actual"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 91196,
-    "last_updated": "2026-12-01",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 746,
+    "github_stars": 91942,
+    "last_updated": "2026-12-21",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "syncthing",
     "name": "Syncthing",
@@ -7888,14 +7888,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/syncthing/syncthing"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 37710,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 230,
+    "github_stars": 37940,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nextcloud",
     "name": "Nextcloud",
@@ -7948,14 +7948,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/nextcloud/server"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 35861,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 378,
+    "github_stars": 36239,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ntfy",
     "name": "ntfy",
@@ -8008,14 +8008,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/binwiederhier/ntfy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 59425,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 310,
+    "github_stars": 59735,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "gitea",
     "name": "Gitea",
@@ -8068,14 +8068,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/go-gitea/gitea"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
     "github_stars": null,
     "last_updated": null,
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "forgejo",
     "name": "Forgejo",
@@ -8130,11 +8130,11 @@
     "github_repo": null
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 25106,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 356,
+    "github_stars": 25462,
+    "last_updated": "2026-12-21",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "navidrome",
     "name": "Navidrome",
@@ -8187,14 +8187,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/navidrome/navidrome"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 35818,
+    "github_stars": 35796,
     "last_updated": "2026-07-31",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "filebrowser",
     "name": "FileBrowser",
@@ -8246,14 +8246,14 @@
       "name": "GitHub",
       "url": "https://github.com/filebrowser/filebrowser"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 14074,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 151,
+    "github_stars": 14225,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "mealie",
     "name": "Mealie",
@@ -8307,14 +8307,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/mealie-recipes/mealie"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 8756,
-    "last_updated": "2026-12-01",
-    "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 31,
+    "github_stars": 8787,
+    "last_updated": "2026-12-19",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "tandoor",
     "name": "Tandoor Recipes",
@@ -8367,14 +8367,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/TandoorRecipes/recipes"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "obsidian",
     "name": "Obsidian",
@@ -8428,11 +8428,11 @@
     }
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 45779,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 187,
+    "github_stars": 45966,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "logseq",
     "name": "Logseq",
@@ -8485,14 +8485,14 @@
       "name": "r/opensource",
       "url": "https://github.com/logseq/logseq"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 81643,
-    "last_updated": "2026-12-02",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 1517,
+    "github_stars": 83160,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "affine",
     "name": "AFFiNE",
@@ -8545,14 +8545,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/toeverything/AFFiNE"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 79884,
-    "last_updated": "2026-11-15",
+    "stars_delta_7d": 852,
+    "github_stars": 80736,
+    "last_updated": "2026-12-11",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "appflowy",
     "name": "AppFlowy",
@@ -8605,14 +8605,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/AppFlowy-IO/AppFlowy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "raycast",
     "name": "Raycast",
@@ -8667,11 +8667,11 @@
     "github_repo": null
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 63698,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 789,
+    "github_stars": 64487,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "plane",
     "name": "Plane",
@@ -8726,14 +8726,14 @@
       "name": "GitHub",
       "url": "https://github.com/makeplane/plane"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 41452,
-    "last_updated": "2026-12-02",
-    "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 163,
+    "github_stars": 41615,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "outline",
     "name": "Outline",
@@ -8787,14 +8787,14 @@
       "name": "GitHub",
       "url": "https://github.com/outline/outline"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 47509,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 262,
+    "github_stars": 47771,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "siyuan",
     "name": "SiYuan",
@@ -8847,14 +8847,14 @@
       "name": "GitHub",
       "url": "https://github.com/siyuan-note/siyuan"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 24283,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 542,
+    "github_stars": 24825,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "super-productivity",
     "name": "Super Productivity",
@@ -8907,14 +8907,14 @@
       "name": "r/opensource",
       "url": "https://github.com/johannesjo/super-productivity"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6254,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 167,
+    "github_stars": 6421,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "vikunja",
     "name": "Vikunja",
@@ -8967,14 +8967,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/go-vikunja/vikunja"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 57453,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 288,
+    "github_stars": 57741,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "joplin",
     "name": "Joplin",
@@ -9027,14 +9027,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/laurent22/joplin"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 14997,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 105,
+    "github_stars": 15102,
+    "last_updated": "2026-12-21",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "notesnook",
     "name": "Notesnook",
@@ -9087,14 +9087,14 @@
       "name": "r/opensource",
       "url": "https://github.com/streetwriters/notesnook"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6708,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 141,
+    "github_stars": 6849,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "silverbullet",
     "name": "SilverBullet",
@@ -9147,15 +9147,15 @@
       "name": "Hacker News",
       "url": "https://github.com/silverbulletmd/silverbullet"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 64851,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 380,
+    "github_stars": 65231,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
-    "link_status": "ok",
+    "verified_at": "2026-12-21",
+    "link_status": "unverified",
     "id": "memos",
     "name": "Memos",
     "url": "https://usememos.com",
@@ -9207,14 +9207,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/usememos/memos"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 11276,
-    "last_updated": "2026-11-26",
+    "stars_delta_7d": 41,
+    "github_stars": 11317,
+    "last_updated": "2026-12-08",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "blinko",
     "name": "Blinko",
@@ -9267,14 +9267,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/blinkospace/blinko"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 22497,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 204,
+    "github_stars": 22701,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "docmost",
     "name": "Docmost",
@@ -9328,14 +9328,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/docmost/docmost"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 12735,
-    "last_updated": "2026-11-24",
+    "stars_delta_7d": 22,
+    "github_stars": 12757,
+    "last_updated": "2026-12-19",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "planka",
     "name": "Planka",
@@ -9388,15 +9388,15 @@
       "name": "r/selfhosted",
       "url": "https://github.com/plankanban/planka"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 19938,
-    "last_updated": "2026-12-01",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
-    "link_status": "ok",
+    "stars_delta_7d": 221,
+    "github_stars": 20159,
+    "last_updated": "2026-12-19",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
+    "link_status": "unverified",
     "id": "activitywatch",
     "name": "ActivityWatch",
     "url": "https://activitywatch.net",
@@ -9448,14 +9448,14 @@
       "name": "r/opensource",
       "url": "https://github.com/ActivityWatch/activitywatch"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 5200,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 25,
+    "github_stars": 5225,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "kimai",
     "name": "Kimai",
@@ -9508,14 +9508,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/kimai/kimai"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 14871,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 121,
+    "github_stars": 14992,
+    "last_updated": "2026-12-20",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "espanso",
     "name": "Espanso",
@@ -9567,14 +9567,14 @@
       "name": "r/opensource",
       "url": "https://github.com/espanso/espanso"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 43638,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 566,
+    "github_stars": 44204,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "duckdb",
     "name": "DuckDB",
@@ -9628,14 +9628,14 @@
       "name": "Hacker News",
       "url": "https://github.com/duckdb/duckdb"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 41331,
-    "last_updated": "2026-12-03",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 356,
+    "github_stars": 41687,
+    "last_updated": "2026-12-19",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "posthog",
     "name": "PostHog",
@@ -9690,14 +9690,14 @@
       "name": "GitHub",
       "url": "https://github.com/PostHog/posthog"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 40539,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 384,
+    "github_stars": 40923,
+    "last_updated": "2026-12-19",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "umami",
     "name": "Umami",
@@ -9750,14 +9750,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/umami-software/umami"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 29996,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 193,
+    "github_stars": 30189,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "plausible",
     "name": "Plausible Analytics",
@@ -9810,14 +9810,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/plausible/analytics"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 50780,
-    "last_updated": "2026-12-03",
-    "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 259,
+    "github_stars": 51039,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "metabase",
     "name": "Metabase",
@@ -9870,14 +9870,14 @@
       "name": "GitHub",
       "url": "https://github.com/metabase/metabase"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 75777,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 268,
+    "github_stars": 76045,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "superset",
     "name": "Apache Superset",
@@ -9931,14 +9931,14 @@
       "name": "GitHub",
       "url": "https://github.com/apache/superset"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 40672,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 167,
+    "github_stars": 40839,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "polars",
     "name": "Polars",
@@ -9990,14 +9990,14 @@
       "name": "GitHub",
       "url": "https://github.com/pola-rs/polars"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 23855,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 171,
+    "github_stars": 24026,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "marimo",
     "name": "marimo",
@@ -10051,14 +10051,14 @@
       "name": "Show HN",
       "url": "https://github.com/marimo-team/marimo"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 7166,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 46,
+    "github_stars": 7212,
+    "last_updated": "2026-12-18",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "evidence",
     "name": "Evidence",
@@ -10111,14 +10111,14 @@
       "name": "GitHub",
       "url": "https://github.com/evidence-dev/evidence"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 14241,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 90,
+    "github_stars": 14331,
+    "last_updated": "2026-12-19",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dbt-core",
     "name": "dbt Core",
@@ -10171,14 +10171,14 @@
       "name": "GitHub",
       "url": "https://github.com/dbt-labs/dbt-core"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 51305,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 337,
+    "github_stars": 51642,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "clickhouse",
     "name": "ClickHouse",
@@ -10231,14 +10231,14 @@
       "name": "GitHub",
       "url": "https://github.com/ClickHouse/ClickHouse"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6271,
-    "last_updated": "2026-12-03",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 32,
+    "github_stars": 6303,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "lightdash",
     "name": "Lightdash",
@@ -10292,14 +10292,14 @@
       "name": "GitHub",
       "url": "https://github.com/lightdash/lightdash"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 22475,
-    "last_updated": "2026-12-03",
-    "license": "Elastic-2.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 82,
+    "github_stars": 22557,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "airbyte",
     "name": "Airbyte",
@@ -10352,14 +10352,14 @@
       "name": "GitHub",
       "url": "https://github.com/airbytehq/airbyte"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6172,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 64,
+    "github_stars": 6236,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dlt",
     "name": "dlt (data load tool)",
@@ -10412,14 +10412,14 @@
       "name": "Hacker News",
       "url": "https://github.com/dlt-hub/dlt"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 46609,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 256,
+    "github_stars": 46865,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "streamlit",
     "name": "Streamlit",
@@ -10472,14 +10472,14 @@
       "name": "GitHub",
       "url": "https://github.com/streamlit/streamlit"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 67865,
-    "last_updated": "2026-11-25",
+    "stars_delta_7d": 134,
+    "github_stars": 67999,
+    "last_updated": "2026-12-15",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "apache-echarts",
     "name": "Apache ECharts",
@@ -10532,14 +10532,14 @@
       "name": "GitHub",
       "url": "https://github.com/apache/echarts"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 16506,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 63,
+    "github_stars": 16569,
+    "last_updated": "2026-12-18",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dagster",
     "name": "Dagster",
@@ -10593,14 +10593,14 @@
       "name": "GitHub",
       "url": "https://github.com/dagster-io/dagster"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 78444,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 199,
+    "github_stars": 78643,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "grafana",
     "name": "Grafana",
@@ -10653,14 +10653,14 @@
       "name": "GitHub",
       "url": "https://github.com/grafana/grafana"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 5444,
-    "last_updated": "2026-11-05",
+    "stars_delta_7d": 24,
+    "github_stars": 5468,
+    "last_updated": "2026-12-12",
     "license": "ISC",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "observable-plot",
     "name": "Observable Plot",
@@ -10712,14 +10712,14 @@
       "name": "GitHub",
       "url": "https://github.com/observablehq/plot"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 23265,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 201,
+    "github_stars": 23466,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "openobserve",
     "name": "OpenObserve",
@@ -10772,14 +10772,14 @@
       "name": "GitHub",
       "url": "https://github.com/openobserve/openobserve"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 115786,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 476,
+    "github_stars": 116262,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "supabase",
     "name": "Supabase",
@@ -10834,14 +10834,14 @@
       "name": "GitHub",
       "url": "https://github.com/supabase/supabase"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 61632,
+    "github_stars": 61570,
     "last_updated": "2026-10-26",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "pocketbase",
     "name": "PocketBase",
@@ -10895,14 +10895,14 @@
       "name": "Hacker News",
       "url": "https://github.com/pocketbase/pocketbase"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 58780,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 333,
+    "github_stars": 59113,
+    "last_updated": "2026-12-21",
     "license": "BSD-3-Clause",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "appwrite",
     "name": "Appwrite",
@@ -10956,14 +10956,14 @@
       "name": "GitHub",
       "url": "https://github.com/appwrite/appwrite"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 17448,
-    "last_updated": "2026-11-20",
+    "stars_delta_7d": 39,
+    "github_stars": 17487,
+    "last_updated": "2026-12-16",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "turso",
     "name": "Turso (libSQL)",
@@ -11016,14 +11016,14 @@
       "name": "GitHub",
       "url": "https://github.com/tursodatabase/libsql"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 23458,
+    "stars_delta_7d": 81,
+    "github_stars": 23539,
     "last_updated": "2026-08-31",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "neon",
     "name": "Neon",
@@ -11076,14 +11076,14 @@
       "name": "Hacker News",
       "url": "https://github.com/neondatabase/neon"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 60099,
-    "last_updated": "2026-12-03",
-    "license": "BUSL-1.1",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 177,
+    "github_stars": 60276,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "meilisearch",
     "name": "Meilisearch",
@@ -11136,14 +11136,14 @@
       "name": "GitHub",
       "url": "https://github.com/meilisearch/meilisearch"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 27199,
-    "last_updated": "2026-11-27",
+    "stars_delta_7d": 78,
+    "github_stars": 27277,
+    "last_updated": "2026-12-14",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "typesense",
     "name": "Typesense",
@@ -11196,14 +11196,14 @@
       "name": "GitHub",
       "url": "https://github.com/typesense/typesense"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 27971,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 131,
+    "github_stars": 28102,
+    "last_updated": "2026-12-21",
     "license": "BSD-3-Clause",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "valkey",
     "name": "Valkey",
@@ -11255,14 +11255,14 @@
       "name": "Hacker News",
       "url": "https://github.com/valkey-io/valkey"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 32001,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 53,
+    "github_stars": 32054,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dragonfly",
     "name": "Dragonfly",
@@ -11315,14 +11315,14 @@
       "name": "GitHub",
       "url": "https://github.com/dragonflydb/dragonfly"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 21306,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 103,
+    "github_stars": 21409,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nats",
     "name": "NATS",
@@ -11375,14 +11375,14 @@
       "name": "GitHub",
       "url": "https://github.com/nats-io/nats-server"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 61303,
+    "github_stars": 61228,
     "last_updated": "2026-04-24",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "minio",
     "name": "MinIO",
@@ -11435,14 +11435,14 @@
       "name": "GitHub",
       "url": "https://github.com/minio/minio"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 23911,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 169,
+    "github_stars": 24080,
+    "last_updated": "2026-12-20",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "pgvector",
     "name": "pgvector",
@@ -11495,14 +11495,14 @@
       "name": "GitHub",
       "url": "https://github.com/pgvector/pgvector"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 33389,
-    "last_updated": "2026-11-17",
-    "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 65,
+    "github_stars": 33454,
+    "last_updated": "2026-12-06",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "surrealdb",
     "name": "SurrealDB",
@@ -11555,14 +11555,14 @@
       "name": "GitHub",
       "url": "https://github.com/surrealdb/surrealdb"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 14773,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 60,
+    "github_stars": 14833,
+    "last_updated": "2026-12-20",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "litestream",
     "name": "Litestream",
@@ -11614,14 +11614,14 @@
       "name": "Hacker News",
       "url": "https://github.com/benbjohnson/litestream"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 10445,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 11,
+    "github_stars": 10456,
+    "last_updated": "2026-12-16",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "electric-sql",
     "name": "ElectricSQL",
@@ -11674,14 +11674,14 @@
       "name": "Hacker News",
       "url": "https://github.com/electric-sql/electric"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 16408,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 66,
+    "github_stars": 16474,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "pglite",
     "name": "PGlite",
@@ -11734,14 +11734,14 @@
       "name": "Show HN",
       "url": "https://github.com/electric-sql/pglite"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 32126,
-    "last_updated": "2026-12-03",
+    "github_stars": 32125,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "hasura",
     "name": "Hasura",
@@ -11794,14 +11794,14 @@
       "name": "GitHub",
       "url": "https://github.com/hasura/graphql-engine"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 12827,
-    "last_updated": "2026-12-03",
-    "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 42,
+    "github_stars": 12869,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "convex",
     "name": "Convex",
@@ -11854,14 +11854,14 @@
       "name": "Product Hunt",
       "url": "https://github.com/get-convex/convex-backend"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 17572,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 39,
+    "github_stars": 17611,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "questdb",
     "name": "QuestDB",
@@ -11914,14 +11914,14 @@
       "name": "GitHub",
       "url": "https://github.com/questdb/questdb"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 38190,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 289,
+    "github_stars": 38479,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "keycloak",
     "name": "Keycloak",
@@ -11974,14 +11974,14 @@
       "name": "GitHub",
       "url": "https://github.com/keycloak/keycloak"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 72006,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 986,
+    "github_stars": 72992,
+    "last_updated": "2026-12-20",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "vaultwarden",
     "name": "Vaultwarden",
@@ -12035,14 +12035,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/dani-garcia/vaultwarden"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 39991,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1266,
+    "github_stars": 41257,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "trivy",
     "name": "Trivy",
@@ -12095,14 +12095,14 @@
       "name": "GitHub",
       "url": "https://github.com/aquasecurity/trivy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 18166,
-    "last_updated": "2026-12-03",
-    "license": "LGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 238,
+    "github_stars": 18404,
+    "last_updated": "2026-12-21",
+    "license": "LGPL-2.1",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "semgrep",
     "name": "Semgrep",
@@ -12155,14 +12155,14 @@
       "name": "GitHub",
       "url": "https://github.com/semgrep/semgrep"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 29853,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 405,
+    "github_stars": 30258,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "trufflehog",
     "name": "TruffleHog",
@@ -12214,14 +12214,14 @@
       "name": "GitHub Security",
       "url": "https://github.com/trufflesecurity/trufflehog"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 39024,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 421,
+    "github_stars": 39445,
+    "last_updated": "2026-12-21",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "adguard-home",
     "name": "AdGuard Home",
@@ -12274,14 +12274,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/AdguardTeam/AdGuardHome"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 15896,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 320,
+    "github_stars": 16216,
+    "last_updated": "2026-12-18",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "crowdsec",
     "name": "CrowdSec",
@@ -12334,14 +12334,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/crowdsecurity/crowdsec"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 29818,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 163,
+    "github_stars": 29981,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "authelia",
     "name": "Authelia",
@@ -12394,14 +12394,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/authelia/authelia"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 26561,
-    "last_updated": "2026-12-03",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 165,
+    "github_stars": 26726,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "authentik",
     "name": "authentik",
@@ -12455,14 +12455,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/goauthentik/authentik"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 46338,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 802,
+    "github_stars": 47140,
+    "last_updated": "2026-12-21",
     "license": "BSD-3-Clause",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "headscale",
     "name": "Headscale",
@@ -12515,14 +12515,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/juanfont/headscale"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 31462,
-    "last_updated": "2026-12-02",
-    "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 507,
+    "github_stars": 31969,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "netbird",
     "name": "NetBird",
@@ -12575,14 +12575,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/netbirdio/netbird"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 35720,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 155,
+    "github_stars": 35875,
+    "last_updated": "2026-12-13",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "web-check",
     "name": "Web-Check",
@@ -12635,14 +12635,14 @@
       "name": "GitHub",
       "url": "https://github.com/Lissy93/web-check"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 33537,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 402,
+    "github_stars": 33939,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nuclei",
     "name": "Nuclei",
@@ -12694,14 +12694,14 @@
       "name": "GitHub",
       "url": "https://github.com/projectdiscovery/nuclei"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 30348,
-    "last_updated": "2026-12-02",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 416,
+    "github_stars": 30764,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "keepassxc",
     "name": "KeePassXC",
@@ -12754,14 +12754,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/keepassxreboot/keepassxc"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 31047,
-    "last_updated": "2026-12-03",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 3315,
+    "github_stars": 34362,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "infisical",
     "name": "Infisical",
@@ -12814,14 +12814,14 @@
       "name": "Product Hunt",
       "url": "https://github.com/Infisical/infisical"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36654,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 159,
+    "github_stars": 36813,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "cyberchef",
     "name": "CyberChef",
@@ -12873,14 +12873,14 @@
       "name": "GitHub",
       "url": "https://github.com/gchq/CyberChef"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 14210,
+    "stars_delta_7d": 298,
+    "github_stars": 14508,
     "last_updated": "2026-11-30",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "portmaster",
     "name": "Portmaster",
@@ -12933,14 +12933,14 @@
       "name": "GitHub",
       "url": "https://github.com/safing/portmaster"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 30743,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 473,
+    "github_stars": 31216,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ente",
     "name": "Ente",
@@ -12994,14 +12994,14 @@
       "name": "GitHub",
       "url": "https://github.com/ente-io/ente"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 8119,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 31,
+    "github_stars": 8150,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "cryptpad",
     "name": "CryptPad",
@@ -13054,14 +13054,14 @@
       "name": "r/opensource",
       "url": "https://github.com/cryptpad/cryptpad"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 16363,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 163,
+    "github_stars": 16526,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "owasp-zap",
     "name": "OWASP ZAP",
@@ -13114,14 +13114,14 @@
       "name": "OWASP",
       "url": "https://github.com/zaproxy/zaproxy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6190,
+    "stars_delta_7d": 36,
+    "github_stars": 6226,
     "last_updated": "2026-02-13",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "privacy-sexy",
     "name": "privacy.sexy",
@@ -13174,14 +13174,14 @@
       "name": "GitHub",
       "url": "https://github.com/undergroundwires/privacy.sexy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 80438,
-    "last_updated": "2026-12-02",
-    "license": "LGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 936,
+    "github_stars": 81374,
+    "last_updated": "2026-12-19",
+    "license": "GPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "obs-studio",
     "name": "OBS Studio",
@@ -13235,14 +13235,14 @@
       "name": "GitHub",
       "url": "https://github.com/obsproject/obs-studio"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 25871,
-    "last_updated": "2026-12-02",
-    "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 1054,
+    "github_stars": 26925,
+    "last_updated": "2026-12-20",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "cap-video",
     "name": "Cap",
@@ -13297,14 +13297,14 @@
       "name": "Product Hunt",
       "url": "https://github.com/CapSoftware/Cap"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 19028,
+    "stars_delta_7d": 86,
+    "github_stars": 19114,
     "last_updated": "2026-11-25",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "screenity",
     "name": "Screenity",
@@ -13357,14 +13357,14 @@
       "name": "Product Hunt",
       "url": "https://github.com/alyssaxuu/screenity"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 77281,
-    "last_updated": "2026-12-02",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 3409,
+    "github_stars": 80690,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "remotion",
     "name": "Remotion",
@@ -13417,14 +13417,14 @@
       "name": "GitHub",
       "url": "https://github.com/remotion-dev/remotion"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6251,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 109,
+    "github_stars": 6360,
+    "last_updated": "2026-12-21",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "kdenlive",
     "name": "Kdenlive",
@@ -13477,14 +13477,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/KDE/kdenlive"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 19236,
-    "last_updated": "2026-12-02",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 172,
+    "github_stars": 19408,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "audacity",
     "name": "Audacity",
@@ -13537,14 +13537,14 @@
       "name": "GitHub",
       "url": "https://github.com/audacity/audacity"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 49722,
-    "last_updated": "2026-11-29",
+    "stars_delta_7d": 173,
+    "github_stars": 49895,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "slidev",
     "name": "Slidev",
@@ -13598,14 +13598,14 @@
       "name": "GitHub",
       "url": "https://github.com/slidevjs/slidev"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 55973,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 97,
+    "github_stars": 56070,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ghost",
     "name": "Ghost",
@@ -13658,14 +13658,14 @@
       "name": "GitHub",
       "url": "https://github.com/TryGhost/Ghost"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 36153,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 10,
+    "github_stars": 36163,
+    "last_updated": "2026-12-06",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "carbon",
     "name": "Carbon",
@@ -13716,14 +13716,14 @@
       "name": "GitHub",
       "url": "https://github.com/carbon-app/carbon"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 25226,
-    "last_updated": "2026-12-03",
-    "license": "LGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 242,
+    "github_stars": 25468,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "handbrake",
     "name": "HandBrake",
@@ -13776,14 +13776,14 @@
       "name": "GitHub",
       "url": "https://github.com/HandBrake/HandBrake"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 46632,
-    "last_updated": "2026-11-25",
-    "license": "LGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 743,
+    "github_stars": 47375,
+    "last_updated": "2026-12-16",
+    "license": "GPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "losslesscut",
     "name": "LosslessCut",
@@ -13836,14 +13836,14 @@
       "name": "GitHub",
       "url": "https://github.com/mifi/lossless-cut"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 41609,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 901,
+    "github_stars": 42510,
+    "last_updated": "2026-12-12",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "sharex",
     "name": "ShareX",
@@ -13896,14 +13896,14 @@
       "name": "GitHub",
       "url": "https://github.com/ShareX/ShareX"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 31797,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 167,
+    "github_stars": 31964,
+    "last_updated": "2026-12-19",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "flameshot",
     "name": "Flameshot",
@@ -13954,14 +13954,14 @@
       "name": "r/opensource",
       "url": "https://github.com/flameshot-org/flameshot"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 22985,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 1099,
+    "github_stars": 24084,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "unverified",
     "id": "blender",
     "name": "Blender",
@@ -14014,14 +14014,14 @@
       "name": "GitHub",
       "url": "https://github.com/blender/blender"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 53586,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 1089,
+    "github_stars": 54675,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "upscayl",
     "name": "Upscayl",
@@ -14074,14 +14074,14 @@
       "name": "GitHub",
       "url": "https://github.com/upscayl/upscayl"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 4175,
+    "stars_delta_7d": 37,
+    "github_stars": 4212,
     "last_updated": "2022-03-03",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "inkscape",
     "name": "Inkscape",
@@ -14134,14 +14134,14 @@
       "name": "AlternativeTo",
       "url": "https://inkscape.org"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 26258,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 58,
+    "github_stars": 26316,
+    "last_updated": "2026-12-15",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "squoosh",
     "name": "Squoosh",
@@ -14194,14 +14194,14 @@
       "name": "GitHub",
       "url": "https://github.com/GoogleChromeLabs/squoosh"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 68804,
-    "last_updated": "2026-12-03",
-    "license": "LGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 1250,
+    "github_stars": 70054,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ffmpeg",
     "name": "FFmpeg",
@@ -14254,14 +14254,14 @@
       "name": "GitHub",
       "url": "https://github.com/FFmpeg/FFmpeg"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 2382,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 5,
+    "github_stars": 2387,
+    "last_updated": "2026-12-15",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ray-so",
     "name": "Ray.so",
@@ -14314,14 +14314,14 @@
       "name": "GitHub",
       "url": "https://github.com/raycast/ray-so"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 15855,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 157,
+    "github_stars": 16012,
+    "last_updated": "2026-12-20",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "shotcut",
     "name": "Shotcut",
@@ -14374,14 +14374,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/mltframework/shotcut"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6762,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 96,
+    "github_stars": 6858,
+    "last_updated": "2026-12-18",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "open-meteo",
     "name": "Open-Meteo",
@@ -14435,14 +14435,14 @@
       "name": "public-apis",
       "url": "https://github.com/open-meteo/open-meteo"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 2163,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 57,
+    "github_stars": 2220,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "frankfurter-api",
     "name": "Frankfurter",
@@ -14494,14 +14494,14 @@
       "name": "public-apis",
       "url": "https://github.com/lineofflight/frankfurter"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 2266,
+    "github_stars": 2264,
     "last_updated": "2023-11-27",
-    "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "rest-countries",
     "name": "REST Countries",
@@ -14553,14 +14553,14 @@
       "name": "public-apis",
       "url": "https://gitlab.com/restcountries/restcountries"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 4584,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 13,
+    "github_stars": 4597,
+    "last_updated": "2026-12-20",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nominatim",
     "name": "Nominatim (OpenStreetMap)",
@@ -14613,14 +14613,14 @@
       "name": "OpenStreetMap",
       "url": "https://github.com/osm-search/Nominatim"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 3106,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 61,
+    "github_stars": 3167,
+    "last_updated": "2026-12-19",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "osv-dev",
     "name": "OSV.dev API",
@@ -14673,14 +14673,14 @@
       "name": "Dev.to",
       "url": "https://github.com/google/osv.dev"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "shodan-internetdb",
     "name": "Shodan InternetDB",
@@ -14736,7 +14736,7 @@
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "unverified",
     "id": "crt-sh",
     "name": "crt.sh",
@@ -14791,12 +14791,12 @@
     "github_repo": null
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6995,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 43,
+    "github_stars": 7038,
+    "last_updated": "2026-12-21",
     "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
-    "link_status": "unverified",
+    "verified_at": "2026-12-21",
+    "link_status": "ok",
     "id": "open-library-api",
     "name": "Open Library API",
     "url": "https://openlibrary.org/developers/api",
@@ -14848,14 +14848,14 @@
       "name": "public-apis",
       "url": "https://openlibrary.org/developers/api"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "unverified",
     "id": "coingecko-api",
     "name": "CoinGecko API",
@@ -14912,7 +14912,7 @@
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "groq-api",
     "name": "GroqCloud API",
@@ -14969,7 +14969,7 @@
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "openrouter",
     "name": "OpenRouter",
@@ -15026,7 +15026,7 @@
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "google-ai-studio",
     "name": "Google AI Studio (Gemini API)",
@@ -15083,7 +15083,7 @@
     "github_stars": 111,
     "last_updated": "2025-08-18",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "wikipedia-rest-api",
     "name": "Wikimedia REST API",
@@ -15135,14 +15135,14 @@
       "name": "public-apis",
       "url": "https://en.wikipedia.org/api/rest_v1/"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 608,
+    "github_stars": 607,
     "last_updated": "2023-11-04",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "hacker-news-api",
     "name": "HN Algolia Search API",
@@ -15193,14 +15193,14 @@
       "name": "Hacker News",
       "url": "https://hn.algolia.com/api"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 5501,
-    "last_updated": "2026-12-03",
-    "license": "BSD-2-Clause",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 23,
+    "github_stars": 5524,
+    "last_updated": "2026-12-21",
+    "license": "BSD-3-Clause",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "pokeapi",
     "name": "PokéAPI",
@@ -15253,14 +15253,14 @@
       "name": "public-apis",
       "url": "https://github.com/PokeAPI/pokeapi"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 5264,
+    "stars_delta_7d": 11,
+    "github_stars": 5275,
     "last_updated": "2024-07-10",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "jsonplaceholder",
     "name": "JSONPlaceholder",
@@ -15312,14 +15312,14 @@
       "name": "public-apis",
       "url": "https://github.com/typicode/jsonplaceholder"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 10194,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 136,
+    "github_stars": 10330,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dicebear",
     "name": "DiceBear",
@@ -15371,14 +15371,14 @@
       "name": "GitHub",
       "url": "https://github.com/dicebear/dicebear"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "zippopotamus",
     "name": "Zippopotam.us",
@@ -15431,11 +15431,11 @@
     }
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 1421,
-    "last_updated": "2026-11-24",
+    "stars_delta_7d": 8,
+    "github_stars": 1429,
+    "last_updated": "2026-12-05",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "postcodes-io",
     "name": "Postcodes.io",
@@ -15488,14 +15488,14 @@
       "name": "public-apis",
       "url": "https://github.com/ideal-postcodes/postcodes.io"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "github-rest-api",
     "name": "GitHub REST & GraphQL API",
@@ -15548,11 +15548,11 @@
     }
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 567042,
-    "last_updated": "2026-11-19",
+    "stars_delta_7d": 3257,
+    "github_stars": 570299,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "build-your-own-x",
     "name": "Build Your Own X",
@@ -15604,14 +15604,14 @@
       "name": "GitHub",
       "url": "https://github.com/codecrafters-io/build-your-own-x"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 373224,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 993,
+    "github_stars": 374217,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "developer-roadmap",
     "name": "roadmap.sh",
@@ -15664,14 +15664,14 @@
       "name": "GitHub",
       "url": "https://github.com/kamranahmedse/developer-roadmap"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 459895,
-    "last_updated": "2026-12-03",
-    "license": "BSD-2-Clause",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 549,
+    "github_stars": 460444,
+    "last_updated": "2026-12-21",
+    "license": "BSD-3-Clause",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "freecodecamp",
     "name": "freeCodeCamp",
@@ -15724,14 +15724,14 @@
       "name": "GitHub",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 380082,
+    "stars_delta_7d": 858,
+    "github_stars": 380940,
     "last_updated": "2026-09-15",
-    "license": "CC-BY-4.0",
-    "verified_at": "2026-12-03",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "system-design-primer",
     "name": "System Design Primer",
@@ -15783,14 +15783,14 @@
       "name": "GitHub",
       "url": "https://github.com/donnemartin/system-design-primer"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 91508,
+    "stars_delta_7d": 343,
+    "github_stars": 91851,
     "last_updated": "2025-04-04",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "system-design-101",
     "name": "System Design 101",
@@ -15841,14 +15841,14 @@
       "name": "GitHub",
       "url": "https://github.com/ByteByteGoHq/system-design-101"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 13309,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 60,
+    "github_stars": 13369,
+    "last_updated": "2026-12-20",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "the-odin-project",
     "name": "The Odin Project",
@@ -15900,14 +15900,14 @@
       "name": "r/webdev",
       "url": "https://github.com/TheOdinProject/curriculum"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 7613,
+    "github_stars": 7612,
     "last_updated": "2026-09-22",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "exercism",
     "name": "Exercism",
@@ -15960,14 +15960,14 @@
       "name": "GitHub",
       "url": "https://github.com/exercism/exercism"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 211846,
-    "last_updated": "2026-11-09",
+    "stars_delta_7d": 1985,
+    "github_stars": 213831,
+    "last_updated": "2026-12-09",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "ossu-cs",
     "name": "OSSU Computer Science",
@@ -16018,14 +16018,14 @@
       "name": "GitHub",
       "url": "https://github.com/ossu/computer-science"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 365358,
+    "stars_delta_7d": 560,
+    "github_stars": 365918,
     "last_updated": "2026-11-07",
-    "license": null,
-    "verified_at": "2026-12-03",
+    "license": "CC-BY-SA-4.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "coding-interview-university",
     "name": "Coding Interview University",
@@ -16075,14 +16075,14 @@
       "name": "GitHub",
       "url": "https://github.com/jwasham/coding-interview-university"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 6247,
+    "stars_delta_7d": 37,
+    "github_stars": 6284,
     "last_updated": "2026-10-08",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "missing-semester",
     "name": "MIT Missing Semester",
@@ -16135,14 +16135,14 @@
       "name": "Hacker News",
       "url": "https://missing.csail.mit.edu"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 109476,
-    "last_updated": "2026-12-02",
-    "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 843,
+    "github_stars": 110319,
+    "last_updated": "2026-12-17",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "llms-from-scratch",
     "name": "Build an LLM From Scratch",
@@ -16194,14 +16194,14 @@
       "name": "GitHub",
       "url": "https://github.com/rasbt/LLMs-from-scratch"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "cs50x",
     "name": "Harvard CS50x",
@@ -16255,11 +16255,11 @@
     }
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 2256,
+    "stars_delta_7d": 8,
+    "github_stars": 2264,
     "last_updated": "2026-10-17",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "full-stack-open",
     "name": "Full Stack Open",
@@ -16313,14 +16313,14 @@
       "name": "r/webdev",
       "url": "https://fullstackopen.com/en/"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "refactoring-guru",
     "name": "Refactoring.Guru",
@@ -16379,7 +16379,7 @@
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "unverified",
     "id": "patterns-dev",
     "name": "Patterns.dev",
@@ -16434,11 +16434,11 @@
     "github_repo": null
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 34271,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 73,
+    "github_stars": 34344,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "learn-git-branching",
     "name": "Learn Git Branching",
@@ -16490,15 +16490,15 @@
       "name": "GitHub",
       "url": "https://github.com/pcottle/learnGitBranching"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 143847,
-    "last_updated": "2026-08-07",
+    "stars_delta_7d": 205,
+    "github_stars": 144052,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
-    "link_status": "ok",
+    "verified_at": "2026-12-21",
+    "link_status": "unverified",
     "id": "tech-interview-handbook",
     "name": "Tech Interview Handbook",
     "url": "https://www.techinterviewhandbook.org",
@@ -16549,14 +16549,14 @@
       "name": "GitHub",
       "url": "https://github.com/yangshun/tech-interview-handbook"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 11185,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 43,
+    "github_stars": 11228,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "mdn-web-docs",
     "name": "MDN Web Docs",
@@ -16609,14 +16609,14 @@
       "name": "Mozilla",
       "url": "https://github.com/mdn/content"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 112078,
-    "last_updated": "2026-10-28",
+    "stars_delta_7d": 505,
+    "github_stars": 112583,
+    "last_updated": "2026-12-20",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "papers-we-love",
     "name": "Papers We Love",
@@ -16667,14 +16667,14 @@
       "name": "GitHub Awesome",
       "url": "https://github.com/papers-we-love/papers-we-love"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 403109,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 965,
+    "github_stars": 404074,
+    "last_updated": "2026-12-17",
     "license": "CC-BY-4.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "free-programming-books",
     "name": "Free Programming Books",
@@ -16726,14 +16726,14 @@
       "name": "GitHub",
       "url": "https://github.com/EbookFoundation/free-programming-books"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 67523,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 997,
+    "github_stars": 68520,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "coolify",
     "name": "Coolify",
@@ -16788,14 +16788,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/coollabsio/coolify"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 38870,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 281,
+    "github_stars": 39151,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dokploy",
     "name": "Dokploy",
@@ -16848,14 +16848,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/dokploy/dokploy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 79887,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 419,
+    "github_stars": 80306,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "caddy",
     "name": "Caddy",
@@ -16908,14 +16908,14 @@
       "name": "GitHub",
       "url": "https://github.com/caddyserver/caddy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 65922,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 143,
+    "github_stars": 66065,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "traefik",
     "name": "Traefik",
@@ -16968,14 +16968,14 @@
       "name": "GitHub",
       "url": "https://github.com/traefik/traefik"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 95126,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 645,
+    "github_stars": 95771,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "uptime-kuma",
     "name": "Uptime Kuma",
@@ -17029,14 +17029,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/louislam/uptime-kuma"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 27807,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 465,
+    "github_stars": 28272,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "beszel",
     "name": "Beszel",
@@ -17089,14 +17089,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/henrygd/beszel"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 15074,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 114,
+    "github_stars": 15188,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dozzle",
     "name": "Dozzle",
@@ -17149,14 +17149,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/amir20/dozzle"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 31068,
-    "last_updated": "2026-12-03",
-    "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 237,
+    "github_stars": 31305,
+    "last_updated": "2026-12-19",
+    "license": "MPL-2.0",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "opentofu",
     "name": "OpenTofu",
@@ -17209,14 +17209,14 @@
       "name": "Hacker News",
       "url": "https://github.com/opentofu/opentofu"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 81749,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 225,
+    "github_stars": 81974,
+    "last_updated": "2026-12-21",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "netdata",
     "name": "Netdata",
@@ -17269,14 +17269,14 @@
       "name": "GitHub",
       "url": "https://github.com/netdata/netdata"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 14783,
-    "last_updated": "2026-11-18",
-    "license": null,
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 39,
+    "github_stars": 14822,
+    "last_updated": "2026-12-18",
+    "license": "MIT",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "kamal",
     "name": "Kamal",
@@ -17329,14 +17329,14 @@
       "name": "Hacker News",
       "url": "https://github.com/basecamp/kamal"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 34607,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 151,
+    "github_stars": 34758,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "k3s",
     "name": "k3s",
@@ -17389,14 +17389,14 @@
       "name": "GitHub",
       "url": "https://github.com/k3s-io/k3s"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 8317,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 113,
+    "github_stars": 8430,
+    "last_updated": "2026-12-21",
     "license": "Apache-2.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "woodpecker-ci",
     "name": "Woodpecker CI",
@@ -17449,14 +17449,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/woodpecker-ci/woodpecker"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 32251,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 32,
+    "github_stars": 32283,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "dokku",
     "name": "Dokku",
@@ -17510,14 +17510,14 @@
       "name": "AlternativeTo",
       "url": "https://github.com/dokku/dokku"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 13086,
-    "last_updated": "2026-10-23",
+    "stars_delta_7d": 187,
+    "github_stars": 13273,
+    "last_updated": "2026-12-11",
     "license": "GPL-3.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "komodo",
     "name": "Komodo",
@@ -17571,14 +17571,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/moghtech/komodo"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 24106,
-    "last_updated": "2026-12-02",
-    "license": "AGPL-3.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 245,
+    "github_stars": 24351,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "pangolin",
     "name": "Pangolin",
@@ -17632,14 +17632,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/fosrl/pangolin"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": 0,
-    "github_stars": 3561,
+    "github_stars": 3560,
     "last_updated": "2026-10-02",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nixpacks",
     "name": "Nixpacks",
@@ -17692,14 +17692,14 @@
       "name": "GitHub",
       "url": "https://github.com/railwayapp/nixpacks"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
     "stars_delta_7d": null,
     "github_stars": null,
     "last_updated": null,
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "glitchtip",
     "name": "GlitchTip",
@@ -17755,11 +17755,11 @@
     "github_repo": null
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 32779,
-    "last_updated": "2026-12-02",
-    "license": "MIT",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 93,
+    "github_stars": 32872,
+    "last_updated": "2026-12-21",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "signoz",
     "name": "SigNoz",
@@ -17813,14 +17813,14 @@
       "name": "GitHub",
       "url": "https://github.com/SigNoz/signoz"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 34942,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 144,
+    "github_stars": 35086,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "nginx-proxy-manager",
     "name": "Nginx Proxy Manager",
@@ -17873,14 +17873,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/NginxProxyManager/nginx-proxy-manager"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 37655,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 388,
+    "github_stars": 38043,
+    "last_updated": "2026-12-08",
     "license": "BSD-2-Clause",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "restic",
     "name": "Restic",
@@ -17933,14 +17933,14 @@
       "name": "r/selfhosted",
       "url": "https://github.com/restic/restic"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 546666,
+    "stars_delta_7d": 9514,
+    "github_stars": 556180,
     "last_updated": "2026-09-02",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "sindresorhus-awesome",
     "name": "sindresorhus/awesome",
@@ -17993,14 +17993,14 @@
       "name": "GitHub",
       "url": "https://github.com/sindresorhus/awesome"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 342551,
-    "last_updated": "2026-11-28",
+    "stars_delta_7d": 5845,
+    "github_stars": 348396,
+    "last_updated": "2026-12-20",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-selfhosted",
     "name": "awesome-selfhosted",
@@ -18053,14 +18053,14 @@
       "name": "GitHub",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 502621,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 3143,
+    "github_stars": 505764,
+    "last_updated": "2026-12-20",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "public-apis",
     "name": "public-apis",
@@ -18111,14 +18111,14 @@
       "name": "GitHub",
       "url": "https://github.com/public-apis/public-apis"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 338693,
-    "last_updated": "2026-11-28",
-    "license": "CC-BY-4.0",
-    "verified_at": "2026-12-03",
+    "stars_delta_7d": 2781,
+    "github_stars": 341474,
+    "last_updated": "2026-12-20",
+    "license": null,
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-python",
     "name": "awesome-python",
@@ -18169,14 +18169,14 @@
       "name": "GitHub",
       "url": "https://github.com/vinta/awesome-python"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 197242,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 3669,
+    "github_stars": 200911,
+    "last_updated": "2026-12-21",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-go",
     "name": "awesome-go",
@@ -18228,14 +18228,14 @@
       "name": "GitHub",
       "url": "https://github.com/avelino/awesome-go"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 61043,
-    "last_updated": "2026-12-03",
+    "stars_delta_7d": 700,
+    "github_stars": 61743,
+    "last_updated": "2026-12-21",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-rust",
     "name": "awesome-rust",
@@ -18286,14 +18286,14 @@
       "name": "GitHub",
       "url": "https://github.com/rust-unofficial/awesome-rust"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 75461,
+    "stars_delta_7d": 188,
+    "github_stars": 75649,
     "last_updated": "2026-09-04",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-react",
     "name": "awesome-react",
@@ -18344,14 +18344,14 @@
       "name": "GitHub",
       "url": "https://github.com/enaqx/awesome-react"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 67699,
+    "stars_delta_7d": 188,
+    "github_stars": 67887,
     "last_updated": "2026-09-02",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-nodejs",
     "name": "awesome-nodejs",
@@ -18402,14 +18402,14 @@
       "name": "GitHub",
       "url": "https://github.com/sindresorhus/awesome-nodejs"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 263122,
+    "stars_delta_7d": 4576,
+    "github_stars": 267698,
     "last_updated": "2024-11-19",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "the-book-of-secret-knowledge",
     "name": "The Book of Secret Knowledge",
@@ -18460,14 +18460,14 @@
       "name": "GitHub",
       "url": "https://github.com/trimstray/the-book-of-secret-knowledge"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 144655,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 1559,
+    "github_stars": 146214,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "free-for-dev",
     "name": "free-for.dev",
@@ -18520,14 +18520,14 @@
       "name": "GitHub",
       "url": "https://github.com/ripienaar/free-for-dev"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 92075,
-    "last_updated": "2026-11-24",
+    "stars_delta_7d": 616,
+    "github_stars": 92691,
+    "last_updated": "2026-12-13",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-for-beginners",
     "name": "awesome-for-beginners",
@@ -18577,14 +18577,14 @@
       "name": "GitHub",
       "url": "https://github.com/MunGell/awesome-for-beginners"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 76181,
+    "stars_delta_7d": 495,
+    "github_stars": 76676,
     "last_updated": "2026-01-04",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-scalability",
     "name": "awesome-scalability",
@@ -18633,14 +18633,14 @@
       "name": "GitHub",
       "url": "https://github.com/binhnguyennus/awesome-scalability"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 127190,
+    "stars_delta_7d": 1608,
+    "github_stars": 128798,
     "last_updated": "2026-10-27",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-hacking",
     "name": "Awesome-Hacking",
@@ -18690,14 +18690,14 @@
       "name": "GitHub",
       "url": "https://github.com/Hack-with-Github/Awesome-Hacking"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 120086,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 1342,
+    "github_stars": 121428,
+    "last_updated": "2026-12-21",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-mac",
     "name": "awesome-mac",
@@ -18748,14 +18748,14 @@
       "name": "GitHub",
       "url": "https://github.com/jaywcjlove/awesome-mac"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 49983,
+    "stars_delta_7d": 217,
+    "github_stars": 50200,
     "last_updated": "2024-10-25",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-design-patterns",
     "name": "awesome-design-patterns",
@@ -18805,14 +18805,14 @@
       "name": "GitHub",
       "url": "https://github.com/DovAmir/awesome-design-patterns"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 59246,
-    "last_updated": "2026-12-02",
+    "stars_delta_7d": 1225,
+    "github_stars": 60471,
+    "last_updated": "2026-12-21",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-claude-code",
     "name": "awesome-claude-code",
@@ -18864,14 +18864,14 @@
       "name": "GitHub",
       "url": "https://github.com/hesreallyhim/awesome-claude-code"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 98746,
-    "last_updated": "2026-12-01",
+    "stars_delta_7d": 692,
+    "github_stars": 99438,
+    "last_updated": "2026-12-16",
     "license": "MIT",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-mcp-servers",
     "name": "awesome-mcp-servers",
@@ -18923,14 +18923,14 @@
       "name": "GitHub",
       "url": "https://github.com/punkpeye/awesome-mcp-servers"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 192597,
+    "stars_delta_7d": 4245,
+    "github_stars": 196842,
     "last_updated": "2026-11-27",
     "license": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "hellogithub",
     "name": "HelloGitHub",
@@ -18981,14 +18981,14 @@
       "name": "GitHub",
       "url": "https://github.com/521xueweihan/HelloGitHub"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 49007,
+    "stars_delta_7d": 123,
+    "github_stars": 49130,
     "last_updated": "2026-01-26",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-react-components",
     "name": "awesome-react-components",
@@ -19039,14 +19039,14 @@
       "name": "GitHub",
       "url": "https://github.com/brillout/awesome-react-components"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   },
   {
-    "stars_delta_7d": 0,
-    "github_stars": 10151,
-    "last_updated": "2026-11-30",
+    "stars_delta_7d": 54,
+    "github_stars": 10205,
+    "last_updated": "2026-12-19",
     "license": "CC0-1.0",
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-21",
     "link_status": "ok",
     "id": "awesome-privacy",
     "name": "Awesome Privacy",
@@ -19098,6 +19098,6 @@
       "name": "GitHub",
       "url": "https://github.com/Lissy93/awesome-privacy"
     },
-    "github_source": "ungh"
+    "github_source": "api"
   }
 ]
