@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T14:00:21.275Z",
+  "checked_at": "2026-12-28T15:23:44.486Z",
   "total": 320,
   "ok": 312,
   "dead_count": 0,
@@ -32,6 +32,11 @@
       "id": "audiobookshelf",
       "url": "https://www.audiobookshelf.org",
       "final_url": "https://audiobookshelf.org/"
+    },
+    {
+      "id": "polars",
+      "url": "https://pola.rs",
+      "final_url": "https://polars.io/"
     },
     {
       "id": "minio",
